@@ -1,4 +1,16 @@
 {
+ "9.7447764": {
+  "en": "Canada beats Jamaica 3-1 to claim 3rd CONCACAF W Championship title, 1st since 2010",
+  "zh": "加拿大以 3-1 击败牙买加，夺得第 3 个中北美洲及加勒比海足球协会女子锦标赛冠军，这是自 2010 年以来的首个冠军。"
+ },
+ "9.7449761": {
+  "en": "Music icon Shania Twain performing opening anthem for Hockey Night in Canada’s PWHL games",
+  "zh": "音乐偶像Shania Twain为加拿大冰球之夜的PWHL比赛演唱开场曲"
+ },
+ "9.7449700": {
+  "en": "'It's surreal': B.C. man survives crocodile attack in Mexico",
+  "zh": "“太不可思议了”：不列颠哥伦比亚省男子在墨西哥遭遇鳄鱼袭击后幸存"
+ },
  "9.7449648": {
   "en": "Tumbler Ridge shooter's ChatGPT logs to be made public with limited redactions",
   "zh": "Tumbler Ridge 射手的 ChatGPT 日志将在有限修订后公开"
@@ -10,10 +22,6 @@
  "9.7449588": {
   "en": "Canadians win 1st-ever world title in women's wheelchair rugby",
   "zh": "加拿大队赢得女子轮椅橄榄球首个世界冠军头衔"
- },
- "9.7449508": {
-  "en": "Carney to be awarded prestigious European prize for advancing continental unity",
-  "zh": "卡尼将因促进欧洲大陆团结而荣获久负盛名的欧洲奖项"
  },
  "9.7449456": {
   "en": "Militants kill 8 in attack at Canadian company Barrick's Pakistan gold mine: officials",
@@ -55,21 +63,13 @@
   "en": "Eurovision Canada: Here's who voters chose to represent the country",
   "zh": "加拿大欧洲电视网：这是选民选择代表该国的人选"
  },
- "9.7448474": {
-  "en": "Trapped orcas seem to be 'longing to connect with their family,' researcher says",
-  "zh": "研究人员表示，被困的逆戟鲸似乎“渴望与家人联系”"
- },
- "9.7447912": {
-  "en": "Canadian streamer Jacob Hillhouse detained by ICE after 'idiotic' L.A. floodwater stunt",
-  "zh": "加拿大主播 Jacob Hillhouse 在洛杉矶洪水表演后被 ICE 拘留"
- },
  "9.7442190": {
   "en": "Why more businesses are offering seniors' deals to people aged 50-plus",
   "zh": "为什么越来越多的企业向 50 岁以上的人提供老年人优惠"
  },
  "9.7446852": {
-  "en": "Watch the Hamilton Havoc vs. Montréal Victoire on Hockey Night in Canada",
-  "zh": "在加拿大冰球之夜观看 Hamilton Havoc 对阵 Montréal Victoire 的比赛"
+  "en": "Eldridge scores lone goal as Victoire open title defence with win over expansion Havoc",
+  "zh": "Eldridge 打入全场唯一进球，Victoire 队在卫冕征程首战中战胜新军 Havoc 队"
  },
  "9.7449404": {
   "en": "Cough, aches, runny nose: What's likely behind the 'mystery illness' of 2026",
@@ -103,25 +103,17 @@
   "en": "P.E.I. veteran left with questions after Veterans Affairs U-turn",
   "zh": "爱德华王子岛退伍军人事务部大转弯后，退伍军人留下了疑问"
  },
- "9.7449221": {
-  "en": "Alberta man sentenced after accidentally shooting 6-year-old son while hunting",
-  "zh": "艾伯塔省男子打猎时意外射杀6岁儿子被判刑"
+ "9.7448474": {
+  "en": "Trapped orcas seem to be 'longing to connect with their family,' researcher says",
+  "zh": "研究人员表示，被困的逆戟鲸似乎“渴望与家人联系”"
  },
  "9.7448673": {
   "en": "Vancouver Island man who killed cyclist in hit-and-run gets life sentence with no parole for 13 years",
   "zh": "温哥华岛肇事逃逸男子被判无期徒刑，13年内不得假释"
  },
- "9.7448757": {
-  "en": "'Crypto King' kidnapping was an act of 'debt collection' and not a hoax, Crown says in closing statement",
-  "zh": "皇冠在结案声明中表示，“加密王”绑架是一种“追债”行为，而不是骗局"
- },
  "9.7448954": {
   "en": "Youngest MLA in N.W.T. history sworn in",
   "zh": "西北地区历史上最年轻的立法议会议员宣誓就职"
- },
- "9.7448333": {
-  "en": "Porter pilots vote in favour of striking if contract talks fail, union says",
-  "zh": "工会表示，如果合同谈判失败，波特飞行员投票赞成罢工"
  },
  "9.7447869": {
   "en": "Innu child services report makes 56 recommendations — calls on N.L., Canadian governments to apologize",
@@ -159,6 +151,14 @@
   "en": "Unemployment in Ottawa reaches 5-year high",
   "zh": "渥太华失业率创5年来新高"
  },
+ "9.7446465": {
+  "en": "Former special constables handed 4-month sentences for assault on shackled man at Kingston courthouse",
+  "zh": "前特别警员因在金斯敦法院殴打被戴上手铐的男子而被判处4个月监禁"
+ },
+ "9.7448162": {
+  "en": "Family of former Ottawa 67s player seeks $44.5M US in notice of claim against Arizona university",
+  "zh": "前渥太华67队球员的家人向亚利桑那州立大学提出索赔通知，索赔金额为4450万美元"
+ },
  "9.7449544": {
   "en": "Toronto police shoot man carrying replica gun in North York: SIU",
   "zh": "多伦多警方在北约克枪击一名携带仿真枪的男子：SIU"
@@ -182,6 +182,10 @@
  "9.7449173": {
   "en": "Female pedestrian dead after 3-vehicle crash in Mississauga, police say",
   "zh": "警方称，密西沙加发生三车相撞事故，一名女行人死亡"
+ },
+ "9.7448757": {
+  "en": "'Crypto King' kidnapping was an act of 'debt collection' and not a hoax, Crown says in closing statement",
+  "zh": "皇冠在结案声明中表示，“加密王”绑架是一种“追债”行为，而不是骗局"
  },
  "9.7448581": {
   "en": "Pickering woman charged after fatal Richmond Hill hit-and-run",
@@ -235,10 +239,6 @@
   "en": "CEO of Stelco’s parent company to step down, son to take over in 2027",
   "zh": "Stelco母公司首席执行官辞职，儿子将于2027年接任"
  },
- "9.7448571": {
-  "en": "Hamilton to pause adding fluoride to drinking water as supply runs low",
-  "zh": "由于供应不足，汉密尔顿暂停在饮用水中添加氟化物"
- },
  "CBMi0gFBVV95cUxNVVVMVmV0WktmWHlyTkdDQl9HamxWX29STGFNaVp0VjlIcERRYmxQZjNJRWEza2dyaFhsMmdhM2lha01UN0RZdkNOenA0Z3V2d3NpMXk4U2xwV0UtUTVfTzFqcTBabnVZQnhuR3hwd1ZGVjZJTHB5bUZsc3FIOHgwLV8zZF9pSnJqdy1Dd2g4UUZpaFBjMDlkNzlTSVZtZktRSlBheWp2UXV6azFlU1dxd1NyaGVrNEs0b0ozLWZnUGVmXzBja2RHRFZBa1pRVGloQXc": {
   "en": "MUST READ: 'The way sports should be played,' Burlington Hammers win gold medal in Yukon",
   "zh": "必读：“体育运动应有的方式”，伯灵顿铁锤队在育空地区赢得金牌"
@@ -287,17 +287,21 @@
   "en": "Oakville woman, 98, missing since 2022 resembles woman in viral video posted last year",
   "zh": "奥克维尔一名 98 岁女子自 2022 年以来失踪，与去年发布的病毒视频中的女子相似"
  },
- "CBMipAFBVV95cUxNbHNUSDluZDhkRk5ISG9BWVlJbmtoekMyVFRoaHJiVXRwaUxnUDBjaFNZdEFuc2ZRRkFjTDI1ekZ5ekVYVmZYQVBZd2gwNjJpcTduaFFhRUkzNmJuSnNiQ0FHSmtVYndyMTh4aFFscHh0cjZUYTFMeUctVGhCS09vTkVNZFQ0R0R3NnkzeGZpbkFPZjd2ZDR4Mm5MSHpBcXhHcU5Vbw": {
-  "en": "Police looking for missing man last seen in Oakville",
-  "zh": "警方正在寻找最后一次在奥克维尔出现的失踪男子"
- },
  "CBMipAFBVV95cUxNUVFBNEdzWW5WNGR2Y1pySGZkZzR3VTdRaFBtTmxxVFpySjZIRTlxX0trLVJ1azhLSFp5SnpwRVVUNmwwMm82aEZoVFI2UlRsWnZZejJHUXVoblozOGdPOTlWTDRWT2hkQmZ0VFhkaGczejVhY0VyV2xvdGlqQm5JSjVkUjhWNVFKcW5xZ1ZkUDJQb2t1bUZpUmFLcnpPY2h0OEZSeQ": {
   "en": "Police release images of Oakville home invasion suspects",
   "zh": "警方公布奥克维尔入室盗窃嫌疑人的照片"
  },
+ "CBMivAFBVV95cUxPUXR1RXFGZEF3REhaejRLV0cyT1ZFM2U0dkVKMG10QXdNbUh5T0MtdkZJYldJY0pKMFNyZWNZMWlEakl5Z2I2VXNjU3IwdjNwT3YyaGh2N0FzWnlFSzcxNzdyc0c1SUNzc3phMzM4UlNGRU5HdWlxcFBxbkpTWGFfOFlGTGVUbWJCVndLWGZ0MGhmR0VWazFldjBLRWdlendlb3F2d3d6ZlJjTTNSSEtnY25Ka1dTektjaGRacw": {
+  "en": "There's plenty of winter programs residents can enjoy in Oakville and registration is now open",
+  "zh": "奥克维尔有许多冬季活动可供居民参与，现已开放报名。"
+ },
  "CBMitwFBVV95cUxNcGFtVHphalBtc09VX1BES2g0OGZHSmVjSUNJdXlDWnMwRVZnZzdNNXhLM003dFhJYzM4dGludWNrUTU3MV9jd0Q0U29sTTR0d2xiWkg5TE80M1dQSENkUTBYOTZyYVdWN2lJNmIwanEzck4tZnY4OVNBVlpjdUtuR1lmSU5Ub3gtWFZFZ2trUzhEdnFFRDZSV3JOOElVX0R3YmNTTTJZbWZBUTNrblI4SVNLVWJGV00": {
   "en": "Oakville's Dima Zhilkin leads Team CHL sweep despite Game 1 ejection",
   "zh": "尽管第一场比赛被驱逐，奥克维尔队的迪马·日尔金仍带领 CHL 队横扫对手"
+ },
+ "9.7449508": {
+  "en": "Carney to be awarded prestigious European prize for advancing continental unity",
+  "zh": "卡尼将因促进欧洲大陆团结而荣获久负盛名的欧洲奖项"
  },
  "9.7449441": {
   "en": "Luigi Mangione asks U.S. judge for no more than 25-year sentence for UnitedHealthcare CEO killing",
@@ -314,6 +318,10 @@
  "9.7448663": {
   "en": "Fort Hood shooter makes last-ditch attempt to block execution after Supreme Court denial",
   "zh": "最高法院否认后胡德堡枪手最后一搏试图阻止执行"
+ },
+ "9.7447912": {
+  "en": "Canadian streamer Jacob Hillhouse detained by ICE after 'idiotic' L.A. floodwater stunt",
+  "zh": "加拿大主播 Jacob Hillhouse 在洛杉矶洪水表演后被 ICE 拘留"
  },
  "9.7448108": {
   "en": "Why Russia is treating a crude, fake Burnham-Macron 'wiretap' as the real thing",
@@ -426,6 +434,10 @@
  "9.7448487": {
   "en": "Canada's big banks say they're boosting cyber defences as AI hacking risk rises",
   "zh": "加拿大各大银行表示，随着人工智能黑客攻击风险的增加，它们正在加强网络防御。"
+ },
+ "9.7448333": {
+  "en": "Porter pilots vote in favour of striking if contract talks fail, union says",
+  "zh": "工会表示，如果合同谈判失败，波特飞行员投票赞成罢工"
  },
  "9.7448318": {
   "en": "Bombardier workers reject tentative deal as union says it will use 'pressure tactics'",
@@ -687,13 +699,13 @@
   "en": "Grand Theft Auto VI: The Album becomes 1st video game soundtrack to top Billboard chart",
   "zh": "《侠盗猎车手VI：原声专辑》成为第一张登上Billboard榜单榜首的电子游戏原声带"
  },
- "9.7441696": {
-  "en": "Harry Styles concertgoer caught on camera falling from arena balcony",
-  "zh": "哈里·斯泰尔斯（Harry Styles）的演唱会观众从体育馆的阳台上摔下被拍到"
- },
  "9.7445829": {
   "en": "'Audio twin' addition to Spotify's annual Wrapped year-in-review stirs excitement and unease",
   "zh": "Spotify年度Wrapped年终回顾新增“音频双胞胎”功能，引发兴奋与不安"
+ },
+ "9.7449952": {
+  "en": "Andreescu leads Toronto North over New York Empire in World Team Tennis",
+  "zh": "安德莱斯库带领多伦多北方队在世界团体网球赛中战胜纽约帝国队"
  },
  "9.7449785": {
   "en": "Canada defeated by U.S. in Para Hockey Cup final",
@@ -704,8 +716,8 @@
   "zh": "抗议球迷封锁曼联大巴，迫使开球推迟"
  },
  "9.7449770": {
-  "en": "Canada's Jacobs, Dunstone, Epping reach semifinals at Grand Slam of Curling's Goldline Open",
-  "zh": "加拿大选手雅各布斯、邓斯通、埃平在冰壶金线公开赛大满贯中进入半决赛"
+  "en": "Dunstone, Homan qualify for Goldline Open finals",
+  "zh": "Dunstone 和 Homan 晋级 Goldline 公开赛决赛"
  },
  "9.7438175": {
   "en": "Austria's Raphael Haaser finds late speed, takes opening super-G for 1st World Cup win",
@@ -715,9 +727,9 @@
   "en": "Canadian mixed 4x100m relay team finish 4th at short-course swim worlds",
   "zh": "加拿大混合 4x100 米接力队在短池游泳世锦赛中获得第四名"
  },
- "9.7448408": {
-  "en": "Epping, Dunstone close round robin undefeated at Grand Slam of Curling's Goldline Open",
-  "zh": "埃平、邓斯通在冰壶大满贯赛 Goldline 公开赛中以全胜战绩结束循环赛"
+ "9.7448988": {
+  "en": "Summer McIntosh breaks own championship record in 400 IM at U.S. Open",
+  "zh": "萨默·麦金托什在美国公开赛400米个人混合泳项目中打破了自己的冠军纪录"
  },
  "9.7449162": {
   "en": "Jets trade forward Niederreiter to Predators for defenceman Lyubushkin",
@@ -726,10 +738,6 @@
  "9.7449156": {
   "en": "NFL and players' union launch independent investigation into handling of Jalen Hurts' diagnosis",
   "zh": "NFL和球员工会对杰伦·赫茨诊断的处理方式展开独立调查"
- },
- "9.7448162": {
-  "en": "Family of NHL prospect Matthew Mayich files claim notice seeking $44.5M US in Arizona school workout collapse",
-  "zh": "NHL 球星马修·马伊奇 (Matthew Mayich) 的家人就亚利桑那州学校训练失败事件提交索赔通知，寻求 4450 万美元赔偿"
  },
  "9.7448243": {
   "en": "Red Wings retain Simon Edvinsson, matching Kraken's 2-year, $19M US offer",
@@ -751,13 +759,9 @@
   "en": "Federal government to end Own The Podium funding next year",
   "zh": "联邦政府将于明年终止 Ow The Podium 资助"
  },
- "9.7444426": {
-  "en": "MLB locks out players: Here’s what you need to know about baseball’s latest fight",
-  "zh": "美国职业棒球大联盟（MLB）将球员拒之门外：以下是您需要了解的有关棒球最新战斗的信息"
- },
- "9.7444651": {
-  "en": "Shania Twain is ready for a new era of Hockey Night in Canada",
-  "zh": "仙妮亚·唐恩已准备好迎接加拿大冰球之夜的新时代"
+ "9.7446966": {
+  "en": "Victoire open title defence with win over expansion Havoc",
+  "zh": "Victoire 以战胜新军 Havoc 开局，开启卫冕之旅"
  },
  "9.7446079": {
   "en": "Mammoth edge Jets 6-5 in shootout as Winnipeg's losing skid hits 3",
@@ -794,9 +798,5 @@
  "9.7431933": {
   "en": "Kings' Brian Dumoulin fined $5,000 US for cross-checking Senators' Jordan Spence",
   "zh": "国王队的布莱恩·杜穆林因对参议员队的乔丹·斯彭斯实施交叉冲撞而被罚款 5,000 美元"
- },
- "9.7431143": {
-  "en": "Canadian hockey player Daniel Carr faces Swiss criminal probe over on-ice punch",
-  "zh": "加拿大冰球运动员Daniel Carr因在冰上挥拳而被瑞士刑事调查"
  }
 }
