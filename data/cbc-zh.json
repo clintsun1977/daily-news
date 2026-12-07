@@ -1,4 +1,20 @@
 {
+ "9.7450286": {
+  "en": "These Kyiv students are learning without power in an underground classroom",
+  "zh": "这些基辅学生在地下教室里无电学习"
+ },
+ "9.7450446": {
+  "en": "Child dies after being shot by another child in Esterhazy, Sask.: RCMP",
+  "zh": "萨斯喀彻温省埃斯特哈齐市，一名儿童被另一名儿童枪杀后死亡。：加拿大皇家骑警"
+ },
+ "9.7450370": {
+  "en": "F-16 jet went down after 'incorrect targeting' by another U.S. aircraft, military says",
+  "zh": "军方称，另一架美国飞机“错误瞄准”后，F-16战机坠毁"
+ },
+ "9.7450260": {
+  "en": "Interac says AI-assisted 'data security incident' detected, contained",
+  "zh": "Interac 表示检测到并遏制了人工智能辅助的“数据安全事件”"
+ },
  "9.7450117": {
   "en": "Canada's Armed Forces heading to Rankin Inlet to help with power issues",
   "zh": "加拿大武装部队前往兰金因莱特帮助解决电力问题"
@@ -6,10 +22,6 @@
  "9.7448407": {
   "en": "Surprise marmot colony discovered on Vancouver Island",
   "zh": "温哥华岛发现令人惊讶的土拨鼠群"
- },
- "9.7449971": {
-  "en": "Families say search for missing MH370 plane resumes",
-  "zh": "家属表示，失踪的 MH370 客机搜寻工作已恢复"
  },
  "9.7449976": {
   "en": "Canadian mining company Barrick suspends operations at Pakistan project after deadly attack",
@@ -26,10 +38,6 @@
  "9.7447302": {
   "en": "More concerns raised about Alberta Crown corp. study used to justify closing supervised consumption sites",
   "zh": "人们对阿尔伯塔皇冠公司提出了更多担忧。用于证明关闭受监管消费场所合理性的研究"
- },
- "9.7444742": {
-  "en": "'A dreadful thing': Rare audio tells of horrors witnessed in Halifax Explosion",
-  "zh": "“一件可怕的事情”：罕见的音频讲述了哈利法克斯爆炸中目睹的恐怖事件"
  },
  "9.7446629": {
   "en": "SpaceX plans to launch 1 million satellites. Here's why experts are worried",
@@ -51,18 +59,6 @@
   "en": "'It's surreal': B.C. man survives crocodile attack in Mexico",
   "zh": "“太不可思议了”：不列颠哥伦比亚省男子在墨西哥遭遇鳄鱼袭击后幸存"
  },
- "9.7449648": {
-  "en": "Tumbler Ridge shooter's ChatGPT logs to be made public with limited redactions",
-  "zh": "Tumbler Ridge 射手的 ChatGPT 日志将在有限修订后公开"
- },
- "9.7449612": {
-  "en": "U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13",
-  "zh": "美国陆军在胡德堡枪手杀害 13 人的同一基地通过行刑队处决他"
- },
- "9.7448487": {
-  "en": "Canada's big banks say they're boosting cyber defences as AI hacking risk rises",
-  "zh": "加拿大各大银行表示，随着人工智能黑客攻击风险的增加，它们正在加强网络防御。"
- },
  "9.7448721": {
   "en": "Ex-Porter flight attendant ‘ashamed’ after posing as a pilot for 245 free flights",
   "zh": "前Porter航空乘务员冒充飞行员搭乘245次免费航班后“感到羞愧”"
@@ -71,13 +67,21 @@
   "en": "Cough, aches, runny nose: What's likely behind the 'mystery illness' of 2026",
   "zh": "咳嗽、疼痛、流鼻涕：2026 年“神秘疾病”的背后可能是什么"
  },
- "9.7448756": {
-  "en": "She was in the building during the Polytechnique massacre. Now her daughter is a student there",
-  "zh": "理工学院大屠杀期间她就在大楼里。现在她的女儿是那里的学生"
+ "9.7450445": {
+  "en": "Eisenkot says he has formed a government that, pending approval, would oust Israel's Netanyahu",
+  "zh": "艾森科特表示，他已经组建了一个政府，等待批准，该政府将推翻以色列内塔尼亚胡"
+ },
+ "9.7450264": {
+  "en": "Dozens gather in Montreal to commemorate 37th anniversary of Polytechnique massacre",
+  "zh": "数十人聚集蒙特利尔，纪念理工学院大屠杀 37 周年"
  },
  "9.7431149": {
   "en": "Will AI mammogram technology replace doctors? These radiologists aren't worried",
   "zh": "人工智能乳腺X光检查技术会取代医生吗？这些放射科医生并不担心"
+ },
+ "9.7450391": {
+  "en": "Alberta MLA Peter Guthrie resigns as Progressive Tory leader, one year after party established",
+  "zh": "艾伯塔省省议员彼得·格思里 (Peter Guthrie) 在进步保守党成立一年后辞去党魁职务"
  },
  "9.7450140": {
   "en": "Misogynistic views growing amid rise in Quebec femicides, advocates say",
@@ -95,9 +99,9 @@
   "en": "Music icon Shania Twain performing opening anthem for Hockey Night in Canada’s PWHL games",
   "zh": "音乐偶像Shania Twain为加拿大冰球之夜的PWHL比赛演唱开场曲"
  },
- "9.7449709": {
-  "en": "$15K worth of search and rescue gear stolen from Vancouver team member’s truck",
-  "zh": "温哥华团队成员卡车上价值 1.5 万美元的搜救装备被盗"
+ "9.7449648": {
+  "en": "Tumbler Ridge shooter's ChatGPT logs to be made public with limited redactions",
+  "zh": "Tumbler Ridge 射手的 ChatGPT 日志将在有限修订后公开"
  },
  "9.7449635": {
   "en": "Ontario construction workers challenge pension plan changes",
@@ -111,25 +115,25 @@
   "en": "A year into Alberta limiting transgender athletes, there have been no eligibility challenges",
   "zh": "艾伯塔省限制跨性别运动员一年来，尚未出现资格方面的争议"
  },
- "9.7448611": {
-  "en": "He's spent decades building models of the Prairies' disappearing grain elevators",
-  "zh": "他花了几十年的时间建造大草原上正在消失的谷物升降机的模型"
- },
  "9.7449323": {
   "en": "'History was made because of my son,' says father of Innu boy whose death prompted inquiry",
   "zh": "“历史因我的儿子而改写。”一位因纽特男孩的父亲说道，他的儿子的去世引发了调查。"
  },
- "9.7447883": {
-  "en": "He survived the Humboldt Broncos crash. Now, he's helping para athletes thrive",
-  "zh": "他从汉伯特野马队车祸中幸存下来。如今，他正在帮助残疾运动员茁壮成长"
- },
- "9.7448954": {
-  "en": "Youngest MLA in N.W.T. history sworn in",
-  "zh": "西北地区历史上最年轻的立法议会议员宣誓就职"
+ "9.7448756": {
+  "en": "She was in the building during the Polytechnique massacre. Now her daughter is a student there",
+  "zh": "理工学院大屠杀期间她就在大楼里。现在她的女儿是那里的学生"
  },
  "9.7446852": {
   "en": "Eldridge scores lone goal as Victoire open title defence with win over expansion Havoc",
   "zh": "Eldridge 打入全场唯一进球，Victoire 队在卫冕征程首战中战胜新军 Havoc 队"
+ },
+ "9.7450433": {
+  "en": "Dalton nets OT winner as Charge fall to Sceptres in season opener",
+  "zh": "道尔顿在赛季揭幕战中攻入加时赛制胜球，冲锋队不敌权杖队"
+ },
+ "9.7450206": {
+  "en": "Police arrest 1 of 2 Ottawa men wanted in Last Duel Park homicide",
+  "zh": "警方逮捕了去年决斗公园凶杀案中两名渥太华通缉男子中的一名"
  },
  "9.7449610": {
   "en": "The puck drops today on the Ottawa Charge's season — here's what's new",
@@ -138,6 +142,10 @@
  "9.7449577": {
   "en": "Woody the Talking Christmas Tree lookalike a nostalgic treat for Maritimers in Ottawa",
   "zh": "看起来像会说话的圣诞树伍迪是渥太华航海者的怀旧款待"
+ },
+ "9.7449770": {
+  "en": "Dunstone, Homan qualify for Goldline Open finals",
+  "zh": "Dunstone 和 Homan 晋级 Goldline 公开赛决赛"
  },
  "9.7449388": {
   "en": "Youths charged in fatal stabbing of 18-year-old at Kanata Centrum shopping centre",
@@ -151,13 +159,9 @@
   "en": "Ottawa's Talk to be Canada's first-ever contestant at Eurovision",
   "zh": "渥太华将成为加拿大首位参加欧洲歌唱大赛的选手"
  },
- "9.7449067": {
-  "en": "Young Canadians can now enjoy national museums for free",
-  "zh": "加拿大年轻人现在可以免费参观国家博物馆"
- },
- "9.7448927": {
-  "en": "New poll finds Premier Doug Ford more popular in rest of Canada than in Ontario",
-  "zh": "新民意调查显示省长道格·福特在加拿大其他地区比在安大略省更受欢迎"
+ "9.7450328": {
+  "en": "Toronto conservation authority urges residents to avoid riverbanks, shorelines ahead of rainy weather",
+  "zh": "多伦多保护机构敦促居民在雨天之前避开河岸、海岸线"
  },
  "9.7445175": {
   "en": "Toronto Zoo projects $1M deficit as extreme weather takes toll on attendance",
@@ -195,6 +199,10 @@
   "en": "'Crypto King' kidnapping was an act of 'debt collection' and not a hoax, Crown says in closing statement",
   "zh": "皇冠在结案声明中表示，“加密王”绑架是一种“追债”行为，而不是骗局"
  },
+ "9.7448927": {
+  "en": "New poll finds Premier Doug Ford more popular in rest of Canada than in Ontario",
+  "zh": "新民意调查显示省长道格·福特在加拿大其他地区比在安大略省更受欢迎"
+ },
  "9.7448581": {
   "en": "Pickering woman charged after fatal Richmond Hill hit-and-run",
   "zh": "皮克林女子在列治文山肇事逃逸致人死亡后被指控"
@@ -203,17 +211,13 @@
   "en": "Toronto man sentenced to 6.5 years in prison for participation in terrorist group activities",
   "zh": "多伦多男子因参与恐怖组织活动被判6.5年监禁"
  },
- "9.7448416": {
-  "en": "Candidates vying to win Liberal stronghold in Scarborough North byelection",
-  "zh": "候选人争夺在士嘉堡北补选中赢得自由党大本营"
- },
  "9.7448250": {
   "en": "Toronto city councillor proposing freeze on new data centres while review underway",
   "zh": "多伦多市议员提议在审查期间冻结新数据中心"
  },
- "9.7447924": {
-  "en": "SIU investigating after 5 injured in Whitby crash involving police cruiser",
-  "zh": "SIU 正在调查惠特比警用巡洋舰撞车事故造成 5 人受伤"
+ "9.7450443": {
+  "en": "New Christmas market brings Latin flare to the holiday season",
+  "zh": "新的圣诞市场为节日季带来拉丁风情"
  },
  "9.7449645": {
   "en": "Toronto police, TTC team up for holiday toy drive",
@@ -235,9 +239,9 @@
   "en": "Where to stay warm when the cold hits the Niagara Region",
   "zh": "当寒冷袭击尼亚加拉地区时，哪里可以保暖"
  },
- "9.7449914": {
-  "en": "Desbiens, Eldridge lift defending champion Victoire past Havoc 1-0 in season opener",
-  "zh": "德斯比恩斯、埃尔德里奇帮助卫冕冠军维多利亚在赛季揭幕战中以 1-0 战胜浩劫"
+ "CBMiwgFBVV95cUxOSmQzYXVFcjd0Mm00UVJlWjdkWFJyNlBmYTZaN3dDRnVCZGRLUTZZUmExS2t0ZDlnUnRrc1JwWnRhTndENjYwclpGVXBhdEFoVjU5ODR4N2t5eVpKVW9ycFM4NkotMmxlU1hqeXJuX1RzOVZONWVxUXJTWGxZaEJINVpiREpGWWVlT1ZPWnl1T2twWTBWRHhPVWVnWlN1cV9TbUVMWHF3bUJCdXFScmluMXVjTkxnXzJUc25JZndKWlVmZw": {
+  "en": "MUST READ: Burlington Rotary donates $91,500 to help kids access activities",
+  "zh": "必读：伯灵顿扶轮社捐赠 91,500 美元帮助孩子们参与活动"
  },
  "CBMioAFBVV95cUxOTm4yV05uc2Uzc3Y2TGg4NjNndnQ0aTJvb3VkWHZ6S0lsWGJrcHZoVWt6R2VCeXljeTlTMnRLS2pVeGJ6Q09haURHeURfaldMTGEwZjI4UnYwR1NfWWVMRmp6TTM1RE82S0FURkY3c09vRENId25qSUI1emx2c0dlcmFOb2pMY2J2UnFfQnlQUUVJcVd3SElmdS0tU21sbExS": {
   "en": "17-year-old nabbed for two smash-and-grab robberies of Burlington Jewelers",
@@ -279,13 +283,13 @@
   "en": "Good morning, Oakville! Here's today's weather!",
   "zh": "早上好，奥克维尔！这是今天的天气！"
  },
- "CBMinwFBVV95cUxOcWhLT0FnUG9YanB5R1ZHMlRyNWRFVFpWVDJkSHFPaTlYbTctdjFuLTIxNjVkQnBEOGNuTi13dC0zMXREdUNLUlk3OE9Oa3EtelhqaDVXQWt0OEp1WG9RSGhNNTkzcEhyQ216SGtYTzRXT2YweVk4ZFpnRy15djZDdVQ4eXNmaWlMVzkxems5U2ZvVFFFTkxsQ3BLaWYyTkk": {
-  "en": "Good morning, Burlington! Here's today's weather!",
-  "zh": "早上好，伯灵顿！这是今天的天气！"
- },
  "CBMi0gFBVV95cUxNVVVMVmV0WktmWHlyTkdDQl9HamxWX29STGFNaVp0VjlIcERRYmxQZjNJRWEza2dyaFhsMmdhM2lha01UN0RZdkNOenA0Z3V2d3NpMXk4U2xwV0UtUTVfTzFqcTBabnVZQnhuR3hwd1ZGVjZJTHB5bUZsc3FIOHgwLV8zZF9pSnJqdy1Dd2g4UUZpaFBjMDlkNzlTSVZtZktRSlBheWp2UXV6azFlU1dxd1NyaGVrNEs0b0ozLWZnUGVmXzBja2RHRFZBa1pRVGloQXc": {
   "en": "MUST READ: 'The way sports should be played,' Burlington Hammers win gold medal in Yukon",
   "zh": "必读：“体育运动应有的方式”，伯灵顿铁锤队在育空地区赢得金牌"
+ },
+ "CBMixAFBVV95cUxOa0ZYMGZCOVEwM1NMOWtpa3NLTGc3Ukx1czJ1dzk0MDdDUlBWV0xMZG9Pcm5OZzdDc1Q5ZVBNeWZMbFpyR29lTkdoME0yNWF1MUZxR1JmNExhZFQ0V0dGMGg1QkVZZzlIZHU2TVdfRkhpZGhMb0dsVnNqTDBFaEF0OEx6X2tFZlhrWmg4ZHRUaU1nd0oyRW45WktSaUhPWmFmOE1QekF2WkFGaXRWakktZ29NekUxTnMxRFd5VDlQb2lZdzFs": {
+  "en": "Arrest made in smash-and-grab robberies at two Burlington jewelry stores",
+  "zh": "伯灵顿两家珠宝店因砸抢抢劫案被捕"
  },
  "CBMiuAFBVV95cUxNbzQwZHE3d1NVZ19BSDRlbk1vSnQ3c3lrS2p3X183aG9FaXlqbEFJR3BTMWcwSERPWHliLUwtOENlOHFIVmF0LUYtWWxMQ0VJMzRrOWpGSGFQVy1HX0pMMGkzY1dTY0hrN193ZWdCV0JpMlRGZ25yZG45bUpjWlcybWJBTEFOaFo0cVAzMU13V2thZzFRTkJ2ai1WR0w1SVZfSWNJeUxaVEpiOEw2dXJfNmtsemY3MW1M": {
   "en": "Oakville creator turns Ontario history into viral mini-documentaries",
@@ -295,9 +299,13 @@
   "en": "Burlington's Waterfront Festival won't remain in Spencer Smith Park",
   "zh": "伯灵顿滨水节将不再在斯宾塞·史密斯公园举办"
  },
- "CBMitwFBVV95cUxNcGFtVHphalBtc09VX1BES2g0OGZHSmVjSUNJdXlDWnMwRVZnZzdNNXhLM003dFhJYzM4dGludWNrUTU3MV9jd0Q0U29sTTR0d2xiWkg5TE80M1dQSENkUTBYOTZyYVdWN2lJNmIwanEzck4tZnY4OVNBVlpjdUtuR1lmSU5Ub3gtWFZFZ2trUzhEdnFFRDZSV3JOOElVX0R3YmNTTTJZbWZBUTNrblI4SVNLVWJGV00": {
-  "en": "Oakville's Dima Zhilkin leads Team CHL sweep despite Game 1 ejection",
-  "zh": "尽管第一场比赛被驱逐，奥克维尔队的迪马·日尔金仍带领 CHL 队横扫对手"
+ "9.7449971": {
+  "en": "Families say search for missing MH370 plane resumes",
+  "zh": "家属表示，失踪的 MH370 客机搜寻工作已恢复"
+ },
+ "9.7449612": {
+  "en": "U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13",
+  "zh": "美国陆军在胡德堡枪手杀害 13 人的同一基地通过行刑队处决他"
  },
  "9.7449508": {
   "en": "Carney to be awarded prestigious European prize for advancing continental unity",
@@ -323,10 +331,6 @@
   "en": "Canada woos state politicians with Disneyland diplomacy",
   "zh": "加拿大以迪士尼乐园外交吸引美国州级政客"
  },
- "9.7448663": {
-  "en": "Fort Hood shooter makes last-ditch attempt to block execution after Supreme Court denial",
-  "zh": "最高法院否认后胡德堡枪手最后一搏试图阻止执行"
- },
  "9.7447912": {
   "en": "Canadian streamer Jacob Hillhouse detained by ICE after 'idiotic' L.A. floodwater stunt",
   "zh": "加拿大主播 Jacob Hillhouse 在洛杉矶洪水表演后被 ICE 拘留"
@@ -335,17 +339,9 @@
   "en": "Why Russia is treating a crude, fake Burnham-Macron 'wiretap' as the real thing",
   "zh": "为什么俄罗斯将伯纳姆-马克龙的粗制滥造的假“窃听”视为真实的窃听"
  },
- "9.7447727": {
-  "en": "Trump adviser-turned-critic John Bolton gets 6 months in prison in classified documents case",
-  "zh": "特朗普顾问出身的批评者约翰·博尔顿因机密文件案被判入狱 6 个月"
- },
  "9.7448240": {
   "en": "Canadian at helm of small plane that flew over Havana, then to Florida",
   "zh": "加拿大人驾驶小型飞机飞越哈瓦那，然后飞往佛罗里达"
- },
- "9.7448119": {
-  "en": "Death of 6-year-old boy highlights dangers of mines in southern Lebanon",
-  "zh": "6 岁男孩死亡突显黎巴嫩南部地雷的危险"
  },
  "9.7447695": {
   "en": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia",
@@ -354,6 +350,10 @@
  "9.7449498": {
   "en": "U.S. fighter pilot rescued after F-16 goes down over Strait of Hormuz",
   "zh": "F-16在霍尔木兹海峡坠毁后，美国战斗机飞行员获救"
+ },
+ "9.7450228": {
+  "en": "PM Carney will not attend Montreal ceremony on anniversary of Polytechnique massacre",
+  "zh": "卡尼总理将不会出席蒙特利尔理工学院屠杀周年纪念仪式"
  },
  "9.7447663": {
   "en": "Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake",
@@ -415,10 +415,6 @@
   "en": "Poilievre talks carbon taxes, avoids criticizing Carney at conservative forum in D.C.",
   "zh": "在华盛顿特区的保守派论坛上，Poilievre谈论碳税，但避免批评卡尼。"
  },
- "9.7446432": {
-  "en": "Canadian Museum for Human Rights CEO Isha Khan resigns over polarizing Nakba exhibit",
-  "zh": "加拿大加拿大人权博物馆首席执行官Isha Khan因引发争议的纳克巴展览而辞职"
- },
  "9.7446239": {
   "en": "Canada won't meet 2030 climate targets, will lean on yearly indicators instead, Carney says",
   "zh": "卡尼表示，加拿大将无法实现2030年气候目标，而是将依靠年度指标。"
@@ -426,6 +422,10 @@
  "9.7445468": {
   "en": "Arms export hack may have been aimed at mapping Canada's defence industry: experts",
   "zh": "专家称，武器出口黑客攻击的目的可能是为了摸清加拿大的国防工业"
+ },
+ "9.7448487": {
+  "en": "Canada's big banks say they're boosting cyber defences as AI hacking risk rises",
+  "zh": "加拿大各大银行表示，随着人工智能黑客攻击风险的增加，它们正在加强网络防御。"
  },
  "9.7448876": {
   "en": "CEO of Stelco’s parent company to step down, son to take over in 2027",
@@ -482,10 +482,6 @@
  "9.7443558": {
   "en": "What is Artex? Experts warn AI-powered hacking is cheap, fast and easy",
   "zh": "什么是Artex？专家警告称，人工智能驱动的黑客攻击成本低廉、速度快且操作简单。"
- },
- "9.7442890": {
-  "en": "Nvidia's Huang was evasive, denied he shared secrets, say U.S. lawmakers who grilled him",
-  "zh": "质问英伟达黄仁勋的美国议员表示，黄仁勋闪烁其辞，否认分享秘密"
  },
  "9.7444733": {
   "en": "Nvidia CEO Jensen Huang was grilled by U.S. senators for 3 hours. Here's what we learned",
@@ -687,6 +683,26 @@
   "en": "'Audio twin' addition to Spotify's annual Wrapped year-in-review stirs excitement and unease",
   "zh": "Spotify年度Wrapped年终回顾新增“音频双胞胎”功能，引发兴奋与不安"
  },
+ "9.7450411": {
+  "en": "Marco Odermatt earns GS win, snaps Lucas Pinheiro Braathen's 5-race streak in discipline",
+  "zh": "马可·奥德马特 (Marco Odermatt) 赢得 GS 冠军，打破了卢卡斯·皮涅罗·布拉森 (Lucas Pinheiro Braathen) 连续五场比赛的纪录"
+ },
+ "9.7450393": {
+  "en": "Tiger Woods finishes 72 holes for first time since 2024 Masters, never breaking par",
+  "zh": "泰格·伍兹自 2024 年大师赛以来首次打完 72 洞，从未打破标准杆"
+ },
+ "9.7450383": {
+  "en": "Verstappen wins F1's season-ending race in Abu Dhabi with daring late overtake",
+  "zh": "维斯塔潘凭借大胆的后期超车赢得了阿布扎比F1赛季末的比赛"
+ },
+ "9.7450277": {
+  "en": "Canada's Maltais wins World Cup speed skating bronze in women's mass start",
+  "zh": "加拿大马耳泰队获得世界杯速度滑冰女子集体出发铜牌"
+ },
+ "9.7450207": {
+  "en": "Sask.'s first Para Sport Summit inspires athletes and builds community",
+  "zh": "萨斯喀彻温省首届残疾人运动峰会激励运动员并建立社区"
+ },
  "9.7450136": {
   "en": "Canada adds 2 bronze medals as short-course worlds close with historic 32 world records",
   "zh": "短池世锦赛加拿大队再添两枚铜牌，接近历史性的 32 项世界纪录"
@@ -699,17 +715,13 @@
   "en": "Andreescu leads Toronto North over New York Empire in World Team Tennis",
   "zh": "安德莱斯库带领多伦多北方队在世界团体网球赛中战胜纽约帝国队"
  },
+ "9.7449914": {
+  "en": "Desbiens, Eldridge lift defending champion Victoire past Havoc 1-0 in season opener",
+  "zh": "德斯比恩斯、埃尔德里奇帮助卫冕冠军维多利亚在赛季揭幕战中以 1-0 战胜浩劫"
+ },
  "9.7449785": {
   "en": "Canada defeated by U.S. in Para Hockey Cup final",
   "zh": "加拿大队在残疾人曲棍球杯决赛中输给美国队"
- },
- "9.7449782": {
-  "en": "Protesting fans block Man United bus, force delayed kickoff",
-  "zh": "抗议球迷封锁曼联大巴，迫使开球推迟"
- },
- "9.7449770": {
-  "en": "Dunstone, Homan qualify for Goldline Open finals",
-  "zh": "Dunstone 和 Homan 晋级 Goldline 公开赛决赛"
  },
  "9.7449753": {
   "en": "Katie Chan scores game winner, Goldeneyes top Torrent 3-2 in PWHL season opener",
@@ -731,29 +743,17 @@
   "en": "Canadians Sarault, Dandjinou both strike gold at short track World Tour event in Beijing",
   "zh": "加拿大选手萨罗和丹吉努在北京举行的短道速滑世界杯分站赛中双双夺金"
  },
- "9.7448988": {
-  "en": "Summer McIntosh breaks own championship record in 400 IM at U.S. Open",
-  "zh": "萨默·麦金托什在美国公开赛400米个人混合泳项目中打破了自己的冠军纪录"
- },
- "9.7449156": {
-  "en": "NFL and players' union launch independent investigation into handling of Jalen Hurts' diagnosis",
-  "zh": "NFL和球员工会对杰伦·赫茨诊断的处理方式展开独立调查"
- },
- "9.7448162": {
-  "en": "Family of NHL prospect Matthew Mayich files claim notice seeking $44.5M US in Arizona school workout collapse",
-  "zh": "NHL 球星马修·马伊奇 (Matthew Mayich) 的家人就亚利桑那州学校训练失败事宜提交索赔通知，寻求 4450 万美元赔偿"
- },
  "9.7447363": {
   "en": "Pain, laughs, joy and pride: Marie-Philip Poulin's Walter Cup journey",
   "zh": "痛苦、欢笑、欢乐和自豪：玛丽·菲利普·波林的沃尔特杯之旅"
  },
- "9.7446870": {
-  "en": "AI-generated deepfakes a growing threat to female athletes",
-  "zh": "人工智能生成的深度伪造视频对女性运动员构成日益严重的威胁"
- },
  "9.7449162": {
   "en": "Jets trade forward Niederreiter to Predators for defenceman Lyubushkin",
   "zh": "喷气机队将前锋尼德雷特交易到掠夺者队，换来后卫柳布什金"
+ },
+ "9.7448162": {
+  "en": "Family of NHL prospect Matthew Mayich files claim notice seeking $44.5M US in Arizona school workout collapse",
+  "zh": "NHL 球星马修·马伊奇 (Matthew Mayich) 的家人就亚利桑那州学校训练失败事宜提交索赔通知，寻求 4450 万美元赔偿"
  },
  "9.7448243": {
   "en": "Red Wings retain Simon Edvinsson, matching Kraken's 2-year, $19M US offer",
