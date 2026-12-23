@@ -1,4 +1,40 @@
 {
+ "9.7472785": {
+  "en": "Kenya declares end of Ebola outbreak after 42-day countdown",
+  "zh": "肯尼亚在42天倒计时后宣布埃博拉疫情结束"
+ },
+ "9.7472792": {
+  "en": "Russian forces attack Ukraine ahead of Christmas ceasefire, killing at least 12 people",
+  "zh": "俄罗斯军队在圣诞节停火前袭击乌克兰，造成至少12人死亡"
+ },
+ "9.7472473": {
+  "en": "Fido admits 'fraudulent' account was opened in Ottawa woman's name",
+  "zh": "Fido承认以渥太华一名女性的名义开设了“欺诈性”账户"
+ },
+ "9.7470529": {
+  "en": "Get ready for the Christmas Eve supermoon, the closest and biggest of the year",
+  "zh": "准备迎接平安夜的超级月亮，这是今年距离地球最近、个头最大的月亮"
+ },
+ "9.7470266": {
+  "en": "Historians question Stephen Harper book's treatment of Idle No More",
+  "zh": "历史学家对斯蒂芬·哈珀（Stephen Harper）一书对“不再袖手旁观”（Idle No More）运动的处理方式提出质疑"
+ },
+ "9.7472476": {
+  "en": "Movie mania was so back in 2026. That's good news for theatres",
+  "zh": "2026年，电影热潮卷土重来。这对电影院来说是个好消息。"
+ },
+ "9.7472736": {
+  "en": "Canada wins 3-2 against Sweden in world juniors pre-tournament game in Edmonton",
+  "zh": "加拿大在埃德蒙顿举行的世界青年冰球锦标赛赛前热身赛中以3-2战胜瑞典"
+ },
+ "9.7472730": {
+  "en": "Oscar-winning director and actor Clint Eastwood dead at 96",
+  "zh": "奥斯卡获奖导演兼演员克林特·伊斯特伍德去世，享年96岁"
+ },
+ "9.7472724": {
+  "en": "Oilers captain Connor McDavid and wife Lauren Kyle McDavid expecting their 1st child",
+  "zh": "油人队队长康纳·麦克戴维（Connor McDavid）和妻子劳伦·凯尔·麦克戴维（Lauren Kyle McDavid）即将迎来他们的第一个孩子"
+ },
  "9.7472685": {
   "en": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
   "zh": "特朗普在与艾森科特会面后表示，“没有立即计划”对伊朗采取新的军事行动"
@@ -11,49 +47,13 @@
   "en": "After 25 years working at Home Depot, this 102-year-old has decided — finally — to retire",
   "zh": "在 Home Depot 工作了 25 年后，这位 102 岁的老人终于决定退休"
  },
- "9.7472475": {
-  "en": "Alberta premier's approval rating sees small uptick from all-time low: poll",
-  "zh": "艾伯塔省省长的支持率从历史最低点小幅上升：民意调查"
- },
  "9.7472479": {
   "en": "Trump is caught between China and Congress on chip control bill",
   "zh": "特朗普在芯片控制法案上陷入中国和国会之间"
  },
- "9.7472305": {
-  "en": "Donut the cat has world's loudest meow, but his owners say he 'can do no wrong'",
-  "zh": "甜甜圈猫拥有世界上最大的喵叫声，但它的主人说它“不会做错”"
- },
  "9.7472406": {
   "en": "Man says he 'screamed like a newborn baby' when bitten by rat while incarcerated in St. John's",
   "zh": "男子说他在圣约翰监狱被老鼠咬伤时“像新生婴儿一样尖叫”"
- },
- "9.7472289": {
-  "en": "8-bit no more: The Legend of Zelda gets live-action look 40 years after first game",
-  "zh": "8 位不再：《塞尔达传说》在第一款游戏 40 年后推出真人版"
- },
- "9.7472171": {
-  "en": "Health Canada investigates progesterone pill Prometrium after thousands of complaints",
-  "zh": "加拿大卫生部在收到数千起投诉后对黄体酮药物 Prometrium 进行调查"
- },
- "9.7472157": {
-  "en": "SpaceX achieves its first double catch of massive Starship",
-  "zh": "SpaceX 首次双捕获大型星际飞船"
- },
- "9.7471942": {
-  "en": "Britney Spears defends Justin Timberlake amid doc backlash: 'Leave Justin alone'",
-  "zh": "布兰妮·斯皮尔斯在医生强烈反对中为贾斯汀·汀布莱克辩护：“别打扰贾斯汀”"
- },
- "9.7471215": {
-  "en": "Military abandoned fix for Snowbirds escape system years after deadly crash",
-  "zh": "在致命坠机事故发生多年后，军方放弃了对雪鸟逃生系统的改进"
- },
- "9.7472022": {
-  "en": "13-year-old boy charged with second-degree murder in woman's shooting death in west Edmonton",
-  "zh": "一名13岁男孩因在埃德蒙顿西部枪杀一名妇女而被控二级谋杀罪"
- },
- "9.7471949": {
-  "en": "Tesla exclusion from Manitoba EV rebate driven by anger toward Elon Musk, company lawyer tells court",
-  "zh": "公司律师告诉法庭，特斯拉因对埃隆·马斯克的愤怒而被排除在曼尼托巴省电动汽车补贴之外"
  },
  "9.7471934": {
   "en": "Canadian hockey players to wear generic jerseys at men's, women's world juniors",
@@ -63,21 +63,25 @@
   "en": "Canadian Rangers to help amid power outage in Aklavik, N.W.T., as 'extreme cold' slows repairs",
   "zh": "加拿大护林员在西北地区阿克拉维克停电期间提供帮助，因为“极寒”减缓了维修速度"
  },
- "9.7470399": {
-  "en": "Thinking of quitting cannabis? Here's what experts say can help",
-  "zh": "考虑戒掉大麻吗？专家认为可以提供帮助"
+ "9.7471311": {
+  "en": "Democrats outraged by Trump administration's plan to sell Red Cross building in D.C. for presidential library",
+  "zh": "民主党人对特朗普政府出售华盛顿红十字会大楼改建总统图书馆的计划感到愤怒"
  },
  "9.7472577": {
   "en": "'Je me souviens' or 'Maîtres chez nous'? Quebec premier says licence plate slogan should change",
   "zh": "“Je me souviens”还是“Maîtres chez nous”？魁北克省长表示车牌标语应该改变"
  },
- "9.7469930": {
-  "en": "'One hell of a storm, b'y:' Wind tears off part of St. John’s apartment roof",
-  "zh": "“真是一场可怕的风暴，伙计。”：大风掀掉了圣约翰斯一栋公寓楼的部分屋顶"
- },
  "9.7462778": {
   "en": "What's Yotpo, the company at the centre of a wide-reaching global data breach?",
   "zh": "Yotpo 是一家怎样的公司，这家处于广泛的全球数据泄露事件中心的公司？"
+ },
+ "1.7539500": {
+  "en": "Pentagon bars Canada from 2 low-level military exercises, general says",
+  "zh": "据一位将军透露，五角大楼禁止加拿大参加两项低级别军事演习"
+ },
+ "9.7472475": {
+  "en": "Alberta premier's approval rating sees small uptick from all-time low: poll",
+  "zh": "艾伯塔省省长的支持率从历史最低点小幅上升：民意调查"
  },
  "9.7472339": {
   "en": "Alberta government system outages leave law firms, clients scrambling",
@@ -88,24 +92,28 @@
   "zh": "2027 年世界青少年锦标赛之前需要了解什么"
  },
  "9.7472348": {
-  "en": "Driver sentenced to prison time for collision involving Doug Ford",
-  "zh": "司机因涉及道格·福特的碰撞而被判入狱"
+  "en": "Driver sentenced for collision involving Doug Ford",
+  "zh": "司机因涉及道格·福特的碰撞事故被判刑"
+ },
+ "9.7472171": {
+  "en": "Health Canada investigates progesterone pill Prometrium after thousands of complaints",
+  "zh": "加拿大卫生部在收到数千起投诉后对黄体酮药物 Prometrium 进行调查"
  },
  "9.7471926": {
   "en": "Parole denied for man who killed 5-year-old girl in London, Ont., in 2001",
   "zh": "2001 年在安大略省伦敦杀害 5 岁女孩的男子假释被拒绝"
  },
- "9.7472073": {
-  "en": "Crown drops murder charge against St. John’s woman ahead of trial",
-  "zh": "皇冠在审判前撤销对圣约翰女子的谋杀指控"
- },
  "9.7471792": {
   "en": "Real life Grinch? Sask. town's post office broken into days before Christmas",
   "zh": "现实生活中的格林奇？萨斯克。圣诞节前几天镇上的邮局被毁"
  },
- "9.7471850": {
-  "en": "WestJet Encore flight attendants vote to strike over unpaid work",
-  "zh": "西捷航空Encore的空乘人员投票决定罢工，以抗议未付报酬的工作"
+ "9.7472022": {
+  "en": "13-year-old boy charged with second-degree murder in woman's shooting death in west Edmonton",
+  "zh": "一名13岁男孩因在埃德蒙顿西部枪杀一名妇女而被控二级谋杀罪"
+ },
+ "9.7471949": {
+  "en": "Tesla exclusion from Manitoba EV rebate driven by anger toward Elon Musk, company lawyer tells court",
+  "zh": "公司律师告诉法庭，特斯拉因对埃隆·马斯克的愤怒而被排除在曼尼托巴省电动汽车补贴之外"
  },
  "9.7471845": {
   "en": "OpenAI is launching a new office in Toronto. Experts are divided over what that means for digital sovereignty",
@@ -118,6 +126,14 @@
  "9.7471574": {
   "en": "Parts of Ontario will get 'way above average' temperatures just before Christmas",
   "zh": "圣诞节前夕，安大略省部分地区的气温将“远高于平均水平”"
+ },
+ "9.7469930": {
+  "en": "'One hell of a storm, b'y:' Wind tears off part of St. John’s apartment roof",
+  "zh": "“真是一场可怕的风暴，伙计。”：大风掀掉了圣约翰斯一栋公寓楼的部分屋顶"
+ },
+ "9.7466066": {
+  "en": "The Wolfe Island ferry failed last Christmas. Reports show even minor vibrations caused shutdowns",
+  "zh": "沃尔夫岛渡轮去年圣诞节发生故障。报告显示，即使是轻微的振动也会导致停运。"
  },
  "9.7472439": {
   "en": "New academy plans to open at Algonquin College's shuttered Perth campus",
@@ -135,29 +151,29 @@
   "en": "Freezing rain, high winds expected in Ottawa through parts of Tuesday-Thursday",
   "zh": "预计周二至周四部分地区渥太华将出现冻雨和大风"
  },
+ "9.7471215": {
+  "en": "Military abandoned fix for Snowbirds escape system years after deadly crash",
+  "zh": "在致命坠机事故发生多年后，军方放弃了对雪鸟逃生系统的改进"
+ },
  "9.7471793": {
   "en": "Freezing rain expected Tuesday afternoon in parts of Ottawa Valley",
   "zh": "预计渥太华谷部分地区周二下午将有冻雨"
  },
- "9.7471762": {
-  "en": "Ontario doctor acquitted of murdering 4 patients won't face new trial",
-  "zh": "安大略省医生被判谋杀4名患者无罪，不会面临新审判"
+ "9.7470756": {
+  "en": "Metrolinx considering phased openings for 4 major GTA transit projects, CEO says",
+  "zh": "首席执行官表示，Metrolinx正在考虑分阶段开放大多伦多地区（GTA）的4个主要交通项目"
  },
- "9.7471539": {
-  "en": "Driver dead following 2-vehicle collision in Central Frontenac",
-  "zh": "中央弗朗特纳克发生两车相撞事故，一名司机死亡"
+ "9.7460637": {
+  "en": "Should Toronto host more music residencies? This is why the city says yes",
+  "zh": "多伦多是否应该举办更多音乐驻场活动？这就是市政府表示赞同的原因"
  },
- "9.7467769": {
-  "en": "How Filipino Canadians are keeping the balikbayan box tradition alive",
-  "zh": "菲律宾裔加拿大人如何传承“巴厘湾箱”传统"
+ "9.7472764": {
+  "en": "Natalie Spooner scores twice, Sceptres beat Sirens 4-2 in PWHL",
+  "zh": "娜塔莉·斯普纳梅开二度，Sceptres队在PWHL中以4-2击败Sirens队"
  },
- "9.7471327": {
-  "en": "'Je me souviens' to 'Maîtres chez nous': Quebec premier wants licence plate change",
-  "zh": "从“Je me souviens”（我记得）到“Maîtres chez nous”（我们是主人）：魁北克省长希望更改车牌"
- },
- "9.6975396": {
-  "en": "'A lot to rebuild from': Flood victims reflect on 6 months since Canada Day deluge",
-  "zh": "“需要重建的地方很多”：洪灾受害者回顾加拿大国庆日洪灾后的6个月"
+ "9.7472755": {
+  "en": "Rain, wind to lash Toronto ahead of Christmas Day, Environment Canada says",
+  "zh": "加拿大环境部表示，圣诞节前多伦多将遭遇风雨袭击"
  },
  "9.7472647": {
   "en": "Is the HST rebate creating a 'tale of two markets'? An industry group says condo buyers left out",
@@ -168,8 +184,8 @@
   "zh": "士嘉堡正在建设 10 个微型庇护所，但当地议员对项目表示担忧"
  },
  "9.7471893": {
-  "en": "TTC to close parking lots at 2 uptown Toronto stations",
-  "zh": "TTC 将关闭多伦多住宅区 2 个车站的停车场"
+  "en": "TTC to close parking lots at 2 North York stations",
+  "zh": "TTC将关闭北约克两座车站的停车场"
  },
  "9.7471810": {
   "en": "Toronto man charged after police discover $1M worth of illegal drugs",
@@ -204,28 +220,16 @@
   "zh": "司法部长下令对安大略省韦兰市男子 1988 年“摇晃婴儿”定罪重新进行审判"
  },
  "9.7471246": {
-  "en": "Man dead after being struck by vehicle in Newmarket hit and run, police say",
-  "zh": "警方称，纽马克特市一名男子被车辆撞后肇事逃逸身亡"
- },
- "9.7470839": {
-  "en": "Charlotte and Noah most popular baby names for girls and boys in 2025, province says",
-  "zh": "省称，夏洛特和诺亚是 2025 年最受女孩和男孩欢迎的婴儿名字"
- },
- "9.7470773": {
-  "en": "6 charged after series of carjackings, violent home invasions this spring, Peel police say",
-  "zh": "皮尔警方称，今年春天发生一系列劫车和暴力入室盗窃案后，六人被指控"
- },
- "9.7463051": {
-  "en": "Oshawa's new mayor says city would benefit 'tremendously' if Durham region disbanded",
-  "zh": "奥沙瓦新市长表示，如果达勒姆地区解散，该市将受益匪浅"
- },
- "9.7471162": {
-  "en": "Why AI could 'crack the internet' and why Toronto experts want new security 'literally tomorrow'",
-  "zh": "为什么人工智能可以“破解互联网”以及为什么多伦多专家想要“真正的明天”新的安全"
+  "en": "Man, 71, dead after being struck by 2 vehicles in Newmarket, police say",
+  "zh": "警方称，一名71岁男子在纽马克特被两辆车撞倒后死亡"
  },
  "9.7471084": {
   "en": "Where is winter? Toronto marks solstice with a mild forecast",
   "zh": "冬天在哪里？多伦多以温和的天气预报庆祝夏至"
+ },
+ "9.7471023": {
+  "en": "Niagara town overwhelmed in summer floods releases video game teaching families to become StormSmart",
+  "zh": "尼亚加拉镇在夏季洪水中不堪重负，发布视频游戏，教导家庭如何成为“StormSmart”（防洪达人）"
  },
  "9.7471990": {
   "en": "Hamilton Conservation Authority issues flood watch for Wednesday",
@@ -234,10 +238,6 @@
  "9.7471978": {
   "en": "Hamilton police hunt for man who hit officer 'several times in the head,' stole and crashed cruiser",
   "zh": "汉密尔顿警方正在追捕一名“多次击中警官头部”、偷窃并撞毁巡洋舰的男子"
- },
- "9.7471779": {
-  "en": "Pedestrian seriously injured in crash in Hamilton's east end, police say",
-  "zh": "警方称，一名行人因在汉密尔顿东端发生的车祸而受重伤"
  },
  "CBMitAFBVV95cUxOSy1nZDVLOGtzbjRRR1hXYVhrNi1ZM1VKTG9YbTN6dlBhTmNxYmVaWi0tWnR2OHlDUkxWU3RrQ0NRMUliT3FnWmIwcl9hYzd1SllYVXFOVmYySFQ0cFozeThUSzl3ZFo0blBGNnN3VXNGY21DS1BTekZ5X2RWdDhEU3N1U0x0SkRIbGR6bGFoMHNIakxuQTNUV0RQTTZXeENOeDM5TDlueW5ZVXJYY0VIQllkQkM": {
   "en": "Burlington robbery charge follows theft of beer and ice cream",
@@ -307,9 +307,17 @@
   "en": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
   "zh": "在与古巴的紧张局势恶化之际，美国军方在加勒比海进行演习"
  },
+ "9.7472157": {
+  "en": "SpaceX achieves its first double catch of massive Starship",
+  "zh": "SpaceX 首次双捕获大型星际飞船"
+ },
  "9.7472136": {
   "en": "Kevin Durant's attorney slams Nike decision to terminate deal",
   "zh": "凯文·杜兰特的律师猛烈抨击耐克终止交易的决定"
+ },
+ "9.7471942": {
+  "en": "Britney Spears defends Justin Timberlake amid doc backlash: 'Leave Justin alone'",
+  "zh": "布兰妮·斯皮尔斯在医生强烈反对中为贾斯汀·汀布莱克辩护：“别打扰贾斯汀”"
  },
  "9.7462913": {
   "en": "IN PHOTOS | Christmas season sights",
@@ -323,10 +331,6 @@
   "en": "UN Security Council appoints temporary caretaker after multiple failed votes for next secretary general",
   "zh": "在多轮投票未能选出下一任秘书长后，联合国安理会任命临时看守人"
  },
- "9.7471311": {
-  "en": "Democrats outraged by Trump administration's plan to sell Red Cross building in D.C. for presidential library",
-  "zh": "民主党人对特朗普政府出售华盛顿红十字会大楼改建总统图书馆的计划感到愤怒"
- },
  "9.7471307": {
   "en": "China warns of countermeasures if U.S. proceeds with AI export controls passed by Congress",
   "zh": "如果美国继续实施国会通过的人工智能出口管制，中国警告将采取反制措施"
@@ -339,25 +343,17 @@
   "en": "Trump meets new Israeli PM — and may find more agreement with him than Netanyahu",
   "zh": "特朗普会见以色列新总理——可能会发现他与内塔尼亚胡的共识更多"
  },
- "9.7470739": {
-  "en": "German, Norwegian fans bring pride to World Juniors exhibition game in Blackfalds, Alta.",
-  "zh": "德国和挪威球迷为在阿尔塔省布莱克福兹举行的世界青少年表演赛感到自豪。"
- },
  "9.7470986": {
   "en": "Grieving families celebrate as senior Lebanese officials indicted in deadly Beirut port explosion",
   "zh": "悲痛的家庭庆祝黎巴嫩高级官员在致命的贝鲁特港口爆炸中被起诉"
  },
- "9.7470720": {
-  "en": "Man who killed 10 people in Buffalo supermarket because they were Black convicted of hate crimes",
-  "zh": "因种族仇恨在布法罗超市杀害10名黑人的男子被判犯有仇恨罪"
+ "9.7472708": {
+  "en": "Second deadly landslide in Peru kills 23 people | Hanomansing Live",
+  "zh": "秘鲁发生第二起致命山体滑坡，造成23人死亡 | Hanomansing Live"
  },
- "9.7470644": {
-  "en": "Police shoot 2 polar bears in Iceland, killing what was likely a mother and cub",
-  "zh": "冰岛警方射杀2只北极熊，死者很可能是一只母熊和幼崽"
- },
- "9.7470128": {
-  "en": "Joanne Young calls for change after ex-husband sentenced to life in prison for drugging, raping her",
-  "zh": "前夫因下药并强奸她而被判处无期徒刑后，Joanne Young呼吁变革"
+ "9.7472126": {
+  "en": "Whale protections mean little as B.C. oil tanker traffic set to surge: oceans expert",
+  "zh": "海洋专家：随着不列颠哥伦比亚省油轮交通即将激增，鲸鱼保护措施意义不大"
  },
  "9.7462500": {
   "en": "How Scott Moe's relationship with Mark Carney came into focus in 2026",
@@ -403,10 +399,6 @@
   "en": "Carney says he will be working on U.S. trade deal over the holidays",
   "zh": "卡尼表示，他将在假期期间致力于美国贸易协议"
  },
- "9.7468037": {
-  "en": "France says Canada declined extradition request for Hassan Diab over 1980 bombing",
-  "zh": "法国称加拿大拒绝引渡哈桑·迪亚卜 1980 年爆炸案"
- },
  "9.7463805": {
   "en": "Random police stops in Quebec unjustifiably violate Black drivers’ rights, Supreme Court rules",
   "zh": "最高法院裁定，魁北克警察随机停车无理侵犯黑人司机的权利"
@@ -414,14 +406,6 @@
  "9.7464916": {
   "en": "Funeral home sanctioned in U.S. over alleged Mafia ties is tenant of Canadian senator's family",
   "zh": "殡仪馆因涉嫌黑手党关系而在美国受到制裁，该殡仪馆是加拿大参议员家人的租户"
- },
- "9.7466004": {
-  "en": "Liberals' lawful access bill receives royal assent, but its troubles aren't over",
-  "zh": "自由党的合法准入法案获得皇室同意，但麻烦尚未结束"
- },
- "9.7466175": {
-  "en": "Poilievre calls for harsher punishment after Carney's $100 ethics violation fine",
-  "zh": "Poilievre 呼吁对卡尼 100 美元违反道德行为罚款后给予更严厉的处罚"
  },
  "9.7470896": {
   "en": "Ottawa's AI course for average Canadians is the length of The Great Gatsby",
@@ -482,14 +466,6 @@
  "9.7464244": {
   "en": "Canada's population grew 0.1% in 3rd quarter — the second-lowest rate ever for that time frame",
   "zh": "加拿大第三季度人口增长 0.1%——同期第二低增长率"
- },
- "9.7463827": {
-  "en": "Oil and gas mergers and acquisitions surged in Canada in 2026, boosted by high crude prices, policy shifts",
-  "zh": "受高油价、政策转变推动，2026年加拿大油气并购激增"
- },
- "9.7463053": {
-  "en": "Home prices are falling. So why is housing still so unaffordable?",
-  "zh": "房价正在下跌。那么，为什么住房仍然如此难以负担呢？"
  },
  "9.7463643": {
   "en": "Wintering monarch butterflies in Mexico",
@@ -567,6 +543,14 @@
   "en": "Bizarre 'hot lips' mushroom found in N.S. could be a first for Canada",
   "zh": "在新斯科舍省发现的奇异“热唇”蘑菇可能是加拿大首例"
  },
+ "9.7467985": {
+  "en": "In pain? Sad music could help you feel better, study finds",
+  "zh": "研究发现，如果感到痛苦，悲伤的音乐可以帮助您感觉好些。"
+ },
+ "9.7470399": {
+  "en": "Thinking of quitting cannabis? Here's what experts say can help",
+  "zh": "考虑戒掉大麻吗？专家认为可以提供帮助"
+ },
  "9.7470269": {
   "en": "Fake nurse committed crimes under 'cloud of grief,' defence says",
   "zh": "辩护律师称，冒牌护士是在“悲痛情绪”下犯罪的"
@@ -627,13 +611,13 @@
   "en": "Report finds nearly 18,000 people received MAID in 2025, annual number may be stabilizing",
   "zh": "报告发现2025年将有近18,000人获得MAID，年度数字可能趋于稳定"
  },
- "9.7462604": {
-  "en": "U.S. FDA approves first multi-cancer blood test",
-  "zh": "美国 FDA 批准首个多种癌症血液检测"
- },
  "9.7465415": {
   "en": "Dr. Peter Lin looks at the dangers behind AI toys",
   "zh": "Peter Lin博士剖析人工智能玩具背后的危险"
+ },
+ "9.7472289": {
+  "en": "8-bit no more: The Legend of Zelda gets live-action look 40 years after first game",
+  "zh": "8 位不再：《塞尔达传说》在第一款游戏 40 年后推出真人版"
  },
  "9.7471665": {
   "en": "Richard Portnow, actor best known for role in The Sopranos, dead at 79",
@@ -679,10 +663,6 @@
   "en": "Acclaimed Montreal-born actress Geneviève Bujold dies at 84",
   "zh": "出生于蒙特利尔的著名女演员 Geneviève Bujold 去世，享年 84 岁"
  },
- "9.7466107": {
-  "en": "Meryl Streep's voice as Aslan causing uproar among Narnia fans",
-  "zh": "梅丽尔·斯特里普饰演阿斯兰的声音在纳尼亚迷中引起轩然大波"
- },
  "9.7465874": {
   "en": "Justin Trudeau gushes over 'fabulous' relationship with Katy Perry",
   "zh": "贾斯汀·特鲁多滔滔不绝地谈论与凯蒂·佩里的“美妙”关系"
@@ -695,10 +675,6 @@
   "en": "Carly Rae Jepsen is everywhere right now — even Vice City",
   "zh": "卡莉·蕾·杰普森现在无处不在——甚至在《侠盗猎车手：罪恶都市》中也有她的身影"
  },
- "9.7463914": {
-  "en": "Prince Harry and Meghan share relaxed family photo for the holidays",
-  "zh": "哈里王子和梅根分享假期轻松的全家福"
- },
  "9.7461078": {
   "en": "Avengers: Doomsday is stupid. That's not the worst of it",
   "zh": "复仇者联盟：世界末日是愚蠢的。这还不是最糟糕的"
@@ -706,6 +682,10 @@
  "9.7454221": {
   "en": "Dune: Part Three has a Zendaya problem",
   "zh": "《沙丘3》存在一个赞达亚问题"
+ },
+ "9.7471573": {
+  "en": "Canada's sport industry awaits what changes will come with $2.5 billion funding infusion",
+  "zh": "加拿大体育产业正翘首以待25亿加元资金注入将带来哪些变化"
  },
  "9.7472387": {
   "en": "Canadian boxing takes centre stage as Thibeault defends middleweight belts against Watpool in Dubai",
@@ -731,29 +711,13 @@
   "en": "Olympic champion Meillard wins World Cup slalom after Pinheiro Braathen loses rhythm on fast run",
   "zh": "皮涅罗·布拉森(Pinheiro Braathen)在快跑中失去节奏后，奥运会冠军梅拉德赢得了世界杯回转赛"
  },
- "9.7470857": {
-  "en": "CF Montreal selects midfielder Osato Enabulele first overall in MLS SuperDraft",
-  "zh": "蒙特利尔足球俱乐部在美国职业足球大联盟超级选秀中以第一顺位选中中场球员奥萨托·埃纳布雷莱"
- },
- "9.7470701": {
-  "en": "Costa Rican swim coach of 3-time Olympic medallist Claudia Poll barred for life",
-  "zh": "哥斯达黎加3届奥运会奖牌得主克劳迪娅·波尔的游泳教练被终身禁赛"
- },
  "9.7470491": {
   "en": "Murray-Boyles credits lifestyle changes for strong run with Raptors",
   "zh": "Murray-Boyles 将在猛龙队的出色表现归功于生活方式的改变"
  },
- "9.7470506": {
-  "en": "U.S. picked to host Billie Jean King Cup final 8 in multi-year agreement",
-  "zh": "美国通过多年协议获选主办比利·简·金杯决赛8强赛"
- },
  "9.7470374": {
   "en": "Blue Jays tumble down standings a year after reaching World Series",
   "zh": "蓝鸟队在打入世界大赛一年后排名下滑"
- },
- "9.7470218": {
-  "en": "Can Canada end its world junior gold medal drought on home ice?",
-  "zh": "加拿大能否在家门口的冰场上结束其世界青年冰球锦标赛金牌的“旱灾”？"
  },
  "9.7470087": {
   "en": "PWHL stars share their most memorable Christmas gifts",
@@ -798,5 +762,41 @@
  "9.7460083": {
   "en": "Why Oilers goalie Devon Levi holds Carleton Place close to his heart",
   "zh": "为什么油人队守门员德文·莱维 (Devon Levi) 将卡尔顿广场 (Carleton Place) 铭记于心"
+ },
+ "9.7459850": {
+  "en": "Respect earned between Oilers and Sens after Edmonton ekes out 1-0 overtime win",
+  "zh": "埃德蒙顿队以 1-0 的加时赛胜利险胜后，油人队与参议员队之间赢得了相互尊重"
+ },
+ "9.7455480": {
+  "en": "Breaking down what Connor McDavid needs to do to catch Gretzky, Lemieux or Yzerman's best seasons",
+  "zh": "分析康纳·麦克戴维需要做些什么才能追上格雷茨基、勒米厄或伊泽尔曼的最佳赛季"
+ },
+ "9.7457187": {
+  "en": "Edmonton Oilers atop NHL standings after rare win in Buffalo",
+  "zh": "埃德蒙顿油人队在布法罗取得罕见胜利后登上NHL积分榜榜首"
+ },
+ "9.7454476": {
+  "en": "‘A little reckless': NHLers on the benefits, drawbacks of beer league hockey",
+  "zh": "“有点鲁莽”：NHL球员谈啤酒联赛冰球的益处和弊端"
+ },
+ "9.7452737": {
+  "en": "Oilers star Connor McDavid named Canada’s athlete of the year for first time",
+  "zh": "油人队明星康纳·麦克戴维首次当选加拿大年度最佳运动员"
+ },
+ "9.7451497": {
+  "en": "In rare move, Canada adds 16-year-old Maddox Schultz to world junior roster",
+  "zh": "加拿大罕见地将 16 岁的马多克斯·舒尔茨（Maddox Schultz）列入世界青年队名单"
+ },
+ "9.7450992": {
+  "en": "Hockey Canada names 13 first-round NHL draft picks to world junior roster for Alberta tourney",
+  "zh": "加拿大冰球协会为阿尔伯塔省锦标赛的世界青年队大名单选定了13名NHL首轮选秀球员"
+ },
+ "9.7445619": {
+  "en": "Who's the Canadian athlete of the year?",
+  "zh": "谁是加拿大年度最佳运动员？"
+ },
+ "9.7472403": {
+  "en": "Scotia Place on track for Calgary Flames’ next season: project lead",
+  "zh": "项目负责人：Scotia Place有望按计划为卡尔加里火焰队下赛季做好准备"
  }
 }
