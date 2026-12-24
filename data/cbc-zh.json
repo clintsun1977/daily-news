@@ -1,4 +1,44 @@
 {
+ "9.7473953": {
+  "en": "Canadian Blood Services says it's responding to cybersecurity incident as donor centres remain open",
+  "zh": "加拿大血液服务局表示，在献血中心保持开放的同时，该机构正在应对网络安全事件。"
+ },
+ "9.7473887": {
+  "en": "Christmas ceasefire start time passes after day of deadly Russian bombing",
+  "zh": "在俄罗斯实施致命轰炸一天后，圣诞停火的开始时间已过"
+ },
+ "9.7473844": {
+  "en": "Menorahs barred from city halls in Quebec, but not all municipalities are complying",
+  "zh": "魁北克省禁止在市政厅摆放烛台，但并非所有市镇都遵守这一规定"
+ },
+ "9.7473839": {
+  "en": "Alberta gov't says more system outages possible; NDP calls for more accountability from province",
+  "zh": "艾伯塔省政府表示可能还会发生更多系统中断；新民主党呼吁该省承担更多责任"
+ },
+ "9.7472176": {
+  "en": "8 deaths in 1 day on northern Ontario highways prompt calls for urgent action",
+  "zh": "安省北部高速公路一天内有 8 人死亡，呼吁采取紧急行动"
+ },
+ "9.7473513": {
+  "en": "Retired Winnipeg couple 'cried all night' after fraudsters drained savings account",
+  "zh": "温尼伯退休夫妇的储蓄账户被骗子掏空后“哭了一整夜”"
+ },
+ "9.7473725": {
+  "en": "2026: The sports year in pictures",
+  "zh": "2026 年：体育盛事图集"
+ },
+ "9.7473589": {
+  "en": "Plan bee: Alberta MP proposes private member's bill aimed at protecting Canadian honey industry",
+  "zh": "备选方案：艾伯塔省议员提出旨在保护加拿大蜂蜜行业的私人议员法案"
+ },
+ "9.7473661": {
+  "en": "Bank of Canada saw 'clear consensus' for December interest-rate hike despite falling gas prices",
+  "zh": "尽管天然气价格下跌，但加拿大央行仍认为12月加息存在“明确共识”"
+ },
+ "9.7471871": {
+  "en": "Flu, COVID-19 may be unwelcome guests at holiday gatherings. Will hospitals feel a Christmas crunch?",
+  "zh": "流感、新冠肺炎可能是节日聚会中不受欢迎的“客人”。医院是否会面临圣诞节的压力？"
+ },
  "9.7473333": {
   "en": "Reality TV star Bam Margera arrested for suspected DUI at Florida gas station",
   "zh": "电视真人秀明星巴姆·马格拉因涉嫌在佛罗里达州加油站酒后驾车被捕"
@@ -7,29 +47,73 @@
   "en": "4 youths accused of killing 16-year-old Calgary boy to go on trial for 1st-degree murder",
   "zh": "被控杀害 16 岁卡尔加里男孩的 4 名青少年将因一级谋杀罪受审"
  },
- "9.7472386": {
-  "en": "Dog owners beware: experts say warm weather is extending tick season",
-  "zh": "狗主人要小心：专家称温暖的天气正在延长蜱虫季节"
- },
  "9.7473178": {
   "en": "Psych assessment team says man accused of murder, storing body parts in bins mentally unfit to stand trial",
   "zh": "心理评估小组称，被控谋杀、将身体部位存放在箱子里的男子精神不适合接受审判"
  },
+ "9.7472971": {
+  "en": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+  "zh": "独立评估员称，人性化人工智能代理撒谎、欺骗的程度超出了公司所知"
+ },
+ "9.7471693": {
+  "en": "What is Tibb’s Eve, N.L.’s unique Christmas holiday?",
+  "zh": "荷兰蒂布之夜独特的圣诞假期是什么？"
+ },
+ "9.7472792": {
+  "en": "Russian drone strike hit Canadian diplomatic housing in Kyiv, Anand confirms",
+  "zh": "阿南德证实，俄罗斯无人机袭击了基辅的加拿大外交官邸"
+ },
+ "9.7471038": {
+  "en": "Still not sure how to prepare for a cyberattack? Your questions, answered",
+  "zh": "仍然不确定如何准备网络攻击？您的问题，已解答"
+ },
+ "9.7473608": {
+  "en": "IN PHOTOS | Biggest Supermoon of 2026",
+  "zh": "图集 | 2026年最大超级月亮"
+ },
+ "9.7473146": {
+  "en": "Clint Eastwood tributes: Hollywood stars celebrate icon's legacy",
+  "zh": "克林特·伊斯特伍德致敬：好莱坞明星庆祝偶像的遗产"
+ },
+ "1.7539500": {
+  "en": "Pentagon bars Canada from 2 low-level military exercises, general says",
+  "zh": "据一位将军透露，五角大楼禁止加拿大参加两项低级别军事演习"
+ },
+ "9.7473836": {
+  "en": "Police urge caution after several crashes near Whistler, B.C., amid slippery conditions",
+  "zh": "在不列颠哥伦比亚省惠斯勒附近发生多起车祸后，警方敦促人们在路面湿滑的情况下谨慎驾驶。"
+ },
+ "9.7473489": {
+  "en": "N.L. woman receives 22-month jail term for impersonating a nurse, deceiving employers",
+  "zh": "纽芬兰省一名女子因冒充护士、欺骗雇主而被判处22个月监禁"
+ },
+ "9.7473553": {
+  "en": "Torbay, N.L., boil water order continuing through the holidays after snowstorm",
+  "zh": "纽芬兰省托贝镇在暴风雪后的假期期间继续执行煮沸水令"
+ },
+ "9.7473425": {
+  "en": "Red rose named in Windsor, Ont., after Paul Martin's mother to be included in his state funeral",
+  "zh": "安大略省温莎市以保罗·马丁（Paul Martin）母亲的名字命名的一种红玫瑰将被用于他的国葬仪式"
+ },
+ "9.7473394": {
+  "en": "Town's chief positivity officer, who spread optimism through Newmarket, Ont., dies at 53",
+  "zh": "在安省纽马基特传播乐观情绪的小镇首席积极官去世，享年 53 岁"
+ },
+ "9.7472386": {
+  "en": "Dog owners beware: experts say warm weather is extending tick season",
+  "zh": "狗主人要小心：专家称温暖的天气正在延长蜱虫季节"
+ },
  "9.7472883": {
-  "en": "Canada's real GDP up 0.2 per cent in October as resource extraction surges: StatCan",
-  "zh": "由于资源开采激增，加拿大 10 月份实际 GDP 增长 0.2%：StatCan"
- },
- "9.7472151": {
-  "en": "Gift a hike, reuse old calendars: Simple ways to make your holiday celebrations more sustainable",
-  "zh": "赠送徒步旅行礼物，重复使用旧日历：让您的节日庆祝活动更加可持续的简单方法"
- },
- "9.7472820": {
-  "en": "N.W.T. offering financial aid, reimbursing hamlet after Aklavik power emergency",
-  "zh": "西北地区提供财政援助，在阿克拉维克电力紧急情况后补偿村庄"
+  "en": "Economy rebounds in October but Q4 is tracking below Bank of Canada's forecast",
+  "zh": "经济在10月份出现反弹，但第四季度的表现低于加拿大央行的预测"
  },
  "9.7461684": {
-  "en": "Alberta Premier Danielle Smith reflects on referendum, party unity and municipality oversight",
-  "zh": "艾伯塔省省长丹妮尔·史密斯反思公投、政党团结和市政府监督"
+  "en": "Q&A with Premier Danielle Smith: Reflections on the referendum, party harmony and municipal issues",
+  "zh": "与省长丹尼尔·史密斯 (Danielle Smith) 的问答：关于全民公投、党内和谐与市政问题的思考"
+ },
+ "9.7470266": {
+  "en": "Historians question Stephen Harper book's treatment of Idle No More",
+  "zh": "历史学家对斯蒂芬·哈珀（Stephen Harper）一书对“不再袖手旁观”（Idle No More）运动的处理方式提出质疑"
  },
  "9.7472473": {
   "en": "Fido admits 'fraudulent' account was opened in Ottawa woman's name",
@@ -39,93 +123,17 @@
   "en": "Movie mania was so back in 2026. That's good news for theatres",
   "zh": "2026年，电影热潮卷土重来。这对电影院来说是个好消息。"
  },
- "9.7470266": {
-  "en": "Historians question Stephen Harper book's treatment of Idle No More",
-  "zh": "历史学家对斯蒂芬·哈珀（Stephen Harper）一书对“不再袖手旁观”（Idle No More）运动的处理方式提出质疑"
+ "9.7473813": {
+  "en": "Behind Calgary’s boozy Shipnog Christmas tradition",
+  "zh": "卡尔加里狂欢的“Shipnog”圣诞传统背后的故事"
  },
- "9.7467985": {
-  "en": "In pain? Sad music could help you feel better, study finds",
-  "zh": "研究发现，如果感到痛苦，悲伤的音乐可以帮助您感觉好些。"
+ "9.7473517": {
+  "en": "Rain and near-record temperatures in Christmas Eve forecast raise water worries in Ottawa",
+  "zh": "平安夜降雨和接近历史纪录的高温预报引发渥太华对洪水的担忧"
  },
- "9.7464149": {
-  "en": "How wild rice, one of the world's most simple foods, reached luxury status",
-  "zh": "世界上最简单的食物之一菰米如何达到奢侈的地位"
- },
- "9.7470529": {
-  "en": "How to see the year's biggest supermoon just before Christmas",
-  "zh": "如何在圣诞节前观看一年中最大的超级月亮"
- },
- "9.7472126": {
-  "en": "Whale protections mean little as B.C. oil tanker traffic set to surge: oceans expert",
-  "zh": "海洋专家：随着不列颠哥伦比亚省油轮交通即将激增，鲸鱼保护措施意义不大"
- },
- "9.7473146": {
-  "en": "Clint Eastwood tributes: Hollywood stars celebrate icon's legacy",
-  "zh": "克林特·伊斯特伍德致敬：好莱坞明星庆祝偶像的遗产"
- },
- "9.7462778": {
-  "en": "What's Yotpo, the company at the centre of a wide-reaching global data breach?",
-  "zh": "Yotpo 是一家怎样的公司，这家处于广泛的全球数据泄露事件中心的公司？"
- },
- "9.7460348": {
-  "en": "Russian drone strike hit Canadian diplomatic housing in Kyiv, Anand confirms",
-  "zh": "阿南德证实，俄罗斯无人机袭击了基辅的加拿大外交官邸"
- },
- "9.7436804": {
-  "en": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-  "zh": "独立评估员称，人性化人工智能代理撒谎、欺骗的程度超出了公司所知"
- },
- "1.7539500": {
-  "en": "Pentagon bars Canada from 2 low-level military exercises, general says",
-  "zh": "据一位将军透露，五角大楼禁止加拿大参加两项低级别军事演习"
- },
- "9.7473394": {
-  "en": "Town's chief positivity officer, who spread optimism through Newmarket, Ont., dies at 53",
-  "zh": "在安省纽马基特传播乐观情绪的小镇首席积极官去世，享年 53 岁"
- },
- "9.7471693": {
-  "en": "What is Tibb’s Eve, N.L.’s unique Christmas holiday?",
-  "zh": "荷兰蒂布之夜独特的圣诞假期是什么？"
- },
- "9.7472357": {
-  "en": "New database found a growing number of AI 'fabrication defence' cases. Is it a problem for Canada's courts?",
-  "zh": "新数据库发现越来越多的人工智能“制造防御”案例。这对加拿大法院来说是个问题吗？"
- },
- "9.7472176": {
-  "en": "8 deaths in 1 day on northern Ontario highways prompt calls for urgent action",
-  "zh": "安省北部高速公路一天内有 8 人死亡，呼吁采取紧急行动"
- },
- "9.7472736": {
-  "en": "Canada wins 3-2 against Sweden in world juniors pre-tournament game in Edmonton",
-  "zh": "加拿大在埃德蒙顿举行的世界青年冰球锦标赛赛前热身赛中以3-2战胜瑞典"
- },
- "9.7472724": {
-  "en": "Oilers captain Connor McDavid and wife Lauren Kyle McDavid expecting their 1st child",
-  "zh": "油人队队长康纳·麦克戴维（Connor McDavid）和妻子劳伦·凯尔·麦克戴维（Lauren Kyle McDavid）即将迎来他们的第一个孩子"
- },
- "9.7472675": {
-  "en": "Quebec says municipal buildings cannot display menorahs",
-  "zh": "魁北克省规定市政建筑不得展示烛台"
- },
- "9.7472125": {
-  "en": "After 25 years working at Home Depot, this 102-year-old has decided — finally — to retire",
-  "zh": "在 Home Depot 工作了 25 年后，这位 102 岁的老人终于决定退休"
- },
- "9.7472475": {
-  "en": "Alberta premier's approval rating sees small uptick from all-time low: poll",
-  "zh": "艾伯塔省省长的支持率从历史最低点小幅上升：民意调查"
- },
- "9.7471845": {
-  "en": "OpenAI is launching a new office in Toronto. Experts are divided over what that means for digital sovereignty",
-  "zh": "OpenAI 将在多伦多设立新办事处。专家们对于这对数字主权意味着什么存在分歧"
- },
- "9.7472577": {
-  "en": "Could Quebec's 'Je me souviens' licence plate slogan change? The premier says it should",
-  "zh": "魁北克省的车牌标语“Je me souviens”会改变吗？总理说应该"
- },
- "9.7469930": {
-  "en": "'One hell of a storm, b'y:' Wind tears off part of St. John’s apartment roof",
-  "zh": "“真是一场可怕的风暴，伙计。”：大风掀掉了圣约翰斯一栋公寓楼的部分屋顶"
+ "9.7473600": {
+  "en": "4 charged in 2023 death of Jonathan Logan in Renfrew, Ont.",
+  "zh": "4人因2023年安大略省伦弗鲁的Jonathan Logan死亡案被起诉。"
  },
  "9.7466066": {
   "en": "The Wolfe Island ferry failed last Christmas. Reports show even minor vibrations caused shutdowns",
@@ -151,17 +159,21 @@
   "en": "Military abandoned fix for Snowbirds escape system years after deadly crash",
   "zh": "在致命坠机事故发生多年后，军方放弃了对雪鸟逃生系统的改进"
  },
- "9.7471793": {
-  "en": "Freezing rain expected Tuesday afternoon in parts of Ottawa Valley",
-  "zh": "预计渥太华谷部分地区周二下午将有冻雨"
+ "9.7473808": {
+  "en": "2 Brampton men killed in crash that left 4 dead in northern Ontario: police",
+  "zh": "警方：安大略省北部发生车祸，造成4人死亡，其中2人为布兰普顿男子"
  },
- "9.7471934": {
-  "en": "Canadian hockey players to wear generic jerseys at men's, women's world juniors",
-  "zh": "加拿大冰球运动员将在男子和女子青年世锦赛上穿着无品牌标识的球衣"
+ "9.7473523": {
+  "en": "Toronto readies for high winds, freezing rain ahead of Christmas",
+  "zh": "多伦多为圣诞节前的大风和冻雨做好准备"
+ },
+ "9.7473520": {
+  "en": "2 arrested in fraud probe involving over 13,000 gift cards, police say",
+  "zh": "警方称，在涉及1.3万多张礼品卡的欺诈调查中，有2人被捕。"
  },
  "9.7473196": {
-  "en": "Child under 12 in life-threatening condition after Mississauga stabbing: police",
-  "zh": "密西沙加刺伤事件后，12岁以下儿童有生命危险：警方"
+  "en": "Boy under 12 in stable condition after Mississauga stabbing: police",
+  "zh": "警方：密西沙加持刀伤人事件中，12岁以下男童情况稳定"
  },
  "9.7470756": {
   "en": "Metrolinx considering phased openings for 4 major Toronto transit projects, CEO says",
@@ -175,17 +187,13 @@
   "en": "Natalie Spooner scores twice, Sceptres beat Sirens 4-2 in PWHL",
   "zh": "娜塔莉·斯普纳梅开二度，Sceptres队在PWHL中以4-2击败Sirens队"
  },
- "9.7472755": {
-  "en": "Rain, wind to lash Toronto ahead of Christmas Day, Environment Canada says",
-  "zh": "加拿大环境部表示，圣诞节前多伦多将遭遇风雨袭击"
- },
  "9.7472647": {
   "en": "Is the HST rebate creating a 'tale of two markets'? An industry group says condo buyers left out",
   "zh": "HST 退税是否会造成“两个市场的故事”？一个行业组织称公寓买家被排除在外"
  },
  "9.7472430": {
-  "en": "10 micro-shelters under construction in Scarborough, but local councillor concerned about project",
-  "zh": "士嘉堡正在建设 10 个微型庇护所，但当地议员对项目表示担忧"
+  "en": "10 micro-shelters under construction in Scarborough, but local councillor has concerns",
+  "zh": "斯卡伯勒正在建造10个微型住所，但当地议员对此表示担忧"
  },
  "9.7472348": {
   "en": "Driver sentenced for collision involving Doug Ford",
@@ -195,9 +203,9 @@
   "en": "TTC to close parking lots at 2 North York stations",
   "zh": "TTC将关闭北约克两座车站的停车场"
  },
- "9.7471810": {
-  "en": "Toronto man charged after police discover $1M worth of illegal drugs",
-  "zh": "多伦多男子被控，警方发现价值100万元的非法毒品"
+ "9.7471845": {
+  "en": "OpenAI is launching a new office in Toronto. Experts are divided over what that means for digital sovereignty",
+  "zh": "OpenAI 将在多伦多设立新办事处。专家们对于这对数字主权意味着什么存在分歧"
  },
  "9.7469480": {
   "en": "Auto thefts down, safety concerns persist: Peel's police chief reflects on 2026",
@@ -207,25 +215,13 @@
   "en": "Parts of Ontario will get 'way above average' temperatures just before Christmas",
   "zh": "圣诞节前夕，安大略省部分地区的气温将“远高于平均水平”"
  },
- "9.7471605": {
-  "en": "Toronto Sceptres place captain Renata Fast on long-term injured reserve after crash at the boards",
-  "zh": "多伦多 Sceptres 队队长 Renata Fast 在撞到挡板后进入长期伤病名单"
+ "9.7473941": {
+  "en": "Where to celebrate New Year's Eve in Toronto",
+  "zh": "多伦多哪里适合庆祝除夕夜"
  },
- "9.7471554": {
-  "en": "Woman found dead after explosion at Richmond Hill believed to be encampment site: police",
-  "zh": "警方称，一名女子在疑似露营地的列治文山爆炸事件后被发现死亡"
- },
- "9.7460554": {
-  "en": "Tiny worlds: why some Torontonians are taking refuge in miniatures",
-  "zh": "微小的世界：为什么一些多伦多人躲在微型世界里"
- },
- "9.7471038": {
-  "en": "Still not sure how to prepare for a cyberattack? Your questions, answered",
-  "zh": "仍然不确定如何准备网络攻击？您的问题，已解答"
- },
- "9.7470827": {
-  "en": "Feds insist new Canada-India immigration pact fast-tracks applications. Opposition MPs want the details",
-  "zh": "联邦政府坚持认为，新的加印移民协议将加快申请处理速度。反对党议员希望了解详情"
+ "9.7473623": {
+  "en": "Can Toronto's new council cover a $1.1-billion budget hole?",
+  "zh": "多伦多新一届市议会能否填补11亿加元的预算缺口？"
  },
  "9.7472861": {
   "en": "Niagara under snow squall watch with severe weather alert for southeast region, Environment Canada says",
@@ -239,13 +235,41 @@
   "en": "Facebook played 'integral role' in arrest of man who assaulted officer and stole his car, Hamilton police say",
   "zh": "汉密尔顿警方称，Facebook 在逮捕袭击警察并偷车的男子过程中发挥了“不可或缺的作用”"
  },
- "CBMiogFBVV95cUxQS2JKaHRRRENyaktHVFdqbmVLc0ZsY19iSTV2R0xRbnZlSVVWcXFRZzgyOWpaX2VvTmN1NlF3ekxGVDZGX3ZqWjFlQkNKal9Mc1o1amxnamxYRGVmdkNKZXZCLU9zeG55RklFbWFDb2xpN2pINXVtc1NiWTVpV2pJZEhLaWNQMWpOcjhHV0JNWl9iNk1QY3lCUlhHZGtWZlhYV3c": {
-  "en": "Power outage closes Oakville Town Hall today, Dec. 23",
-  "zh": "12 月 23 日今天奥克维尔市政厅停电"
+ "9.7471023": {
+  "en": "Niagara town overwhelmed in summer floods releases video game teaching families to become StormSmart",
+  "zh": "尼亚加拉镇夏季洪水泛滥，发布视频游戏，教导家庭如何成为“StormSmart”（防洪达人）"
+ },
+ "CBMizAFBVV95cUxPNUZoeGlDSTV3ZS15VnpKTjdoOWRSMHBIQ2xJa2JTdG0yQ09zbWM0TlNYTFhlVE9XYlNwN2JoUF9OQ1R1S1NsdmpwZGY3NkF3cXJPeUlQeXRjWVp1cHJXa1FwOFRiZ1BBYkltX2tVMTJPTmI2M0N5aElWckJlUDBZOFZ6MER6aXhaWl9leWc2dXVJNHhUc1ktWGlHenA3R2xic0x6YWdYam5KMEtlOHl6czNpb2EtNDdyNlFydjg5aW1XVWtFNmgzTmlGWnU": {
+  "en": "Burlington loses another piece of its history: the story of two family properties",
+  "zh": "伯灵顿又失去了一段历史：两个家族房产的故事"
+ },
+ "CBMitgFBVV95cUxQdVJ5M1MtdGgxOHdDQjB0OXBVeDhQM3ppSTRYbEQzZnctdldXal9icEtRV2xxUWRZZGxjN000cWI5X0k3c1FleUpDTUhZVEtBNkUtcGp5dmZCMWFIaThnVlk1bHd2dUxNTlo1aWcwZHE3MC1FX1JZOGFNY295eWtYX3QyQTRGWjRPNjBuX3dLOG4xVVVQYU1Qc2ZNWnpJcGQ4UkYxTGFYSVRndXNuTWJNSUNJWG1vZw": {
+  "en": "Oakville power outage closes town hall and disrupts some public support channels",
+  "zh": "奥克维尔停电导致市政厅关闭，并使一些公共服务渠道中断"
+ },
+ "CBMisAFBVV95cUxNSWVzZXVIbDdrcTZrZkFzcjRNSkY4UTEzNHRNbUFjX0REZFE0LWRRZ1djdkFGVmx0M2U5Q0dOMHpYVXJsY3ptTzRnMi1weHFIYkgxekRqLUF2VGM0cW1ZWGYtTHVaTktfVThjOUFzU0szRzRYbURETEFpektjcXotZE90b0tmUHhtZ1N0NzUxYzM1QnYzYWpoY2xQRC1lWk1nd28yd3JaQ0wwemtacVlJZQ": {
+  "en": "Taste of the Middle East, Mish Mish doing well in Burlington",
+  "zh": "中东风味，Mish Mish在伯灵顿经营得有声有色"
+ },
+ "CBMiuAFBVV95cUxQa3g0aDBsajcxd1pTSThZVjdFeEZ5aDJoSHhsTmVVRWxSeTZ1dnB0cklHQlFLX2dfSWZSTGRrc2tyTU5CNEJ2YU41UHZ3aUhfN3owcHlxWUppQkhidzN2WXdZeWlOWk5mUVd5c0dETERMTi1pX1d3bHl0cFM3UlY3bjZHd0tIeEpZZ2hRU0xyRW1PY21UTDBmLXhEMjhrT0ktUE9xeEtfdFo2T1Y4UEpPTExDUTA4YThC": {
+  "en": "Season-opening injury sidelines Burlington’s Renata Fast long term",
+  "zh": "赛季开幕时受伤，伯灵顿队的 Renata Fast 将长期缺阵"
+ },
+ "CBMinAFBVV95cUxOb1V4MTNkX1dpNFFmTm1aUEFPWWw4SjRzTl85cGpKNEx5ZW9seTVFNW1ldDVtYUJmRmV0cTlWUTd3WkVzVUlSZWVyNTYtUXB6UzlLT0lyaUI2YU00Y05mTHdweEM4WkY4dmNWajBsYldHVE1XcElzeFJNZDZtOGFqSjlGSS03VFVZYWpPSGY1dS1FUkpSQk5UejBjbWI": {
+  "en": "Christmas Eve and Day services in Oakville 2026",
+  "zh": "2026年奥克维尔圣诞夜和圣诞节礼拜"
+ },
+ "CBMirgFBVV95cUxNTldaek1JQXRDWk9pV24yWGZEOXY5bUFOeDQwWXlUSm9Fek9sTldIcERlQ0tCY0pjcFFrS2xkYklZRm1Vd3Z5LXNwcHNHWl9DNnA3UzdoenQ4VnB0d1JlUjJIVTVhVGNfVFhMQUotejRyWkhHeTEzNkljeWZXVVJHYTJHYW95N1NxalZtc2E2WnEtcHVGX0JaMU9rVlItVXFndk55dzVBel9LYnNYa3c": {
+  "en": "Power outage closes Oakville Town Hall for rest of Wednesday",
+  "zh": "停电导致奥克维尔市政厅在周三剩余时间关闭"
  },
  "CBMikAFBVV95cUxNWkhwSkpoWEZwU2dFeHQ2eDY4WjZOOHdoS0xGVDByUFAwRzNvVDVHQmxDUnNEVHhOWWxtci1iMkdqNGJpRkt6QzJiNE1uOUVRWklRNmZOaEZOZDNwTG1zaTRMRWpyT3lzSkp3Z0E2SWloU2NkRzhIMTFPOWMwSVMwLTBubTRHMUljTnVSUVRxS2s": {
   "en": "Oakville Town Hall closed on Dec. 23 due to power outage",
   "zh": "奥克维尔市政厅因停电于 12 月 23 日关闭"
+ },
+ "CBMiogFBVV95cUxQS2JKaHRRRENyaktHVFdqbmVLc0ZsY19iSTV2R0xRbnZlSVVWcXFRZzgyOWpaX2VvTmN1NlF3ekxGVDZGX3ZqWjFlQkNKal9Mc1o1amxnamxYRGVmdkNKZXZCLU9zeG55RklFbWFDb2xpN2pINXVtc1NiWTVpV2pJZEhLaWNQMWpOcjhHV0JNWl9iNk1QY3lCUlhHZGtWZlhYV3c": {
+  "en": "Power outage closes Oakville Town Hall today, Dec. 23",
+  "zh": "12 月 23 日今天奥克维尔市政厅停电"
  },
  "CBMisgFBVV95cUxQal9lUFV2Y3BDNWhYZnl3ZVNqUzJLam5QSFlYeWlFSXVvLVdkVHpsVkRMekxCWWpiVnp5NloxbndSRkdIVncxemNOSEhOSWgxRXljSzUwcnZ3ZFhXTnZERHdKd3hmVzU0bDZMVDFUNHdFd05hTDhTTFpGT29sLXVxTkRlLW12dU8yNVhhcVpQNldQbmd4TEtHY1FzZHY0cDlaQjR0UlF3OC0zR1RILXVZTXJR": {
   "en": "Burlington's new cricket plan shifts proposed pitch to City View Park, and adds other projects",
@@ -259,10 +283,6 @@
   "en": "Halton highway closures for planned roadwork on Dec. 23",
   "zh": "Halton 高速公路因计划于 12 月 23 日进行道路施工而封闭"
  },
- "CBMinwFBVV95cUxQemEzRng4amltX3dLWTM4cFdLYXhSNHRiR2MxUGR0LVVJOF9mSXhzUFVoV09HVjExMWVtSk1IRzdtelhlU0U0ejVKbURqLVF4V1AzbUsyM2VZdTZhQ1NSRUZnNE9xQmFnTlJiT3JhUkZyRFpIbUczUFI5dUtGUGhaTU9CVTd6NGxsWkVlempMYzFDYnhUT2ZiRnI2SXlIclk": {
-  "en": "Good morning, Burlington! Here's today's weather!",
-  "zh": "早上好，伯灵顿！这是今天的天气！"
- },
  "CBMimAFBVV95cUxQSjhkWVlJMU1MUmViczNUdmJsWk9PcElLMWRiOGZMS3BBdkhyWUVlR2ppX1pVZ21jNWpxSnRCTXBoSzhEMHVtWE52S2tTN2w4TW5HaVFGb205bkJXZ2dsMlJZRl9oOHgyaERzUC1hSTFPWTROLWVMWTM2M2F6OVNla3ViaW5jTlZPVmt0VEJjTmYxSy0yaDQ0Tw": {
   "en": "Good morning, Oakville! Here's today's weather!",
   "zh": "早上好，奥克维尔！这是今天的天气！"
@@ -271,37 +291,25 @@
   "en": "Burlington vets warn pet owners of common Christmas hazards",
   "zh": "伯灵顿兽医警告宠物主人常见的圣诞节危害"
  },
- "CBMitAFBVV95cUxOSy1nZDVLOGtzbjRRR1hXYVhrNi1ZM1VKTG9YbTN6dlBhTmNxYmVaWi0tWnR2OHlDUkxWU3RrQ0NRMUliT3FnWmIwcl9hYzd1SllYVXFOVmYySFQ0cFozeThUSzl3ZFo0blBGNnN3VXNGY21DS1BTekZ5X2RWdDhEU3N1U0x0SkRIbGR6bGFoMHNIakxuQTNUV0RQTTZXeENOeDM5TDlueW5ZVXJYY0VIQllkQkM": {
-  "en": "Burlington robbery charge follows theft of beer and ice cream",
-  "zh": "伯灵顿因盗窃啤酒和冰淇淋而被指控抢劫"
- },
- "CBMiqwFBVV95cUxPVnA1d05JNHJIZEk1aGNGNUFSc0ZxYzhRcTY3dFF4cWtqTFpJUFRJSW96T2dzX3J1OFlZSVVYcDRfRzVLWGJuQlNhU2NqNlpJWWlCVW9CX243dzVoNlVCZkxnMGdHRVZGTTVOOXJMazZnVEFfWXdhNTJMaGNmNkdORTVDZlFNR3ZhejVXMUVKQ0MtQkdPbnREUWhkdEhoeE9qSGFwZlBVME9JTXc": {
-  "en": "Two assessed after three-vehicle crash on QEW in Oakville",
-  "zh": "奥克维尔QEW发生三车相撞事故，两人接受评估"
- },
- "CBMitgFBVV95cUxNTGlGV3hSQkZTTlZNY29DTFFuWHFlTm9mU0x1akxGTVV3MFRJTTQxZVVSdnZDdWRvWjVtRTFoVElJNVdmWTVjVW9jM3plQ1dVRmJkTGVMMEQyTVFSVTAxdXdCUXN2UXNJa2ZBSHRLX2pLdGJkdFVUYVpZbnZXT2RkUG1ncFRscHg1b0VTSEpoU2ZQOGM0SFJWV0Vka25fR29UWVU0U2hzOXd3bVByTFE4TXFPbWgyZw": {
-  "en": "For more than 60 years, Wally Pieczonka called Burlington home; his fund will continue supporting its arts groups",
-  "zh": "60 多年来，Wally Pieczonka 一直将伯灵顿视为自己的家；他的基金会将继续为这里的艺术团体提供支持。"
- },
- "CBMiswFBVV95cUxNanpmRWNLS28ybzh0YlRPRVUyN3hwbXZOY0NjRk0tc3VhSGZkZGExSlU0ZmRwYVlNeU12NThHZVgyMExucTE4eDBMSlBtVnFYUFJteFBhNWZUakJDWUFrUUlDQzVzUTZFaEl2QmhScFN5S1RqakxjMVZPZ0I0V0FhaWVFTDEtX0h6a2FlNHJwVXNNUkItalpNbkh6aVEzN1d3eFlUdVRuR25IUU9xYWt6MlVSOA": {
-  "en": "Oakville presents retiring CAO Jane Clohecy with key to the town",
-  "zh": "奥克维尔向即将退休的行政总监Jane Clohecy颁发城镇钥匙"
- },
- "CBMiyAFBVV95cUxOSm9qUkxCTXZ3enlVRGs3dDZKMS11cnpNeTBJVDdoR2hkX25Bb0tKN0dRcFdwODNRa3cwelViNjRWeHh6enVNQXpKbEFDZHBZc3V4MTk1a0VNVWw4eFlzcldHNVByLUdQbEJUOERqbUVrMjRxTTNoNFA5VzUwR3Q2Yjl1N2EzOWw0dmxpMmx5d2VaSEkzR2hLSDJmZHduTmhTRHRjOTBMdEJtdTZ5VUZkZVVlcDlDUnVFQlpqTUR6TDZzeUVvNXRuNw": {
-  "en": "From free meals to affordable bikes, help keep these Burlington programs going",
-  "zh": "从免费餐食到价格实惠的自行车，帮助伯灵顿的这些计划持续下去"
- },
- "CBMiVkFVX3lxTE51RmZ6XzlVUXAwckFsVnJGNmFFT01KN2Rqa1ZJTGI2NXZxeXAxREdQelI5QnFPZ0taNFBWNExjM042X2tXV3locWVLcUJIT296eTVKXzdR": {
-  "en": "SIU closes investigation into Burlington collision involving police vehicle",
-  "zh": "SIU结束对涉及警车的伯灵顿碰撞事故的调查"
+ "CBMilgFBVV95cUxNczEtRUlEQi1YZ3QyMXloRkVOZHBkeWF3czF5YnA2S2s3ZkZRWENVSE9ldGtJSnpDZ3hxTG9ZVmQ0NV9TaUEta0RfTjJ3Tk1ic3FDTzZzM3B2cmx0eG51Tm5aSmtuZEhrMHBhRWZBbm5GUlpVRDAweGZNUlRHazFnWWNIM2t5aXVhdjRoaFp1aWpPWUluZUE": {
+  "en": "A Year in Review: Burlington Area’s Community Theatres Take a Bow",
+  "zh": "年度回顾：伯灵顿地区的社区剧院谢幕"
  },
  "9.7469655": {
   "en": "SIU ends investigation into September crash involving OPP cruiser on Burlington QEW",
   "zh": "SIU 结束对 9 月份 OPP 巡洋舰在伯灵顿 QEW 坠机事故的调查"
  },
+ "9.7473429": {
+  "en": "Spain boycotts 2027 Eurovision contest over Israel's presence",
+  "zh": "西班牙因以色列参赛而抵制2027年欧洲歌唱大赛"
+ },
  "9.7472785": {
   "en": "Kenya declares end of Ebola outbreak after 42-day countdown",
   "zh": "肯尼亚在42天倒计时后宣布埃博拉疫情结束"
+ },
+ "9.7470529": {
+  "en": "How to see the year's biggest supermoon just before Christmas",
+  "zh": "如何在圣诞节前观看一年中最大的超级月亮"
  },
  "9.7472730": {
   "en": "Oscar-winning director and actor Clint Eastwood dead at 96",
@@ -323,6 +331,10 @@
   "en": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
   "zh": "在与古巴的紧张局势恶化之际，美国军方在加勒比海进行演习"
  },
+ "9.7470044": {
+  "en": "What's Yotpo, the company at the centre of a wide-reaching global data breach?",
+  "zh": "Yotpo 是一家怎样的公司，这家处于广泛的全球数据泄露事件中心的公司？"
+ },
  "9.7472157": {
   "en": "SpaceX achieves its first double catch of massive Starship",
   "zh": "SpaceX 首次双捕获大型星际飞船"
@@ -331,25 +343,9 @@
   "en": "Kevin Durant's attorney slams Nike decision to terminate deal",
   "zh": "凯文·杜兰特的律师猛烈抨击耐克终止交易的决定"
  },
- "9.7471942": {
-  "en": "Britney Spears defends Justin Timberlake amid doc backlash: 'Leave Justin alone'",
-  "zh": "布兰妮·斯皮尔斯在医生强烈反对中为贾斯汀·汀布莱克辩护：“别打扰贾斯汀”"
- },
- "9.7462913": {
-  "en": "IN PHOTOS | Christmas season sights",
-  "zh": "图集 | 圣诞季美景"
- },
  "9.7471520": {
   "en": "Diego Maradona's neurosurgeon, medical staff sentenced to prison for negligent homicide",
   "zh": "迭戈·马拉多纳的神经外科医生和医护人员因过失杀人罪被判入狱"
- },
- "9.7471385": {
-  "en": "UN Security Council appoints temporary caretaker after multiple failed votes for next secretary general",
-  "zh": "在多轮投票未能选出下一任秘书长后，联合国安理会任命临时看守人"
- },
- "9.7471311": {
-  "en": "Democrats outraged by Trump administration's plan to sell Red Cross building in D.C. for presidential library",
-  "zh": "民主党人对特朗普政府出售华盛顿红十字会大楼改建总统图书馆的计划感到愤怒"
  },
  "9.7470338": {
   "en": "Activists in France sound alarm over country's far-right media machine",
@@ -363,6 +359,10 @@
   "en": "Second deadly landslide in Peru kills 23 people | Hanomansing Live",
   "zh": "秘鲁发生第二起致命山体滑坡，造成23人死亡 | Hanomansing Live"
  },
+ "9.7472126": {
+  "en": "Whale protections mean little as B.C. oil tanker traffic set to surge: oceans expert",
+  "zh": "海洋专家：随着不列颠哥伦比亚省油轮交通即将激增，鲸鱼保护措施意义不大"
+ },
  "9.7472171": {
   "en": "Health Canada investigates progesterone pill Prometrium after thousands of complaints",
   "zh": "加拿大卫生部在收到数千起投诉后对黄体酮药物 Prometrium 进行调查"
@@ -370,6 +370,10 @@
  "9.7462500": {
   "en": "How Scott Moe's relationship with Mark Carney came into focus in 2026",
   "zh": "斯科特·莫（Scott Moe）与马克·卡尼（Mark Carney）的关系如何在2026年成为焦点"
+ },
+ "9.7470827": {
+  "en": "Feds insist new Canada-India immigration pact fast-tracks applications. Opposition MPs want the details",
+  "zh": "联邦政府坚持认为，新的加印移民协议将加快申请处理速度。反对党议员希望了解详情"
  },
  "9.7471255": {
   "en": "Justice minister orders new trial for Welland, Ont., man's 1988 'shaken baby' conviction",
@@ -414,10 +418,6 @@
  "9.7467811": {
   "en": "Carney says he will be working on U.S. trade deal over the holidays",
   "zh": "卡尼表示，他将在假期期间致力于美国贸易协议"
- },
- "9.7463805": {
-  "en": "Random police stops in Quebec unjustifiably violate Black drivers’ rights, Supreme Court rules",
-  "zh": "最高法院裁定，魁北克警察随机停车无理侵犯黑人司机的权利"
  },
  "9.7471671": {
   "en": "Bombardier no longer on track to deliver Challenger jets following pressure tactics",
@@ -555,6 +555,10 @@
   "en": "Bizarre 'hot lips' mushroom found in N.S. could be a first for Canada",
   "zh": "在新斯科舍省发现的奇异“热唇”蘑菇可能是加拿大首例"
  },
+ "9.7467985": {
+  "en": "In pain? Sad music could help you feel better, study finds",
+  "zh": "研究发现，如果感到痛苦，悲伤的音乐可以帮助您感觉好些。"
+ },
  "9.7470399": {
   "en": "Thinking of quitting cannabis? Here's what experts say can help",
   "zh": "考虑戒掉大麻吗？专家认为可以提供帮助"
@@ -615,10 +619,6 @@
   "en": "Canadian pharmacy execs charged for helping U.S. consumers access cheaper prescription drugs",
   "zh": "加拿大药房高管因帮助美国消费者获得更便宜的处方药而被指控"
  },
- "9.7463181": {
-  "en": "Report finds nearly 18,000 people received MAID in 2025, annual number may be stabilizing",
-  "zh": "报告发现2025年将有近18,000人获得MAID，年度数字可能趋于稳定"
- },
  "9.7465415": {
   "en": "Dr. Peter Lin looks at the dangers behind AI toys",
   "zh": "Peter Lin博士剖析人工智能玩具背后的危险"
@@ -626,6 +626,10 @@
  "9.7472289": {
   "en": "8-bit no more: The Legend of Zelda gets live-action look 40 years after first game",
   "zh": "8 位不再：《塞尔达传说》在第一款游戏 40 年后推出真人版"
+ },
+ "9.7471942": {
+  "en": "Britney Spears defends Justin Timberlake amid doc backlash: 'Leave Justin alone'",
+  "zh": "布兰妮·斯皮尔斯在医生强烈反对中为贾斯汀·汀布莱克辩护：“别打扰贾斯汀”"
  },
  "9.7471665": {
   "en": "Richard Portnow, actor best known for role in The Sopranos, dead at 79",
@@ -671,10 +675,6 @@
   "en": "Acclaimed Montreal-born actress Geneviève Bujold dies at 84",
   "zh": "出生于蒙特利尔的著名女演员 Geneviève Bujold 去世，享年 84 岁"
  },
- "9.7465874": {
-  "en": "Justin Trudeau gushes over 'fabulous' relationship with Katy Perry",
-  "zh": "贾斯汀·特鲁多滔滔不绝地谈论与凯蒂·佩里的“美妙”关系"
- },
  "9.7461078": {
   "en": "Avengers: Doomsday is stupid. That's not the worst of it",
   "zh": "复仇者联盟：世界末日是愚蠢的。这还不是最糟糕的"
@@ -682,6 +682,18 @@
  "9.7454221": {
   "en": "Dune: Part Three has a Zendaya problem",
   "zh": "《沙丘3》存在一个赞达亚问题"
+ },
+ "9.7473852": {
+  "en": "Tiger Woods to use career money exemption for PGA Tour access in 2027",
+  "zh": "泰格·伍兹将使用职业生涯奖金豁免权，在2027年参加PGA巡回赛"
+ },
+ "9.7473818": {
+  "en": "MLB says it has lost money 7 straight seasons in letter to Congress defending salary cap push",
+  "zh": "美国职棒大联盟在致国会的信中表示，为了捍卫薪资上限，联盟已连续7个赛季亏损"
+ },
+ "9.7473111": {
+  "en": "Edmonton Elks sign Grey Cup MVP Cody Fajardo to 1-year deal",
+  "zh": "埃德蒙顿麋鹿队与灰杯赛MVP科迪·法哈多签下1年合同"
  },
  "9.7473037": {
   "en": "How 'cowboy' Clint Eastwood left his mark on golf and his beloved Pebble Beach",
@@ -695,6 +707,14 @@
   "en": "Canada's sport industry awaits what changes will come with $2.5 billion funding infusion",
   "zh": "加拿大体育产业正翘首以待25亿加元资金注入将带来哪些变化"
  },
+ "9.7472736": {
+  "en": "Canada wins 3-2 against Sweden in world juniors pre-tournament game in Edmonton",
+  "zh": "加拿大在埃德蒙顿举行的世界青年冰球锦标赛赛前热身赛中以3-2战胜瑞典"
+ },
+ "9.7472724": {
+  "en": "Oilers captain Connor McDavid and wife Lauren Kyle McDavid expecting their 1st child",
+  "zh": "油人队队长康纳·麦克戴维（Connor McDavid）和妻子劳伦·凯尔·麦克戴维（Lauren Kyle McDavid）即将迎来他们的第一个孩子"
+ },
  "9.7472387": {
   "en": "Quebec's Thibeault defends world titles against Ontario's Watpool in historic all-Canadian boxing matchup",
   "zh": "魁北克选手蒂博在历史性的全加拿大拳击比赛中对阵安大略省沃特普尔，卫冕世界冠军"
@@ -707,6 +727,10 @@
   "en": "Jason Harper named new Cricket Canada CEO, will lead organization's ICC reinstatement bid",
   "zh": "贾森·哈珀 (Jason Harper) 被任命为加拿大板球运动新任首席执行官，将领导该组织的国际板球联合会 (ICC) 恢复竞标"
  },
+ "9.7471934": {
+  "en": "Canadian hockey players to wear generic jerseys at men's, women's world juniors",
+  "zh": "加拿大冰球运动员将在男子和女子青年世锦赛上穿着无品牌标识的球衣"
+ },
  "9.7471562": {
   "en": "'No more talking': Are Maple Leafs pushing William Nylander out the door?",
   "zh": "“不再多言”：枫叶队是否正在将威廉·尼兰德逼走？"
@@ -715,25 +739,9 @@
   "en": "Fencing events moved from Europe after sanctions clash with Russian athletes' participation",
   "zh": "因制裁与俄罗斯运动员参赛发生冲突，击剑赛事从欧洲移师他处"
  },
- "9.7470949": {
-  "en": "Olympic champion Meillard wins World Cup slalom after Pinheiro Braathen loses rhythm on fast run",
-  "zh": "皮涅罗·布拉森(Pinheiro Braathen)在快跑中失去节奏后，奥运会冠军梅拉德赢得了世界杯回转赛"
- },
- "9.7470374": {
-  "en": "Blue Jays tumble down standings a year after reaching World Series",
-  "zh": "蓝鸟队在打入世界大赛一年后排名下滑"
- },
- "9.7470087": {
-  "en": "PWHL stars share their most memorable Christmas gifts",
-  "zh": "PWHL明星分享她们最难忘的圣诞礼物"
- },
  "9.7469984": {
   "en": "How a new U.S. college cap on international athletes could impact Canadians",
   "zh": "美国大学对国际运动员的新上限可能对加拿大人产生怎样的影响"
- },
- "9.7468784": {
-  "en": "Donnovan Bennett looks at the best from Canadians in sport in 2026",
-  "zh": "Donnovan Bennett 展望 2026 年加拿大体育健儿的最佳表现"
  },
  "9.7470971": {
   "en": "Rangers file complaint to the NHL over missed calls in OT against the Islanders",
@@ -790,13 +798,5 @@
  "9.7452737": {
   "en": "Oilers star Connor McDavid named Canada’s athlete of the year for first time",
   "zh": "油人队明星康纳·麦克戴维首次当选加拿大年度最佳运动员"
- },
- "9.7451497": {
-  "en": "In rare move, Canada adds 16-year-old Maddox Schultz to world junior roster",
-  "zh": "加拿大罕见地将 16 岁的马多克斯·舒尔茨（Maddox Schultz）列入世界青年队名单"
- },
- "9.7450992": {
-  "en": "Hockey Canada names 13 first-round NHL draft picks to world junior roster for Alberta tourney",
-  "zh": "加拿大冰球协会为阿尔伯塔省锦标赛的世界青年队大名单选定了13名NHL首轮选秀球员"
  }
 }
