@@ -1,4 +1,16 @@
 {
+ "9.7475059": {
+  "en": "Warm spell could sour Nova Scotia's maple syrup season",
+  "zh": "温暖的天气可能会使新斯科舍省的枫糖浆季节变酸"
+ },
+ "9.7475028": {
+  "en": "Watch the PWHL on CBC: Ottawa Charge at Montreal Victoire",
+  "zh": "观看 CBC 的 PWHL：渥太华队对阵蒙特利尔胜利队"
+ },
+ "9.7475037": {
+  "en": "Crowd crush kills at least 20 in northern Nigeria, governor says",
+  "zh": "州长称尼日利亚北部人群拥挤造成至少20人死亡"
+ },
  "9.7475012": {
   "en": "Israeli strikes kill 8 in Gaza, Palestinian Civil Defence says",
   "zh": "巴勒斯坦民防部门称以色列空袭加沙造成8人死亡"
@@ -6,10 +18,6 @@
  "9.7475004": {
   "en": "Iraq puts nationwide security forces on highest alert after militia threat",
   "zh": "伊拉克全国安全部队在民兵威胁后处于最高戒备状态"
- },
- "9.7474995": {
-  "en": "Canadians claimed $460M in EV rebates through November, but EV sales still lag",
-  "zh": "截至 11 月，加拿大人领取了 4.6 亿美元的电动汽车折扣，但电动汽车销量仍然落后"
  },
  "9.7474971": {
   "en": "Kyiv hit by Russia after truce ends, Finland probes suspected Russian airspace breach",
@@ -51,25 +59,17 @@
   "en": "Gilgeous-Alexander scores 38 points in Thunder win over Timberwolves on Christmas Day",
   "zh": "圣诞节那天，吉尔吉斯-亚历山大在雷霆队战胜森林狼队的比赛中得到38分"
  },
- "9.7464647": {
-  "en": "Alberta family hears late father's voice for the first time in 60 years after restoring lost documentary",
-  "zh": "修复丢失的纪录片后，艾伯塔省家庭 60 年来首次听到已故父亲的声音"
- },
- "9.7342381": {
-  "en": "The Debut is totally going to win an Oscar",
-  "zh": "首演完全可以赢得奥斯卡奖"
- },
  "9.7190429": {
   "en": "Indigenous services minister reflects on tough year, vows to shift away from Indian Act",
   "zh": "原住民服务部长回顾艰难的一年，誓言放弃《印第安人法案》"
  },
- "9.7474807": {
-  "en": "King Charles reflects on state of humanity amid rapid technological change, in holiday message",
-  "zh": "查尔斯国王在节日致辞中反思了快速技术变革中的人类状况"
- },
  "9.7460348": {
   "en": "Carney condemns what he says was 'highly likely' a Russian cruise missile in Finnish airspace",
   "zh": "卡尼谴责他所说的“极有可能”是俄罗斯巡航导弹进入芬兰领空"
+ },
+ "9.7455550": {
+  "en": "Canadians claimed $460M in EV rebates through November, but EV sales still lag",
+  "zh": "截至 11 月，加拿大人领取了 4.6 亿美元的电动汽车折扣，但电动汽车销量仍然落后"
  },
  "9.7453779": {
   "en": "Rogers warns customer data may have been accessed in cybersecurity incident",
@@ -90,6 +90,10 @@
  "9.7474879": {
   "en": "Toronto holiday food bank donations down from last year: Daily Bread CEO",
   "zh": "Daily Bread 首席执行官：多伦多节日食品银行捐款较去年有所下降"
+ },
+ "9.7464647": {
+  "en": "Alberta family hears late father's voice for the first time in 60 years after restoring lost documentary",
+  "zh": "修复丢失的纪录片后，艾伯塔省家庭 60 年来首次听到已故父亲的声音"
  },
  "9.7473998": {
   "en": "From free Boxing Day hugs to Four Hugs a Day, here's how there's power in a simple embrace",
@@ -115,10 +119,6 @@
   "en": "Health Canada investigating London, Ont., peptide store after agency says claims of a raid are false",
   "zh": "加拿大卫生部称突击搜查的说法是错误的，正在调查安省伦敦一家肽商店"
  },
- "9.7474443": {
-  "en": "Halifax man charged after salamanders native to Mexico seized from home",
-  "zh": "哈利法克斯男子在家中查获原产于墨西哥的蝾螈后被指控"
- },
  "9.7474279": {
   "en": "Provincial leaders say Team Canada's juniors wearing generic jerseys is 'ridiculous' and 'disappointing'",
   "zh": "省领导表示，加拿大队青少年运动员身穿普通球衣“荒谬”且“令人失望”"
@@ -127,10 +127,6 @@
   "en": "Messy Christmas weather hits parts of Canada as storms, strong winds disrupt U.S. flights",
   "zh": "加拿大部分地区遭遇恶劣圣诞天气，风暴和大风扰乱美国航班"
  },
- "9.7474064": {
-  "en": "Landlord of Old Montreal building where fatal fire took place sues Airbnb, tenant for $22.5M",
-  "zh": "蒙特利尔老城区发生致命火灾的建筑业主起诉爱彼迎和租户，索赔 2250 万美元"
- },
  "9.7464610": {
   "en": "Winnipeg ER doctors worry virtual care in waiting rooms is coming despite objections",
   "zh": "温尼伯急诊室医生担心候诊室的虚拟护理即将到来，尽管有人反对"
@@ -138,6 +134,18 @@
  "9.7473491": {
   "en": "Why some Canadian banks have run low on cash this week",
   "zh": "为什么一些加拿大银行本周现金不足"
+ },
+ "9.7475079": {
+  "en": "Atlantic-leading Senators back to it after long, restful break following Germany trip",
+  "zh": "大西洋领军参议员在德国之行后经过漫长而宁静的休息后重返赛场"
+ },
+ "9.7474878": {
+  "en": "Gatineau water main repaired, major boil-water advisory lifted",
+  "zh": "加蒂诺总水管修复，主要煮水警告解除"
+ },
+ "9.7475046": {
+  "en": "Police investigating after skeletal remains found in west Ottawa",
+  "zh": "渥太华西部发现尸骨后警方正在调查"
  },
  "9.7438740": {
   "en": "CBC Ottawa's must-see videos of 2026",
@@ -167,9 +175,9 @@
   "en": "Federal labour board paves way for hearing on remote work for public servants",
   "zh": "联邦劳工委员会为公务员远程工作听证会铺平道路"
  },
- "9.7474395": {
-  "en": "Fire marshal investigating Ottawa fire that left 1 dead",
-  "zh": "消防队长正在调查造成 1 人死亡的渥太华火灾"
+ "9.7475039": {
+  "en": "Man arrested, charged after Leslieville hit-and-run: TPS",
+  "zh": "莱斯利维尔肇事逃逸男子被捕并被指控：TPS"
  },
  "9.7475026": {
   "en": "A wave of local moratoriums is testing Ontario's AI data centre push",
@@ -227,10 +235,6 @@
   "en": "Bike Share Toronto sees surge in ridership with plans to expand program",
   "zh": "多伦多自行车共享计划扩大计划，乘客量激增"
  },
- "9.7473523": {
-  "en": "Toronto readies for high winds, heavy rain ahead of Christmas",
-  "zh": "多伦多为圣诞节前的大风和大雨做好准备"
- },
  "9.7470743": {
   "en": "Blue Jays: Everything that happened in 2026",
   "zh": "蓝鸟队：2026 年发生的一切"
@@ -250,6 +254,10 @@
  "9.7473558": {
   "en": "Best friend barbers opened their 1st shop at 18, another at 21, now they're helping aspiring young barbers",
   "zh": "最好的朋友理发师在 18 岁时开设了第一家店，另一家在 21 岁时开设，现在他们正在帮助有抱负的年轻理发师"
+ },
+ "CBMisgFBVV95cUxPanQwUFZuSWRhVXBpaUNjakdSaWhXM0Jxd0w3SjlRY21fOEpIaHpBbV94dmJiNE13Z09IVGc1dE9Na3N3TFczZ2FRU0dRRzV4eTVieXRDVGJUMlB6MjhJZHIwc2lvTXFFSWhFTklCeTJRUENhaWtEZVh5REFMMDRPZnJXeEY5ZFlRVW9KbGFuTWU0X2xHbnFRelV4NkZBaUJJMHUxUHRIZDBNcEJuM0ZWUlhR": {
+  "en": "MUST READ: Mulvale embraces new challenge as Halton regional chair",
+  "zh": "必读：马尔瓦莱作为荷顿地区主席迎接新挑战"
  },
  "CBMi1AFBVV95cUxPMzNDN183MEswbmJsd3BOZFdPUTBKblpXWEwwWG1Ed0tZV2k3eWNvbjI3TDM4bUszT3RyVE9MSVlOcWJKZE8xMW8tRnpMQ3A3Z2ROZ01NTUl0NEotVnlLeDM4elFPQkFvR09qWGRUT0RZQS1CUlpXRnBJTU0yUjZYNFNRR0F1TnUxZ21hODQzSW5hRllxQWt6LUx6Wlc0Q1Jzc0NvZEp6aHRQWFd3QTZyQmtJeVJZWThtQUZzNTFYd2pScXRMLWhHQnlQMHhpdVh0NndFTg": {
   "en": "Halton highway closures for planned roadwork on Dec. 26",
@@ -286,14 +294,6 @@
  "CBMirAFBVV95cUxNMzUtaTZGQzhiZnhJZURfMXpwM2laRlNhYXpDVmk5bFNPOHpIMHRqVEJfQmZkQUliOU5yUUlUenRJWnZyZ014NFVRSnhweGwwNml5eXVlX0hVMVVSNjhxZ2l1bUhQS094bFNwZGFBVnVxb1FFZGVObDVyVmlXR19DNnFYdVk2X0s4ZTYxYnZxWTVrUFVwZUdKU2tyRjJhZy14ZXREZVNraWJ4WWpw": {
   "en": "Rise in Oakville break-ins leave residents on high alert over holiday season",
   "zh": "奥克维尔入室盗窃案增加，居民在假期期间保持高度警惕"
- },
- "CBMiwwFBVV95cUxOeWcwSEMtaUYtcG5vMWtBZHA3MUU4c3NIOUZpUjMxa1htZjcwOXJDMkxOVDZiN1JzTU1xazMxSXpSRjRGRS1YV1BjS1A5bzRZNzkwU0U1Vy1odVJxa3ItQ21qUFliRF8yV0xzVGN5MWNhRU5JTFNEQzhiX005bGJVemdYRk9LMlRCcG9UaGhYQ0Y4QTViV0U2SUJGZTIyaEZ0b1ZYc3JNX3lzVTRMcXdLMzJQUE51YlNVY1JVaUh4Unh2Qk0": {
-  "en": "Interactive map guides families to Burlington's brightest holiday displays",
-  "zh": "交互式地图引导家庭前往伯灵顿最精彩的节日展示"
- },
- "CBMisgFBVV95cUxNMFFzR2ZKNmlEWnlZSEhzQ1VXWl9DbHZ1NFp1SmRzcWIyNkx4T0JZRVRYMkp2TG4zLXpUcTRaQjZLZVExQm0waEdqWXJzMEVVOVNaRFpIZzQtYlAzZ2NSam1OOUZ0WkVyckw4a29BV2t1bWNjM09zaF9QX0VZTVBDVVI1OTB4Q0xmb1JnV2JycmtlOG1OXzdjQlBlYkNRVGZhd2I2UllJbzBFbGNNb2I3MjF3": {
-  "en": "Emerging musicians invited to take Burlington’s biggest stage",
-  "zh": "新兴音乐家受邀登上伯灵顿最大的舞台"
  },
  "9.7474329": {
   "en": "Environment Canada special weather statement: slippery, cold Christmas Eve for Hamilton, Burlington, Brantford",
@@ -687,6 +687,14 @@
   "en": "How crazy is The Debut? Just ask Julianne Moore",
   "zh": "《首秀》有多疯狂？问问朱丽安·摩尔就知道了"
  },
+ "9.7342381": {
+  "en": "The Debut is totally going to win an Oscar",
+  "zh": "首演完全可以赢得奥斯卡奖"
+ },
+ "9.7474452": {
+  "en": "From 'small-town kid' to World Juniors: Lacombe's Daxon Rudolph gets a dream homecoming",
+  "zh": "从“小镇孩子”到世界青少年：拉科姆的达克森·鲁道夫实现了梦想的归来"
+ },
  "9.7474865": {
   "en": "Knicks and Karl-Anthony Towns agree to 4-year, $220 million US extension, AP source says",
   "zh": "美联社消息人士称，尼克斯队和卡尔-安东尼唐斯同意续约四年，价值 2.2 亿美元"
@@ -719,17 +727,9 @@
   "en": "Charge down Clutch 4-3 in overtime despite Hilary Knight's late hat-trick surge",
   "zh": "尽管希拉里·奈特在加时赛后期上演帽子戏法，但仍以 4-3 绝杀对手"
  },
- "9.7467693": {
-  "en": "Girls’ hockey surging across Alberta as Olympics, PWHL inspire next generation",
-  "zh": "随着奥运会和PWHL激励着下一代，女子冰球在艾伯塔省蓬勃发展"
- },
  "9.7461948": {
   "en": "Meet the New Brunswick women making moves in professional hockey",
   "zh": "认识来自新不伦瑞克的职业冰球界巾帼英雄"
- },
- "9.7472768": {
-  "en": "House Rules, Ep. 3: 'Welcome to the PWHL' moments, chirping frenemies",
-  "zh": "《房屋守则》，EP。 3：“欢迎来到 PWHL”时刻，亦敌亦友的叽叽喳喳"
  },
  "9.7473852": {
   "en": "Tiger Woods to use career money exemption for PGA Tour access in 2027",
@@ -742,10 +742,6 @@
  "9.7473725": {
   "en": "2026: The sports year in pictures",
   "zh": "2026 年：体育盛事图集"
- },
- "9.7471573": {
-  "en": "Canada's sport industry awaits what changes will come with $2.5 billion funding infusion",
-  "zh": "加拿大体育产业正翘首以待25亿加元资金注入将带来哪些变化"
  },
  "9.7472387": {
   "en": "Quebec's Thibeault defends world titles against Ontario's Watpool in historic all-Canadian boxing matchup",
@@ -798,5 +794,9 @@
  "9.7455480": {
   "en": "Breaking down what Connor McDavid needs to do to catch Gretzky, Lemieux or Yzerman's best seasons",
   "zh": "详细分析康纳·麦克戴维需要做什么才能赶上格雷茨基、勒米厄或伊泽曼的最佳赛季"
+ },
+ "9.7457187": {
+  "en": "Edmonton Oilers atop NHL standings after rare win in Buffalo",
+  "zh": "埃德蒙顿油人队在布法罗罕见获胜后登上 NHL 积分榜榜首"
  }
 }
