@@ -1,4 +1,12 @@
 {
+ "9.7475394": {
+  "en": "Trump says chips export control bill can become law, but he won't sign it",
+  "zh": "特朗普表示，芯片出口管制法案可能成为法律，但他不会签署该法案"
+ },
+ "9.7475374": {
+  "en": "Downtown Winnipeg Tim Hortons ends dine-in option citing 'security reasons'",
+  "zh": "温尼伯市中心的Tim Hortons以“安全原因”为由停止堂食服务"
+ },
  "9.7475338": {
   "en": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
   "zh": "多米尼加共和国从一艘驶往古巴的船上查获超过25万升柴油"
@@ -23,6 +31,10 @@
   "en": "Raw sewage spills into Vancouver waterways when it rains — this advocate is tracking the flow",
   "zh": "下雨时，未经处理的污水会溢入温哥华的水道——这位倡导者正在追踪污水流向"
  },
+ "9.7474017": {
+  "en": "Painting from northern artist, Indigenous tradition inspire Winnipeg Jets jerseys",
+  "zh": "温尼伯喷射机队球衣的设计灵感源自北方艺术家的一幅画作，以及原住民传统"
+ },
  "9.7440590": {
   "en": "Alberta wolfdog sanctuary working to raise awareness on 'very misunderstood' animals",
   "zh": "艾伯塔省狼狗保护区致力于提高人们对“被严重误解”的动物的认识"
@@ -30,6 +42,10 @@
  "9.7452353": {
   "en": "The last tree on Sable Island is dead. But that's OK",
   "zh": "塞布尔岛上的最后一棵树已经枯死了。但这没关系"
+ },
+ "9.7117658": {
+  "en": "The Force is strong in his family: Hollywood maestro John Williams and his surprise link to Ottawa and Calgary",
+  "zh": "他的家庭力量很强大：好莱坞大师约翰·威廉姆斯以及他与渥太华和卡尔加里的惊人联系"
  },
  "9.7465960": {
   "en": "Canadian Army testing use of robot dogs for bomb disposal",
@@ -39,29 +55,13 @@
   "en": "From Artificial to Wildwood: The Top 26 movies of 2026. And a few more",
   "zh": "从《人工》到《怀尔德伍德》：2026 年最热门的 26 部电影。还有更多"
  },
- "9.7117658": {
-  "en": "The Force is strong in his family: Hollywood maestro John Williams and his surprise link to Ottawa and Calgary",
-  "zh": "他的家庭力量很强大：好莱坞大师约翰·威廉姆斯以及他与渥太华和卡尔加里的惊人联系"
- },
  "9.7475171": {
   "en": "Israeli police report 'severe violence' in clashes with pro-Netanyahu protesters",
   "zh": "以色列警方报告与支持内塔尼亚胡的抗议者发生“严重暴力”"
  },
- "9.7475082": {
-  "en": "Nelson Skalbania, Vancouver businessman who signed Gretzky to 1st pro contract, dies at 88",
-  "zh": "与格雷茨基签订第一份职业合同的温哥华商人纳尔逊·斯卡巴尼亚去世，享年 88 岁"
- },
  "9.7473464": {
   "en": "Builder of unopened Manitoba daycare completed in 2024 sues province, real estate trust",
   "zh": "2024 年竣工的曼尼托巴日托中心建筑商起诉省房地产信托"
- },
- "9.7468887": {
-  "en": "Why Nova Scotia said no to joining the American Revolution 250 years ago",
-  "zh": "为什么新斯科舍省在 250 年前拒绝加入美国革命"
- },
- "9.7472122": {
-  "en": "Ex Trump aide's speech drew cheers — and praise from a white supremacist. Could he be a dark horse in 2028?",
-  "zh": "特朗普前助手的演讲引起了欢呼，并得到了一位白人至上主义者的赞扬。他能成为2028年的黑马吗？"
  },
  "9.7454145": {
   "en": "This Montreal lab is preparing Canada for the next pandemic",
@@ -83,6 +83,10 @@
   "en": "Ontario doctor urges permanent drug coverage for menopause cream after Pfizer pulls similar product",
   "zh": "辉瑞公司下架类似产品后，安大略省医生敦促对更年期霜进行永久性药物覆盖"
  },
+ "9.7475082": {
+  "en": "Vancouver businessman who signed Gretzky to 1st pro contract dies at 88",
+  "zh": "与格雷茨基签订第一份职业合同的温哥华商人去世，享年88岁"
+ },
  "9.7475059": {
   "en": "Warm spell could sour Nova Scotia's maple syrup season",
   "zh": "温暖的天气可能会使新斯科舍省的枫糖浆季节变酸"
@@ -94,6 +98,10 @@
  "9.7472124": {
   "en": "How Dawson City, Yukon, is trying to keep its night skies dark",
   "zh": "育空地区道森市如何努力保持夜空黑暗"
+ },
+ "9.7468887": {
+  "en": "Why Nova Scotia said no to joining the American Revolution 250 years ago",
+  "zh": "为什么新斯科舍省在 250 年前拒绝加入美国革命"
  },
  "9.7464059": {
   "en": "Inside the liquor thefts that plagued city hall after the Halifax Explosion",
@@ -107,17 +115,13 @@
   "en": "Indigenous services minister reflects on tough year, vows to shift away from Indian Act",
   "zh": "原住民服务部长回顾艰难的一年，誓言放弃《印第安人法案》"
  },
- "9.7474879": {
-  "en": "Toronto holiday food bank donations down from last year: Daily Bread CEO",
-  "zh": "Daily Bread 首席执行官：多伦多节日食品银行捐款较去年有所下降"
- },
  "9.7474847": {
   "en": "More than 13,000 in N.B. still without power after storm",
   "zh": "N.B. 超过 13,000 人暴风雨过后仍然停电"
  },
- "9.7468174": {
-  "en": "About 15,000 satellites cross Canadian city skies nightly — and astronomers say it’s getting worse",
-  "zh": "每晚大约有 15,000 颗卫星穿过加拿大城市的天空——天文学家表示情况正在变得更糟"
+ "9.7475356": {
+  "en": "Cybersecurity 'incident' at electronic health records service blamed for Ontario care home outages",
+  "zh": "安大略省养老院停电被归咎于电子健康记录服务的网络安全“事件”"
  },
  "9.7475079": {
   "en": "Atlantic-leading Senators back to it after long, restful break following Germany trip",
@@ -171,10 +175,6 @@
   "en": "Ovechkin's long, awkward goodbye plus 8 other hockey stories to watch in 2027",
   "zh": "奥韦奇金漫长而尴尬的告别，以及 2027 年值得关注的另外 8 个冰球故事"
  },
- "9.7474182": {
-  "en": "Gatineau residents wake up to water main break on Christmas Eve",
-  "zh": "加蒂诺居民在平安夜醒来时发现总水管破裂"
- },
  "9.7470564": {
   "en": "For this new mom spending Christmas at the NICU, no victory is too small",
   "zh": "对于这位在新生儿重症监护病房度过圣诞节的新妈妈来说，没有什么胜利是太小的"
@@ -227,6 +227,10 @@
   "en": "Pedestrian dead after being hit by vehicles in Vaughan, police say",
   "zh": "警方称旺市行人被车辆撞死"
  },
+ "9.7474879": {
+  "en": "Toronto holiday food bank donations down from last year: Daily Bread CEO",
+  "zh": "Daily Bread 首席执行官：多伦多节日食品银行捐款较去年有所下降"
+ },
  "9.7463990": {
   "en": "Will driverless cars work in Toronto winters? Experts say it'll be a challenge",
   "zh": "无人驾驶汽车在多伦多冬天还能用吗？专家表示这将是一个挑战"
@@ -235,13 +239,13 @@
   "en": "Why 'neuralese' has AI safety experts so worried",
   "zh": "为什么“神经语言”让人工智能安全专家如此担心"
  },
- "9.7474800": {
-  "en": "Driver wanted for attempted murder after 'targeted' hit-and-run: Toronto police",
-  "zh": "多伦多警方：“有针对性”肇事逃逸后，司机因谋杀未遂而被通缉"
- },
  "9.7474728": {
   "en": "David Willmot, top horse breeder and former Woodbine Entertainment CEO, dies",
   "zh": "顶级马匹饲养员、前 Woodbine Entertainment 首席执行官大卫·威尔莫特 (David Willmot) 去世"
+ },
+ "9.7475435": {
+  "en": "SIU investigating after missing person found dead in Haldimand County",
+  "zh": "Haldimand县失踪人员被发现死亡，SIU正在展开调查"
  },
  "9.7473610": {
   "en": "Emily Bailey's sister and brother remember her for her kindness, her quirks and her laugh: 'It was loud'",
@@ -254,10 +258,6 @@
  "9.7467670": {
   "en": "What people in Hamilton might face as the LRT project moves ahead in 2027",
   "zh": "随着 2027 年轻轨项目的推进，汉密尔顿的人们可能会面临什么"
- },
- "9.7473681": {
-  "en": "Planned condos would have 'noticeable visual impact' on public view of St. Catharines' historic Rodman Hall",
-  "zh": "拟建的公寓楼将对圣凯瑟琳斯历史悠久的罗德曼美术馆的公共景观产生“显著的视觉影响”"
  },
  "CBMisAFBVV95cUxQTW9sT0dVcmNia1UzU01ERTRZM0lZQm5zVzV2S0dxMUc2M0t2Y3VNSGN6SFl6RlF6MC1mN0traTF2UXljcklMLUZoWkZReXNqUFRWVWFoN1RWQS1Zd2xGNHdOUnc4X25OeTJIMHhGUEhpaEdSZHNLcTJWSVVMUDJycU9sb2dISDg1b1pBYjUyTEIxcmdNamVRM2dxUFA3TDAyLU1Mb2hlUk9SOHBlb2lkcA": {
   "en": "Burlington pet owners urged to guard against winter hazards",
@@ -295,9 +295,9 @@
   "en": "Environment Canada special weather statement: slippery, cold Christmas Eve for Hamilton, Burlington, Brantford",
   "zh": "加拿大环境部特别天气预报：汉密尔顿、伯灵顿、布兰特福德平安夜路面湿滑、天气寒冷"
  },
- "CBMitgFBVV95cUxPRVpzaGRORGstRXZTTHI5ZDNRQVNaOERCcF8taFI0X2NxZWp5QVpFVDhWLXRjcE5oeER2cTRKajR4UkJVNFpXbDhCa0xNQmZxTXVRc0JweE1PWEdaWW1EUkFhLUFFRmF0UmpkXzkyci1QbkVoSW5WLUNEZGxjTUxnd1hHVzAtX3B6ZzhlWmZCSnJ5UlRoNGlSVlNsMlVFNjZkV0RnVUU1R3pKOUdpa0g5LWVUZXlzQQ": {
-  "en": "UPDATE: Burlington Skyway lane closures over for this weekend, but more are scheduled for August",
-  "zh": "最新消息：伯灵顿高架桥本周末的道路封闭已结束，但8月份还将有更多封闭计划。"
+ "CBMi1gFBVV95cUxQckJuajFoV3JqNE51cnFnaUlUOTRxY3ZZVnQxZHpmRk1zcXloQ21HMmhmWDZtdS1uaW81bGQ5Z18zNmhUdGhJYzhqVGdicVRSaHBJTzBQcmVRT21xeFZPVTVjQ2hEUm9pb1ExMUVwWWpKbFIwQ2dxendIYW00S196bDNaQ19WZlZjc05yUXhNYUNHVkxYMWNKU3F0VVJLSjROVVNNZVVOTnlHeWxiR1lZaHBJNFZZQ0pGZ1V5X3NWTVhVNGpiR1RWNklEbzJDOXlUTFlNeEt3": {
+  "en": "Downtown Burlington Tim Hortons fire deemed to be arson",
+  "zh": "伯灵顿市中心Tim Hortons火灾被认定为纵火"
  },
  "9.7475012": {
   "en": "Israeli strikes kill 8 in Gaza, Palestinian Civil Defence says",
@@ -314,6 +314,10 @@
  "9.7474969": {
   "en": "Boko Haram militants fled to Niger after killing 56 soldiers, Chadian president says",
   "zh": "乍得总统称博科圣地武装分子在杀害 56 名士兵后逃往尼日尔"
+ },
+ "9.7472122": {
+  "en": "Ex Trump aide's speech drew cheers — and praise from a white supremacist. Could he be a dark horse in 2028?",
+  "zh": "特朗普前助手的演讲引起了欢呼，并得到了一位白人至上主义者的赞扬。他能成为2028年的黑马吗？"
  },
  "9.7474885": {
   "en": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
@@ -350,10 +354,6 @@
  "9.7472792": {
   "en": "Russian drone strike hit Canadian diplomatic housing in Kyiv, Anand confirms",
   "zh": "阿南德证实，俄罗斯无人机袭击了基辅的加拿大外交官邸"
- },
- "9.7473608": {
-  "en": "IN PHOTOS | Biggest Supermoon of 2026",
-  "zh": "图集 | 2026年最大超级月亮"
  },
  "9.7474995": {
   "en": "Canadians claimed $460M in EV rebates through November, but EV sales still lag",
@@ -691,6 +691,22 @@
   "en": "The Debut is totally going to win an Oscar",
   "zh": "首演完全可以赢得奥斯卡奖"
  },
+ "9.7475437": {
+  "en": "Mlýnkova, Guilday and Edwards score goals for Sea Lions in 3-1 win over Sirens",
+  "zh": "Mlýnkova、Guilday 和 Edwards 为海狮队破门得分，球队以 3-1 战胜塞壬队"
+ },
+ "9.7475434": {
+  "en": "'You don't quit': Malhotra's meteoric rise continuing with Canada at world juniors",
+  "zh": "“你不会放弃”：Malhotra 在世界青年锦标赛上与加拿大队一起继续其迅猛的崛起"
+ },
+ "9.7475417": {
+  "en": "Tiger Woods hopes to return to majors, play more tournaments in 2027",
+  "zh": "泰格·伍兹希望重返大满贯赛事，并在 2027 年参加更多比赛"
+ },
+ "9.7475378": {
+  "en": "Ringette teams descend on Guelph for University Challenge Cup",
+  "zh": "冰球球队齐聚圭尔夫，参加大学挑战杯比赛"
+ },
  "9.7475359": {
   "en": "Wembanyama ruled out of Spurs' matchup with Hawks after spraining ankle against the Knicks",
   "zh": "文班亚马在对阵尼克斯时扭伤脚踝，将缺席马刺与老鹰的比赛"
@@ -698,10 +714,6 @@
  "9.7475330": {
   "en": "Lower-body injuries push Habs forwards Larkin, Slafkovsky out of season indefinitely",
   "zh": "下半身受伤导致加拿大人队前锋拉金和斯拉夫科夫斯基无限期赛季报销"
- },
- "9.7474017": {
-  "en": "Painting from northern artist, Indigenous tradition inspire Winnipeg Jets jerseys",
-  "zh": "温尼伯喷射机队球衣的设计灵感源自北方艺术家的一幅画作，以及原住民传统"
  },
  "9.7474452": {
   "en": "From 'small-town kid' to World Juniors: Lacombe's Daxon Rudolph gets a dream homecoming",
@@ -711,22 +723,6 @@
   "en": "Gilgeous-Alexander scores 38 points in Thunder win over Timberwolves on Christmas Day",
   "zh": "圣诞节那天，吉尔吉斯-亚历山大在雷霆队战胜森林狼队的比赛中得到38分"
  },
- "9.7474865": {
-  "en": "Knicks and Karl-Anthony Towns agree to 4-year, $220 million US extension, AP source says",
-  "zh": "美联社消息人士称，尼克斯队和卡尔-安东尼唐斯同意续约四年，价值 2.2 亿美元"
- },
- "9.7474753": {
-  "en": "Cedric Doumbe knocks out YouTuber-turned-boxer Jake Paul in 6th round",
-  "zh": "塞德里克·杜姆贝 (Cedric Doumbe) 在第六轮中淘汰了 YouTuber 出身的拳击手杰克·保罗 (Jake Paul)"
- },
- "9.7474581": {
-  "en": "Canada's youngest defenceman, NHL prospect Landon DuPont faces world junior test",
-  "zh": "加拿大最年轻的后卫、NHL新秀兰登·杜邦面临世界青少年考验"
- },
- "9.7474355": {
-  "en": "Stars, title-contenders filling the NBA's Christmas slate of games this year",
-  "zh": "今年NBA圣诞大战的赛程表上星光熠熠，群星荟萃，争冠球队云集"
- },
  "9.7474279": {
   "en": "Provincial leaders say Team Canada's juniors wearing generic jerseys is 'ridiculous' and 'disappointing'",
   "zh": "省领导表示，加拿大队青少年运动员身穿普通球衣“荒谬”且“令人失望”"
@@ -734,6 +730,10 @@
  "9.7473725": {
   "en": "2026: The sports year in pictures",
   "zh": "2026 年：体育盛事图集"
+ },
+ "9.7471573": {
+  "en": "Canada's sport industry awaits what changes will come with $2.5 billion funding infusion",
+  "zh": "加拿大体育产业正翘首以待25亿加元资金注入将带来哪些变化"
  },
  "9.7470971": {
   "en": "Rangers file complaint to the NHL over missed calls in OT against the Islanders",
