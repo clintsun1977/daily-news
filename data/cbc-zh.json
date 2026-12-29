@@ -1,4 +1,16 @@
 {
+ "9.7475887": {
+  "en": "Schultz scores hat trick as Canada wins 8-1 over Latvia at world junior hockey championship",
+  "zh": "世界青少年曲棍球锦标赛加拿大队8-1战胜拉脱维亚队 舒尔茨上演帽子戏法"
+ },
+ "9.7476040": {
+  "en": "Parrot lost on Christmas returned safely by Good Samaritan",
+  "zh": "圣诞节迷失的鹦鹉被好心人安全带回"
+ },
+ "9.7475904": {
+  "en": "Christmas storm in N.B. caused heavy grocery-store losses in rural community",
+  "zh": "N.B. 的圣诞风暴造成农村社区杂货店严重损失"
+ },
  "9.7475905": {
   "en": "Canadian Blood Services issues urgent call for walk-in donors after cybersecurity incident",
   "zh": "网络安全事件后，加拿大血液服务中心紧急呼吁现场捐赠者"
@@ -8,8 +20,8 @@
   "zh": "加拿大游客在墨西哥被发现死亡，三名加拿大人被捕"
  },
  "9.7475820": {
-  "en": "1 pedestrian dead, child and driver seriously hurt in Montreal after car veers into park",
-  "zh": "蒙特利尔汽车驶入公园导致1名行人死亡，儿童和司机受重伤"
+  "en": "3 dead, including father, 1-year-old daughter, after car veers into park in Montreal",
+  "zh": "蒙特利尔汽车冲入公园致3人死亡，其中包括父亲和1岁女儿"
  },
  "9.7475785": {
   "en": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
@@ -31,10 +43,6 @@
   "en": "Singapore brings criminal charges against Megaspeed for alleged illegal transfer of Nvidia chips",
   "zh": "新加坡对 Megaspeed 提起刑事指控，指控其非法转让 Nvidia 芯片"
  },
- "9.7475553": {
-  "en": "Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say",
-  "zh": "加沙官员称，自以色列与哈马斯战争爆发以来，巴勒斯坦人死亡人数已达75,000人"
- },
  "9.7475518": {
   "en": "Toronto Maple Leafs fire Jim Hiller, hire Gerard Gallant as interim coach",
   "zh": "多伦多枫叶队解雇吉姆·希勒，聘请杰拉德·加兰特担任临时教练"
@@ -55,21 +63,13 @@
   "en": "She used to do manicures. Now she's building Canada's nuclear future",
   "zh": "她以前经常做美甲。现在她正在建设加拿大的核未来"
  },
- "9.7475394": {
-  "en": "Trump says chips export control bill can become law, but he won't sign it",
-  "zh": "特朗普表示，芯片出口管制法案可能成为法律，但他不会签署该法案"
- },
- "9.7475374": {
-  "en": "Downtown Winnipeg Tim Hortons ends dine-in option citing 'security reasons'",
-  "zh": "温尼伯市中心的Tim Hortons以“安全原因”为由停止堂食服务"
- },
- "9.7117658": {
-  "en": "The Force is strong in his family: Hollywood maestro John Williams and his surprise link to Ottawa and Calgary",
-  "zh": "他的家庭力量很强大：好莱坞大师约翰·威廉姆斯以及他与渥太华和卡尔加里的惊人联系"
+ "9.7476006": {
+  "en": "U.S. strikes on Cuba bring duelling demonstrations in Ottawa",
+  "zh": "美国对古巴的打击在渥太华引发决斗示威"
  },
  "9.7475562": {
-  "en": "U.S. strikes on Cuba draw international condemnation as Trump threatens further action",
-  "zh": "美国对古巴的袭击引起国际谴责，特朗普威胁采取进一步行动"
+  "en": "What's the 'Donroe Doctrine,' the policy underpinning Trump's Cuba strikes?",
+  "zh": "什么是支撑特朗普古巴袭击的“唐罗主义”政策？"
  },
  "9.7436804": {
   "en": "Can AI shorten ER wait times? How hospitals are integrating AI while trying to protect privacy",
@@ -78,6 +78,10 @@
  "9.6934344": {
   "en": "U.S. auto sector dreads Trump's 'catastrophic' Jan. 1 tariffs — just like Canadians",
   "zh": "美国汽车行业对特朗普 1 月 1 日的“灾难性”关税感到恐惧——就像加拿大人一样"
+ },
+ "9.7476077": {
+  "en": "New Toronto Maple Leafs coach Gerard Gallant eager to get started",
+  "zh": "多伦多枫叶队新任教练杰拉德·加兰特渴望上任"
  },
  "9.7475919": {
   "en": "Hope, fear and uncertainty for 2 Cubans in N.B. after strikes by U.S. military rock Havana harbour",
@@ -103,25 +107,13 @@
   "en": "Sask. residents still grappling with aftermath of spring, summer floods",
   "zh": "萨斯克。居民仍在努力应对春季和夏季洪水的后果"
  },
- "9.7475458": {
-  "en": "Canadian astronaut Joshua Kutryk tackles International Space Station repairs on 4th spacewalk",
-  "zh": "加拿大宇航员约书亚·库特里克在第四次太空行走中负责国际空间站的维修工作"
- },
- "9.7475439": {
-  "en": "Powerful B.C. storm topples Haida Gwaii's beloved Balance Rock",
-  "zh": "强大的BC省风暴摧毁了海达·瓜伊 (Haida Gwaii) 心爱的平衡岩"
+ "9.7475374": {
+  "en": "Downtown Winnipeg Tim Hortons ends dine-in option citing 'security reasons'",
+  "zh": "温尼伯市中心的Tim Hortons以“安全原因”为由停止堂食服务"
  },
  "9.7475291": {
   "en": "Toronto-area mall reopens after disturbances, fights by over 200 youths prompted Boxing Day closure: police",
   "zh": "多伦多地区购物中心在骚乱后重新开放，200多名年轻人打架导致节礼日关闭：警方"
- },
- "9.7474017": {
-  "en": "Painting from northern artist, Indigenous tradition inspire Winnipeg Jets jerseys",
-  "zh": "温尼伯喷射机队球衣的设计灵感源自北方艺术家的一幅画作，以及原住民传统"
- },
- "9.7465960": {
-  "en": "Canadian Army testing use of robot dogs for bomb disposal",
-  "zh": "加拿大陆军测试使用机器狗进行炸弹处理"
  },
  "9.7473944": {
   "en": "Public avalanche warning for most of Canadian Rockies extended into 2027",
@@ -155,9 +147,21 @@
   "en": "Cybersecurity 'incident' at electronic health records service blamed for Ontario care home outages",
   "zh": "安大略省养老院停电被归咎于电子健康记录服务的网络安全“事件”"
  },
+ "9.7117658": {
+  "en": "The Force is strong in his family: Hollywood maestro John Williams and his surprise link to Ottawa and Calgary",
+  "zh": "他的家庭力量很强大：好莱坞大师约翰·威廉姆斯以及他与渥太华和卡尔加里的惊人联系"
+ },
  "9.7475079": {
   "en": "Atlantic-leading Senators back to it after long, restful break following Germany trip",
   "zh": "大西洋领军参议员在德国之行后经过漫长而宁静的休息后重返赛场"
+ },
+ "9.7474878": {
+  "en": "Gatineau water main repaired, major boil-water advisory lifted",
+  "zh": "加蒂诺总水管修复，主要煮水警告解除"
+ },
+ "9.7475985": {
+  "en": "Michael Garron Hospital reopens after police deem threat 'unfounded'",
+  "zh": "警方认为威胁“毫无根据”后，迈克尔·加伦医院重新开放"
  },
  "9.7475857": {
   "en": "Toronto police seeking public’s help in search for missing, vulnerable senior",
@@ -190,10 +194,6 @@
  "9.7475226": {
   "en": "Search continues after Toronto Island ferry incident",
   "zh": "多伦多群岛渡轮事故后搜救仍在继续"
- },
- "9.7475090": {
-  "en": "Sceptres slip past Havoc 3-2 in PWHL shootout",
-  "zh": "Sceptres 在 PWHL 点球大战中以 3-2 击败 Havoc"
  },
  "9.7475146": {
   "en": "Man in his 70s in serious condition after being struck by public transit bus: York police",
@@ -235,9 +235,9 @@
   "en": "Emily Bailey's sister and brother remember her for her kindness, her quirks and her laugh: 'It was loud'",
   "zh": "艾米莉·贝利的姐姐和弟弟记得她的善良、她的怪癖和她的笑声：“声音很大”"
  },
- "9.7475164": {
-  "en": "15 people evacuated, 10 taken to hospital after Hamilton apartment fire",
-  "zh": "汉密尔顿公寓火灾 15人被疏散，10人被送往医院"
+ "9.7475090": {
+  "en": "Sceptres slip past Havoc 3-2 in PWHL shootout",
+  "zh": "Sceptres 在 PWHL 点球大战中以 3-2 击败 Havoc"
  },
  "CBMi3wFBVV95cUxQTmVsNlFkNlFaTDFvdnFtLWJNcWdFc19za1RoSWFBMXprNVJHRXFnd0ZCQnNIS2NlOHlXZHEtRXlwTll3ellXRkE1Q1A3S0RZMEwwN056TW1aMldoZFFUWHVZQ1JKQ3FBdFpCelhOZ0dpWmpKZEdZY2gzQm5jMjEwSVNSOGpDYk1ha2k1TzBXZzg4RTRZR1dLNUpNcmhSODF3LVphOWRnT3pudlQ0bURvbzlVQzJpc0VYa1JkckJKWVBJUUFvMS1OaFJIVnZ2cDlYRlNNNDJzU3RReHM5bjVZ": {
   "en": "LOOK BACK: Burlington City Hall honours crew for saving hockey player after on-ice heart attack",
@@ -262,6 +262,10 @@
  "CBMivgFBVV95cUxQOHktdWRBQ2ZRVmN5MWhKVjluc2dkT2E0MEtzekkxNXFSQ2VRdy1FS0lDWGVNNWxOTHBNU01UUHpCd3NhWXNvVGQzdU5HOGVxbnpjeF9XNFZvbXNVb1ZMOFBQS2RrZURjR2xPdEF3QmpzeVVkYVhFYzVvME94dGd1TzVaQ2hLWUpBNDlSclNYOE1RRHNmUG9CZmN6OWlFQzFmMG5yVzhFaUdZXzVzNDNfOHV6UjJ2RGZvb0ZiVW93": {
   "en": "Oakville to take \"measured action\" to address coyote behaviour concerns",
   "zh": "奥克维尔将采取“谨慎的行动”来解决土狼行为问题"
+ },
+ "CBMitwFBVV95cUxQZUFyRmRNNWoxaWZZaDgzdzROUkgyZFhlNFEtaGQ5M241Q1ZhdlRaOU5OMTVfY1phVWw4c3MwaHlZN093bFpFa0dyTGZ3QTdMZFVSVGxPZnJWeHpFUmFaZnNSbFdRVXZuOEZRdFluUkJTaW9lT3FxUVk2a1pMY1gtNldDMk1sb0hwRkExS1J2cUtsM0FMdjlnTTcxaTZjaWxaTXFMd0dCaVdJQ1U5MWVONUJJNmxlS28": {
+  "en": "Q&A: Still not clear how the CDCP works? Halton dentist offers clarity",
+  "zh": "问答：仍然不清楚CDCP如何运作？荷顿牙医提供清晰的信息"
  },
  "CBMisgFBVV95cUxNYnBMU0lxN3poQWxFeWxWYTZ0U25RM2VxbjNkOVdSOF9nZFU2YlhoT3VMVnYtS2Z1TWxEcXFBVWloSU44RUxDbXZ6eTE3MFpwOWNrSjdCZnhucktpcTBjVFBtV2V2S0RMdU9YWTVpS0I3TjdUUzRxbktDaVRiU3ZFajRtUG9RY0dBbjdjRHdTWWNFa2ZCVjdTcmtFaFlNb2NISUQ4NkJVUUt0dW5TWEMzbDl3": {
   "en": "Chamber seeks transparency on Burlington’s $2.7-million hotel tax balance",
@@ -295,21 +299,25 @@
   "en": "Halton highway closures for planned roadwork on Dec. 27",
   "zh": "Halton 高速公路因计划于 12 月 27 日进行道路施工而封闭"
  },
- "CBMimAFBVV95cUxPTFZtRF9PSkFCRkNYY1B2V0IzNFJyb05lbGxRQ1BpbGN3cWs4YUNZN1FJcUdLZlIyVlRZRy1kaUVuUzh6RUM5SGNneVZMeVZHdW42RmJfRFRxRkpLdnYySGI0VGtCMFBwdGdWRDRfWE8yU0MzVEN0RUZZdnYtZ3NyQ1c1UzNMY3Z2ZG83NjdPTl85ODJ5bjFHWg": {
-  "en": "Good morning, Oakville! Here's today's weather!",
-  "zh": "早上好，奥克维尔！这是今天的天气！"
- },
- "9.7475552": {
-  "en": "What's the 'Donroe Doctrine,' the policy underpinning Trump's Cuba strikes?",
-  "zh": "什么是支撑特朗普古巴袭击的“唐罗主义”政策？"
- },
  "9.7475560": {
   "en": "Canada's Cameron Alexander takes World Cup downhill silver in Bormio, Italy",
   "zh": "加拿大选手卡梅伦·亚历山大在意大利博尔米奥获得速降世界杯银牌"
  },
+ "9.7475553": {
+  "en": "Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say",
+  "zh": "加沙官员称，自以色列与哈马斯战争爆发以来，巴勒斯坦人死亡人数已达75,000人"
+ },
  "9.7475509": {
   "en": "Trump says the U.S. has carried out a 'precision strike' on Cuba",
   "zh": "特朗普称美国对古巴进行了“精确打击”"
+ },
+ "9.7475458": {
+  "en": "Canadian astronaut Joshua Kutryk tackles International Space Station repairs on 4th spacewalk",
+  "zh": "加拿大宇航员约书亚·库特里克在第四次太空行走中负责国际空间站的维修工作"
+ },
+ "9.7475394": {
+  "en": "Trump says chips export control bill can become law, but he won't sign it",
+  "zh": "特朗普表示，芯片出口管制法案可能成为法律，但他不会签署该法案"
  },
  "9.7475338": {
   "en": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
@@ -339,10 +347,6 @@
   "en": "Iraq puts nationwide security forces on highest alert after militia threat",
   "zh": "伊拉克全国安全部队在民兵威胁后处于最高戒备状态"
  },
- "9.7474971": {
-  "en": "Kyiv hit by Russia after truce ends, Finland probes suspected Russian airspace breach",
-  "zh": "休战结束后基辅遭到俄罗斯袭击，芬兰调查涉嫌侵犯俄罗斯领空"
- },
  "9.7474969": {
   "en": "Boko Haram militants fled to Niger after killing 56 soldiers, Chadian president says",
   "zh": "乍得总统称博科圣地武装分子在杀害 56 名士兵后逃往尼日尔"
@@ -351,9 +355,21 @@
   "en": "Ex Trump aide's speech drew cheers — and praise from a white supremacist. Could he be a dark horse in 2028?",
   "zh": "特朗普前助手的演讲引起了欢呼，并得到了一位白人至上主义者的赞扬。他能成为2028年的黑马吗？"
  },
+ "9.7476113": {
+  "en": "Protesters hit streets around the world after U.S. strikes on Cuba",
+  "zh": "美国袭击古巴后，世界各地的抗议者走上街头"
+ },
  "9.7475864": {
   "en": "Fact check: Old video does not show U.S. strikes on Cuba",
   "zh": "事实核查：旧视频并未显示美国对古巴的袭击"
+ },
+ "9.7475609": {
+  "en": "U.S. strikes on Cuba draw international condemnation as Trump threatens further action",
+  "zh": "美国对古巴的袭击引起国际谴责，特朗普威胁采取进一步行动"
+ },
+ "9.7465960": {
+  "en": "Canadian Army testing use of robot dogs for bomb disposal",
+  "zh": "加拿大陆军测试使用机器狗进行炸弹处理"
  },
  "9.7474995": {
   "en": "Canadians claimed $460M in EV rebates through November, but EV sales still lag",
@@ -715,21 +731,17 @@
   "en": "Lower-body injuries push Habs forwards Larkin, Slafkovsky out of season indefinitely",
   "zh": "下半身受伤导致加拿大人队前锋拉金和斯拉夫科夫斯基无限期赛季报销"
  },
+ "9.7474017": {
+  "en": "Painting from northern artist, Indigenous tradition inspire Winnipeg Jets jerseys",
+  "zh": "温尼伯喷射机队球衣的设计灵感源自北方艺术家的一幅画作，以及原住民传统"
+ },
  "9.7475074": {
   "en": "Cootes registers hat trick, Canada cruises past Switzerland in world junior opener",
   "zh": "库特斯上演帽子戏法，加拿大队在世青赛揭幕战中击败瑞士"
  },
- "9.7475082": {
-  "en": "Nelson Skalbania, Vancouver businessman who signed Gretzky to 1st pro contract, dies at 88",
-  "zh": "与格雷茨基签订第一份职业合同的温哥华商人纳尔逊·斯卡巴尼亚去世，享年 88 岁"
- },
  "9.7475028": {
   "en": "Leslie's OT winner lifts Charge past Victoire for 3-2 victory",
   "zh": "Leslie 加时赛制胜球帮助 Charge 3-2 战胜 Victoire"
- },
- "9.7474896": {
-  "en": "Gilgeous-Alexander scores 38 points in Thunder win over Timberwolves on Christmas Day",
-  "zh": "圣诞节那天，吉尔吉斯-亚历山大在雷霆队战胜森林狼队的比赛中得到38分"
  },
  "9.7473725": {
   "en": "2026: The sports year in pictures",
@@ -786,17 +798,5 @@
  "9.7457187": {
   "en": "Edmonton Oilers atop NHL standings after rare win in Buffalo",
   "zh": "埃德蒙顿油人队在布法罗罕见获胜后登上 NHL 积分榜榜首"
- },
- "9.7454476": {
-  "en": "‘A little reckless': NHLers on the benefits, drawbacks of beer league hockey",
-  "zh": "“有点鲁莽”：NHL 球员谈啤酒联盟曲棍球的优点和缺点"
- },
- "9.7452737": {
-  "en": "Oilers star Connor McDavid named Canada’s athlete of the year for first time",
-  "zh": "油人队明星康纳·麦克戴维首次当选加拿大年度最佳运动员"
- },
- "9.7450992": {
-  "en": "Hockey Canada names 13 first-round NHL draft picks to world junior roster for Alberta tourney",
-  "zh": "加拿大冰球协会将 13 名 NHL 首轮选秀球员列入艾伯塔省锦标赛世界青少年名单"
  }
 }
