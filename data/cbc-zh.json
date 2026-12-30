@@ -1,4 +1,12 @@
 {
+ "9.7476929": {
+  "en": "Man taken to hospital after electronic charger burns him on Toronto-bound United flight",
+  "zh": "男子在飞往多伦多的美联航航班上被电子充电器烧伤后被送往医院"
+ },
+ "9.7476623": {
+  "en": "Reschny racks up 4 points as Canada wins 7-1 over Norway at world juniors",
+  "zh": "加拿大在世界青年冰球锦标赛中以7-1战胜挪威，雷施尼独得4分"
+ },
  "9.7476724": {
   "en": "Father, daughter killed in Montreal park crash had only recently arrived in Canada",
   "zh": "在蒙特利尔公园事故中丧生的父亲和女儿最近才抵达加拿大"
@@ -8,8 +16,8 @@
   "zh": "第三次太空行走的魅力：宇航员在国际空间站完成冷却泵维修，但重返大气层面临棘手问题"
  },
  "9.7476626": {
-  "en": "Mayor of low-lying Placentia, N.L., calls for urgent start on new seawall to protect town",
-  "zh": "荷兰地势低洼的普拉森蒂亚市长呼吁紧急启动新海堤以保护城镇"
+  "en": "Mayor of Placentia, N.L., calls for urgent start on new seawall that protects town",
+  "zh": "纽芬兰省普拉森提亚市市长呼吁紧急开工建造新海堤以保护该镇"
  },
  "9.7476586": {
   "en": "Nurse dies following stabbing at Ottawa mental health centre, police say",
@@ -59,14 +67,6 @@
   "en": "New Hamilton research adds to evidence of 'man flu' — that males have worse symptoms from viral infections",
   "zh": "汉密尔顿的新研究增加了“男性流感”的证据——男性因病毒感染而出现更严重的症状"
  },
- "9.7474924": {
-  "en": "Anti-immigration posters not welcome in Victoria, says B.C. couple",
-  "zh": "BC省称反移民海报在维多利亚州不受欢迎情侣"
- },
- "9.7475641": {
-  "en": "Crews working to recover 29-metre yacht submerged at Lunenburg Shipyard in Nova Scotia",
-  "zh": "新斯科舍省卢嫩堡造船厂的工作人员正在努力打捞被淹没的 29 米游艇"
- },
  "9.7475562": {
   "en": "Decades before Trump's strikes on Cuba, another U.S. operation ended in disaster",
   "zh": "特朗普袭击古巴几十年前，美国的另一次行动以灾难告终"
@@ -74,6 +74,10 @@
  "9.7469930": {
   "en": "Thousands of New Brunswickers still without power after Monday night storm",
   "zh": "周一夜间暴风雨过后，数千名新不伦瑞克省人仍然断电"
+ },
+ "9.7476773": {
+  "en": "Police presence increases in northern Alberta as RCMP continue search for shooting suspect",
+  "zh": "随着加拿大皇家骑警继续搜寻枪击案嫌疑人，艾伯塔省北部地区的警力有所增加。"
  },
  "9.7476562": {
   "en": "Sask. world junior hockey players make parents, fans proud",
@@ -88,24 +92,20 @@
   "zh": "自 2020 年以来，BC 省科莫克斯谷地区已招募了 100 多名初级保健提供者"
  },
  "9.7476169": {
-  "en": "Quebec's 1st big snow storm of the season causes power outages, traffic disruptions",
-  "zh": "魁北克本季第一场大暴风雪导致停电、交通中断"
+  "en": "Quebec’s 1st big snow storm of the season triggers power outages, highway closures",
+  "zh": "魁北克本季首场大雪暴引发停电、高速公路封闭"
  },
  "9.7462696": {
   "en": "Ottawa Valley mom teams up with local author to create book inspired by her son's life with special needs",
   "zh": "渥太华谷的妈妈与当地作家合作创作了一本书，灵感来自她有特殊需要的儿子的生活"
  },
- "9.7475887": {
-  "en": "Schultz scores hat trick as Canada wins 8-1 over Latvia at world junior hockey championship",
-  "zh": "世界青少年曲棍球锦标赛加拿大队8-1战胜拉脱维亚队 舒尔茨上演帽子戏法"
- },
- "9.7476040": {
-  "en": "Parrot lost on Christmas returned safely by Good Samaritan",
-  "zh": "圣诞节迷失的鹦鹉被好心人安全带回"
- },
  "9.7475904": {
   "en": "Christmas storm in N.B. caused heavy grocery-store losses in rural community",
   "zh": "N.B. 的圣诞风暴造成农村社区杂货店严重损失"
+ },
+ "9.7475641": {
+  "en": "Crews working to recover 29-metre yacht off Nova Scotia's South Shore",
+  "zh": "工作人员正在努力打捞新斯科舍省南岸的一艘29米游艇"
  },
  "9.7475266": {
   "en": "Thousands without power as rain, windstorm sweeps across N.S.",
@@ -114,6 +114,14 @@
  "9.7476006": {
   "en": "U.S. strikes on Cuba bring duelling demonstrations in Ottawa",
   "zh": "美国对古巴的打击在渥太华引发决斗示威"
+ },
+ "9.7476735": {
+  "en": "Ottawa donors walk in after Canadian Blood Services cybersecurity incident",
+  "zh": "加拿大血液服务局发生网络安全事件后，渥太华的献血者纷纷前来献血"
+ },
+ "9.7476862": {
+  "en": "Man found dead with stab wounds on Stirling Avenue: Ottawa police",
+  "zh": "渥太华警方：一名男子在Stirling Avenue被发现死于刺伤"
  },
  "9.7476340": {
   "en": "Ottawa wakes up to dusting of snow on Tuesday",
@@ -150,14 +158,6 @@
  "9.7464486": {
   "en": "Need a family doctor in Ottawa? Some say finding one is easier than you think",
   "zh": "需要渥太华的家庭医生吗？有人说找到一个比你想象的容易"
- },
- "9.7467779": {
-  "en": "Kanien'kehá:ka workshop teaches community traditional beaver processing",
-  "zh": "Kanien'kehá：ka 研讨会教授社区传统海狸加工"
- },
- "9.7474677": {
-  "en": "What's open and closed on New Year's Eve, New Year's Day in Ottawa",
-  "zh": "渥太华除夕夜和元旦开放和关闭的场所"
  },
  "9.7476654": {
   "en": "4 people charged in connection with violent smash-and-grab robbery of Hamilton jewelry store: police",
@@ -219,10 +219,6 @@
   "en": "Here's how a Toronto breast milk bank could use AI to improve babies' nutrition",
   "zh": "多伦多母乳银行如何利用人工智能来改善婴儿的营养"
  },
- "9.7465151": {
-  "en": "She used to do manicures. Now she's building Canada's nuclear future",
-  "zh": "她以前经常做美甲。现在她正在建设加拿大的核未来"
- },
  "9.7475356": {
   "en": "Cybersecurity 'incident' at electronic health records service blamed for Ontario care home outages",
   "zh": "安大略省养老院停电被归咎于电子健康记录服务的网络安全“事件”"
@@ -239,6 +235,10 @@
   "en": "$12K raised so far for local food banks in CBC Hamilton/Niagara's Make the Season Kind campaign",
   "zh": "CBC 汉密尔顿/尼亚加拉的 Make the Season Kind 活动迄今已为当地食品银行筹集了 12,000 美元"
  },
+ "9.7475755": {
+  "en": "Here’s how your discarded Christmas tree could help turtles, birds and fish in Hamilton",
+  "zh": "以下是您丢弃的圣诞树如何帮助汉密尔顿的海龟、鸟类和鱼类"
+ },
  "CBMiigFBVV95cUxPQURCMDkySTQyVUpEaE9xZFlPTEp3a3R3WUFENl91YVdzbklabGk3UjY5SUpqdHpiSXp4VGpjRjVwSHdldXZlX3lGUVFhdmF6VWZSUEN1MUd3a0Vyam5VLUFFVVRQamI1SHZwWlJqc3MyVDktWXBldTA3U21LTmg3clhGTVB0ZFpKR0E": {
   "en": "Home purchased for $2.7M sells for a huge loss in Oakville",
   "zh": "奥克维尔以 270 万美元购买的房屋出售后损失惨重"
@@ -252,8 +252,8 @@
   "zh": "伯灵顿提议的老年人税收减免试验可能会惠及更多在现行规则下错过的房主"
  },
  "CBMiyAFBVV95cUxOMkFuRFlIZjJEblVNa1BiWTVIZ2ZRVTNxQnJ5UVkxNlBNb0hXMmFSOHgxSEVKMllCdVFrLW9fUDJQbU5uYzg0dkIwalFKYjlKYkpFUWtKbUtoWV9LNXIySGhJMDV5aVRUY3JrYURRRkhHdUx1b3I1OUp2WnF0VGpyUmJsVndoRERESjhoNEtfdm5pQWxXdjhPbE8tU3Blb3NmOTc1QWRueWpKNWRGYXMteWtrUW5nYzE1cjlNRy1KN2k1NGRORnBrWA": {
-  "en": "Burlington resisdent charged in connection with sexual assault investigation",
-  "zh": "伯灵顿居民因性侵犯调查而被指控"
+  "en": "Burlington resident charged in connection with sexual assault investigation",
+  "zh": "伯灵顿居民因涉嫌性侵犯而被起诉"
  },
  "CBMi0AFBVV95cUxORnRVN2lKYkpXckdwa2RWUW0yVl9USmZvVkxJR1RYTUNLM29pMUJxVnoyYXZrdU91ZnZnb0ZkNXlHSGExR1UtZVpsemFWN1dRNHpzRTNsc1Zlb1JwTnpjb0JFYnhjVFBoaHRnWS1raDJ0MXo4aVVpeFBaSzU3Y0RzeHoyalIzOVFzQVBkeDliSjVQd1Q5cE0zdEdkLW9BdWtxaVdDYVNhaWxJYnA2UVhHbmFQVDQ0dk4xdGNtS2hSM3RjTTRYaUVrLUdSaEJxRmJD": {
   "en": "Police seek to identify driver in Burlington hit-and-run that left pedestrian seriously injured",
@@ -267,9 +267,9 @@
   "en": "Burlington Pedestrian Crash: Your Rights When a Driver Doesn't Stop",
   "zh": "伯灵顿行人交通事故：司机不停车时您的权利"
  },
- "CBMipwFBVV95cUxOUWtaZ2JXNTcxLTlHTkItN2ZoMGNSU1dvZWkwY0hBWnJxcE9ILXAyUEZPY0JJQlhiN2tzaVcyQzNkTFdReTA0TllsTFRJaXAwLVk0SHVXUEhrbFYxRlAzZDU3ZVRmX0NMZzgwbEtKRzB0SWJWZXpLZVFSa3Q4Q0RPUjEydlJBTlB5YjhqRVFDaWNtY2daMzRUWnJxUjM5bmhxX25JTkZLVQ": {
-  "en": "Former supply teacher in Halton Region charged with sexual assault",
-  "zh": "荷顿地区前代课教师被控性侵犯"
+ "CBMirgFBVV95cUxOQ0F6R0NoVUNqaGRaMXBzRlRHbEJqWm5HejJNR2wybklqV3QwSDJUYjUyUE9ldDZ4azdPbFdUOEhRNUtZQUN5T1dHVHF1M3lBVHRaQzJDRFZ2bXdaU2JQVTNaYXlGMGk1bmFkZTJYZGRWNWNqN2tGVHdsem42QkJWUXlWeFpGaDVKT0lrMWg2M2p6ZWlQN0VqRzh6X2ZQdEpyNk1OeUVFLVA2ODlOMnc": {
+  "en": "Former supply teacher in Halton region charged with sexual assault",
+  "zh": "哈尔顿地区前代课教师被控性侵"
  },
  "CBMitgFBVV95cUxNdWZjRkVMM0luaTgxcTI3a0ZqbW93M0x0OGFWZFowNUxxMWJOaU8xaDlsdV9MaU5TUUtBMmozdkI2TFNrdFlHLWpjWnc2YTZfQjZFajBqZW5SU0FjcEZmV1FybkpKbHVzSEJPenNvZWp5R1NCZmlpbjU4VzMwVkVpY3MxZlhOYlFuNjJZWktyNENkc0xValRtZDZkMmZlc0ZLWmJRSUxsc25XaEZNdVYyN2FsUjdOZw": {
   "en": "Halton man launching entertainment company with 'couples experience'",
@@ -315,10 +315,6 @@
   "en": "What's the 'Donroe Doctrine,' the policy underpinning Trump's Cuba strikes?",
   "zh": "什么是支撑特朗普古巴袭击的“唐罗主义”政策？"
  },
- "9.7475560": {
-  "en": "Canada's Cameron Alexander takes World Cup downhill silver in Bormio, Italy",
-  "zh": "加拿大选手卡梅伦·亚历山大在意大利博尔米奥获得速降世界杯银牌"
- },
  "9.7475553": {
   "en": "Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say",
   "zh": "加沙官员称，自以色列与哈马斯战争爆发以来，巴勒斯坦人死亡人数已达75,000人"
@@ -327,13 +323,13 @@
   "en": "Trump says the U.S. has carried out a 'precision strike' on Cuba",
   "zh": "特朗普称美国对古巴进行了“精确打击”"
  },
- "9.7475394": {
-  "en": "Trump says chips export control bill can become law, but he won't sign it",
-  "zh": "特朗普表示，芯片出口管制法案可能成为法律，但他不会签署该法案"
- },
  "9.7475338": {
   "en": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
   "zh": "多米尼加共和国从一艘驶往古巴的船上查获超过25万升柴油"
+ },
+ "9.7476902": {
+  "en": "Trump meets Shield of the Americas leaders day after Cuba strikes | Hanomansing Live",
+  "zh": "特朗普在古巴罢工次日会晤美洲盾牌组织领导人 | Hanomansing Live"
  },
  "9.7476578": {
   "en": "Surveillance camera catches moment U.S. bombs hit Cuba",
@@ -711,9 +707,17 @@
   "en": "Kenya Lionesses women's hockey team to make international debut at Canadian festival",
   "zh": "肯尼亚狮队女子曲棍球队将在加拿大节日上首次亮相"
  },
+ "9.7475887": {
+  "en": "Schultz scores hat trick as Canada routs Latvia at world junior hockey championship",
+  "zh": "舒尔茨上演帽子戏法，加拿大在世界青年冰球锦标赛上大胜拉脱维亚"
+ },
  "9.7475623": {
   "en": "PWHL star Marie-Philip Poulin named The Canadian Press female athlete of the year",
   "zh": "PWHL 明星玛丽-菲利普·普林 (Marie-Philip Poulin) 被加拿大新闻社评为年度最佳女运动员"
+ },
+ "9.7475560": {
+  "en": "Canada's Cameron Alexander takes World Cup downhill silver in Bormio, Italy",
+  "zh": "加拿大选手卡梅伦·亚历山大在意大利博尔米奥获得速降世界杯银牌"
  },
  "9.7453228": {
   "en": "Kids specializing in sports early can pay a price, experts say",
@@ -742,10 +746,6 @@
  "9.7474017": {
   "en": "Painting from northern artist, Indigenous tradition inspire Winnipeg Jets jerseys",
   "zh": "温尼伯喷射机队球衣的设计灵感源自北方艺术家的一幅画作，以及原住民传统"
- },
- "9.7475082": {
-  "en": "Nelson Skalbania, Vancouver businessman who signed Gretzky to 1st pro contract, dies at 88",
-  "zh": "与格雷茨基签订第一份职业合同的温哥华商人纳尔逊·斯卡尔巴尼亚去世，享年 88 岁"
  },
  "9.7473725": {
   "en": "2026: The sports year in pictures",
