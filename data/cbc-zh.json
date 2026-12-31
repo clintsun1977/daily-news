@@ -1,7 +1,19 @@
 {
+ "9.7477840": {
+  "en": "$300K Pokémon card theft in Vancouver showcases skyrocketing demand for collectibles",
+  "zh": "温哥华发生价值30万美元的精灵宝可梦卡盗窃案，凸显了收藏品需求飙升的态势"
+ },
+ "9.7477544": {
+  "en": "Quebec man suspected of killing ex-partner was wearing ankle monitor",
+  "zh": "魁北克涉嫌杀害前伴侣的男子佩戴有脚踝监测器"
+ },
  "9.7477622": {
   "en": "Staff at Epstein's New Mexico ranch saw young women but no red flags: report",
   "zh": "爱泼斯坦新墨西哥州牧场的工作人员看到了年轻女性，但没有危险信号：报告"
+ },
+ "9.7477495": {
+  "en": "Retired Winnipeg couple to be reimbursed after fraudsters took $26K from savings account before Christmas",
+  "zh": "温尼伯一对退休夫妇在圣诞节前被骗子从储蓄账户中骗走2.6万加元，现将获得赔偿。"
  },
  "9.7477473": {
   "en": "Massive winter storm brings flood, blizzard conditions to California",
@@ -43,25 +55,13 @@
   "en": "Alberta minister surprised at scope of online gambling as regulated system rolls out",
   "zh": "随着监管体系的推出，艾伯塔省部长对线上博彩的规模感到惊讶"
  },
- "9.7477071": {
-  "en": "Google says hacker stole code of 2 Gemini AI models in data breach",
-  "zh": "谷歌称黑客在数据泄露事件中窃取了2个Gemini人工智能模型的代码"
- },
  "9.7477022": {
   "en": "Kering CEO apologizes for saying Gucci's biggest spenders were milked 'like cows'",
   "zh": "开云集团首席执行官就其“像挤奶一样从Gucci的最大消费群体身上榨取金钱”的言论道歉"
  },
- "9.7476964": {
-  "en": "Russia, Ukraine start swap of prisoners after exchanging deadly strikes ahead of 48-hour truce",
-  "zh": "俄罗斯和乌克兰在48小时停火前互换致命打击后开始交换囚犯"
- },
  "9.7475633": {
   "en": "Nova Scotians report the lowest life satisfaction among all provinces. Why?",
   "zh": "新斯科舍省居民的生活满意度在所有省份中最低。为什么？"
- },
- "9.7466020": {
-  "en": "How to put EV fast chargers almost anywhere? Add a battery",
-  "zh": "如何将电动汽车快速充电桩安装在几乎任何地方？加装电池即可"
  },
  "9.7470861": {
   "en": "Big guns that served Canada in Afghanistan are no match for modern warfare, army chief warns",
@@ -78,6 +78,10 @@
  "9.7475562": {
   "en": "How U.S. sanctions and oil restrictions unravelled Cuba's economy long before dropping bombs",
   "zh": "美国的制裁和石油限制如何在投下炸弹之前就摧毁了古巴的经济"
+ },
+ "9.7477386": {
+  "en": "Boxing Day disturbance at Toronto-area mall raises questions about mall crowd control",
+  "zh": "多伦多地区商场在节礼日发生的骚乱引发了人们对商场人流控制的质疑"
  },
  "9.7477520": {
   "en": "Quebec's cannabis retailer suspends website after cybersecurity incident",
@@ -119,18 +123,6 @@
   "en": "Ontario drivers will have to slow down, move over for maintenance vehicles starting in 2027",
   "zh": "从2027年起，安大略省的驾驶员将必须减速，并为维护车辆让路"
  },
- "9.7465989": {
-  "en": "Speaking Wolastoqey will soon be a job requirement for one First Nation in N.B.",
-  "zh": "在新不伦瑞克省，说沃拉斯托克语很快将成为一个原住民部落的工作要求。"
- },
- "9.7476773": {
-  "en": "Police presence increases in northern Alberta as RCMP continue search for shooting suspect",
-  "zh": "随着加拿大皇家骑警继续搜寻枪击案嫌疑人，艾伯塔省北部地区的警力有所增加。"
- },
- "9.7476724": {
-  "en": "Father, daughter killed in Montreal park crash had only recently arrived in Canada",
-  "zh": "在蒙特利尔公园事故中丧生的父亲和女儿最近才抵达加拿大"
- },
  "9.7477331": {
   "en": "'Prove people wrong': Gatineau-born goalie who is partially deaf takes first World Juniors win against Norway",
   "zh": "“证明人们错了”：加蒂诺出生的部分失聪守门员在世界青年队对阵挪威的比赛中首次获胜"
@@ -158,6 +150,18 @@
  "9.7476586": {
   "en": "Nurse dies following stabbing at Royal Ottawa, police say",
   "zh": "警方称，皇家渥太华护士被刺伤身亡"
+ },
+ "9.7476472": {
+  "en": "OC Transpo marking New Year's Eve with free transit for riders",
+  "zh": "OC Transpo为庆祝除夕，为乘客提供免费乘车服务"
+ },
+ "9.7462664": {
+  "en": "'One of the hardest things I've ever done': Mark Sutcliffe reflects on 2026",
+  "zh": "“我做过的最难的事情之一”：Mark Sutcliffe 回顾 2026 年"
+ },
+ "9.7477805": {
+  "en": "Man charged with 2nd-degree murder after 64-year-old found dead in Scarborough",
+  "zh": "一名64岁男子在士嘉堡被发现死亡，涉案男子被控二级谋杀罪"
  },
  "9.7477512": {
   "en": "CEO of Toronto's largest food bank shares his wish list to combat food insecurity in 2027",
@@ -199,17 +203,9 @@
   "en": "4 people charged in connection with violent smash-and-grab robbery of Hamilton jewelry store: police",
   "zh": "警方称，4人因涉嫌暴力砸抢汉密尔顿珠宝店而被指控"
  },
- "9.7476481": {
-  "en": "'I felt distraught': U.S. strikes on Cuba leave Ontarians worried about what's next",
-  "zh": "“我感到心烦意乱”：美国对古巴的袭击让安大略人担心接下来会发生什么"
- },
  "9.7476429": {
   "en": "Police investigating homicide after 64-year-old man found dead in Scarborough",
   "zh": "64岁男子在士嘉堡被发现死亡，警方正在调查他杀案"
- },
- "9.7476315": {
-  "en": "Hamilton NBA star Shai Gilgeous-Alexander named CP male athlete of year for 3rd time",
-  "zh": "汉密尔顿 NBA 球星谢伊·吉尔吉斯-亚历山大第三次被评为 CP 年度最佳男运动员"
  },
  "9.7471161": {
   "en": "Finance minister urges Ontario municipalities to rein in their spending",
@@ -219,9 +215,9 @@
   "en": "What a Mississauga man's struggle with chronic homelessness reveals about life on the street",
   "zh": "一名密西沙加男子与长期无家可归者的斗争揭示了街头生活"
  },
- "9.7475905": {
-  "en": "Canadian Blood Services issues urgent call for walk-in donors after cybersecurity incident",
-  "zh": "网络安全事件后，加拿大血液服务中心紧急呼吁现场捐赠者"
+ "9.7477775": {
+  "en": "'Enough is Enough': Ford repeats calls for tougher home invasion laws | Hanomansing Live",
+  "zh": "“忍无可忍”：福特再次呼吁出台更严厉的非法入室法律 | Hanomansing Live"
  },
  "9.7477334": {
   "en": "Ford's year in review: Spending scandals, private jets and a polling reality check",
@@ -238,6 +234,10 @@
  "9.7476989": {
   "en": "Hamilton Havoc secure 1st regulation win, hand Montreal Victoire their 4th straight loss",
   "zh": "汉密尔顿Havoc队取得首场常规赛胜利，蒙特利尔Victoire队遭遇四连败"
+ },
+ "9.7476511": {
+  "en": "Outdoor New Year's Eve concert returns to Niagara Falls, Ont., for first time since before pandemic",
+  "zh": "自疫情前以来，尼亚加拉瀑布市的户外新年夜音乐会首次回归"
  },
  "CBMiuwFBVV95cUxPTFR1ZDZtbVpoQkxodS13dUZRQ0tvbmpFWm14eDYybGZtSDdfSkJKbW1GVTFzYUhBZjFjNzN0U18zdXR4VE9hZ0x5Q2xSLUR0ZU90b3JQUjc3WTJ1LUpaamNoSF9NUklBUHBrS19qQ2EzUjFoX0dpLVp1YXIxcEF1eHNDdU1BdFowUWFDUGVObzlKMTdGVFVzMC1FRnB2eFBFUG50Z0dQTWg3WFBWQk5ZSzlZekJVN1F1dlV3": {
   "en": "Cruise Brant Street and Spencer Smith Park in Burlington video game",
@@ -258,10 +258,6 @@
  "CBMiiwFBVV95cUxOcFBndEFva0lzRGFnRVh3Y0c5NzJHMzFZME1DWXFEWmNVWWZ2SmpodHZkcXBQdU5ldEJaR2p2VDBzWlVGTmJYRXBlSWFZRS1nU0FiTlBBWk11QUZCZEdnM2t0U3pKVk1ZLUk4WWlZUjc4U2tXU3J5Y0hhZm9qTDc5YlpNamtjczB1NFln": {
   "en": "Burlington, Ont., man, 78, faces sexual assault charge after investigation into 2017 incident",
   "zh": "安大略省伯灵顿市一名78岁男子在2017年事件调查后面临性侵犯指控"
- },
- "CBMixwFBVV95cUxONVlGeWVJampfcWhXWk9hc2pfcng3NVNONzRUWEJrVFFuOWdWcFhHOHFDMkNJNklKNE84NUV5Um50NXB6LXRSclk4RjhUTGMyazZDd1RRcC00bXFFM0QzcWV0QmVONS12SF9LWXdXbWFMT3drVTNEbDdfNUVOYi1MdE4yX3ZGbUxBdHpfRFZIaWR5UloybnlxM1h5ZWFBZWp1X1ZXTGlvSXlZOU1MbEVZblhqRVBTLWhnUG9yWXZWaDE5OUFZUEU0": {
-  "en": "THE TEN SPOT Oakville",
-  "zh": "THE TEN SPOT 奥克维尔店"
  },
  "CBMi1AFBVV95cUxPZDd3NEFkS2V0MXowWXNyRWdlRXB4djhiaXBadEk3ZVVXUmdMbElUTExUaXdxZzhfalNJcHMwWDR3WWNZWnJoQUtiZXBZUl9XaGRyMWZTOXRrVlVMazZjMnNNdGl3V1pMdzZuS3FHVjVWTWw4YjlnYlF2SlFYZWF5X2h5VHFKYVN6eTV0eXRuTFo1VVgtZzNYWmFsS0RvV2I1NUhKa2RBUnlvelZJXzRua0pLUFZLRmRFcFUyTUViRHJGaFZ0NW9GTDdYa1U4WnAwcVBGTA": {
   "en": "Halton highway closures for planned roadwork on Dec. 30",
@@ -295,13 +291,25 @@
   "en": "Former supply teacher in Halton region charged with sexual assault",
   "zh": "哈尔顿地区前代课教师被控性侵"
  },
- "CBMitgFBVV95cUxNdWZjRkVMM0luaTgxcTI3a0ZqbW93M0x0OGFWZFowNUxxMWJOaU8xaDlsdV9MaU5TUUtBMmozdkI2TFNrdFlHLWpjWnc2YTZfQjZFajBqZW5SU0FjcEZmV1FybkpKbHVzSEJPenNvZWp5R1NCZmlpbjU4VzMwVkVpY3MxZlhOYlFuNjJZWktyNENkc0xValRtZDZkMmZlc0ZLWmJRSUxsc25XaEZNdVYyN2FsUjdOZw": {
-  "en": "Halton man launching entertainment company with 'couples experience'",
-  "zh": "荷顿男子创办娱乐公司提供“情侣体验”"
+ "CBMivAFBVV95cUxObkw4SEtMaXNnaTU2ZnY0czMxd1JqSzlWeXd3cUp1bnY0S0ZieWUzSm5ESW4yQzk4NmRJZ1NpQ2VDWE1xQmYwMjl0aDVfZDBqVGp2ODZVb1M3cjZVU3Rrd2ktLW9vMUFoWEwzWHpxWVlUdTRSVldYQ3U4YkNZTTR2c2I5bVlPSFM0NmZCMG9ZQlNZUUJ4WjdQcFFsLVc4QjI2NVhrbmcyellfVHFaNjI5RmRrbUxROGcxYy1oVw": {
+  "en": "New owner paid $7.5 million for Burlington's former Emma's Back Porch at 2084 Old Lakeshore Rd.",
+  "zh": "新业主以750万美元的价格收购了位于2084 Old Lakeshore Rd.的伯灵顿前Emma's Back Porch餐厅。"
+ },
+ "CBMimAFBVV95cUxOREdlblNmZmVROGpFZXhxYTlzZEEyWXRmU09WLTNFTnczZGpSZkdVNzBqSllRN3pLbkFkUzJqaWdkdGwxRGJzYVJiR092VG1rWGNjQ3hNQWhrUmltT3gtbXNxRWVTNlVmVVh3cVN0V3lmT1NadXJ4YzJNWlRTTVZGVUFSU0xFTVJvQmV2REQ0LWNFN3FvdkVkbg": {
+  "en": "Good morning, Oakville! Here's today's weather!",
+  "zh": "早上好，奥克维尔！这是今天的天气！"
+ },
+ "9.7467849": {
+  "en": "A defining moment: How hosting 2032 Olympics, Paralympics will forever change Brisbane",
+  "zh": "决定性时刻：举办 2032 年奥运会和残奥会将如何永远改变布里斯班"
  },
  "9.7477021": {
   "en": "Heads of AI companies to face U.S. Congress in February as Democrats seek regulation",
   "zh": "人工智能公司负责人将于2月出席美国国会听证会，民主党人寻求监管"
+ },
+ "9.7476964": {
+  "en": "Russia, Ukraine start swap of prisoners after exchanging deadly strikes ahead of 48-hour truce",
+  "zh": "俄罗斯和乌克兰在48小时停火前互换致命打击后开始交换囚犯"
  },
  "9.7476961": {
   "en": "Pope Leo says it's 'more urgent than ever' for U.S., Cuba to have serious talks following airstrikes",
@@ -327,14 +335,6 @@
   "en": "South Korea set to end year without any foreign adoptions for 1st time in decades",
   "zh": "韩国今年年底将不再有任何外国人收养孩子，这是几十年来的第一次"
  },
- "9.7476306": {
-  "en": "Canadian mine company tied to Cuba sees stock jump 90% after U.S. airstrikes in Havana",
-  "zh": "美国空袭哈瓦那后，与古巴有关联的加拿大矿业公司股价上涨 90%"
- },
- "9.7476205": {
-  "en": "Pope Leo's household has a new member of the fold: Max the chow chow puppy",
-  "zh": "教皇利奥的家族迎来了新成员：松狮犬麦克斯"
- },
  "9.7476902": {
   "en": "Trump meets Shield of the Americas leaders day after Cuba strikes | Hanomansing Live",
   "zh": "特朗普在古巴罢工次日会晤美洲盾牌组织领导人 | Hanomansing Live"
@@ -346,6 +346,10 @@
  "9.7476232": {
   "en": "U.S. strike on Cuba draws criticism at UN Security Council emergency meeting",
   "zh": "美国对古巴的打击在联合国安理会紧急会议上受到批评"
+ },
+ "9.7475905": {
+  "en": "Canadian Blood Services issues urgent call for walk-in donors after cybersecurity incident",
+  "zh": "网络安全事件后，加拿大血液服务中心紧急呼吁现场捐赠者"
  },
  "9.7475785": {
   "en": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
@@ -407,9 +411,17 @@
   "en": "U.S. strikes on Cuba draw international condemnation as Trump threatens further action",
   "zh": "美国对古巴的袭击引起国际谴责，特朗普威胁采取进一步行动"
  },
+ "9.7477071": {
+  "en": "Google says hacker stole code of 2 Gemini AI models in data breach",
+  "zh": "谷歌称黑客在数据泄露事件中窃取了2个Gemini人工智能模型的代码"
+ },
  "9.7476579": {
   "en": "Adam Grogan, Maple Leaf Foods president and chief operating officer, has died unexpectedly",
   "zh": "枫叶食品公司总裁兼首席运营官 Adam Grogan 意外去世"
+ },
+ "9.7476306": {
+  "en": "Canadian mine company tied to Cuba sees stock jump 90% after U.S. airstrikes in Havana",
+  "zh": "美国空袭哈瓦那后，与古巴有关联的加拿大矿业公司股价上涨 90%"
  },
  "9.7464960": {
   "en": "Tim Hortons gets fancier treatment in South Korea than Canada, part of a lavish makeover",
@@ -462,6 +474,10 @@
  "9.7469859": {
   "en": "Alberta's $1.6B Keystone XL legal claim against U.S. government thrown out",
   "zh": "艾伯塔省针对美国政府提出的 $1.6B Keystone XL 法律索赔被驳回"
+ },
+ "9.7466020": {
+  "en": "How to put EV fast chargers almost anywhere? Add a battery",
+  "zh": "如何将电动汽车快速充电桩安装在几乎任何地方？加装电池即可"
  },
  "9.7475895": {
   "en": "A stolen copy of Copernicus's landmark work recovered after nearly 30 years",
@@ -616,8 +632,8 @@
   "zh": "从《人工》到《怀尔德伍德》：2026 年最热门的 26 部电影。还有更多"
  },
  "9.7117658": {
-  "en": "The Force is strong in his family: Hollywood maestro John Williams and his surprise link to Ottawa and Calgary",
-  "zh": "他的家庭力量很强大：好莱坞大师约翰·威廉姆斯以及他与渥太华和卡尔加里的惊人联系"
+  "en": "The Force is strong in his family: Hollywood maestro John Williams and his surprise connection to Canada",
+  "zh": "原力在他的家族中很强大：好莱坞大师约翰·威廉姆斯（John Williams）与加拿大之间令人惊喜的渊源"
  },
  "9.7474271": {
   "en": "Some AI creators seek legitimacy as Canadian musicians fight for their livelihoods",
@@ -659,10 +675,6 @@
   "en": "Lightning suspend Kucherov without pay, tell him to stay away until they can trade him",
   "zh": "闪电队无薪停职库切罗夫，告诉他远离他，直到他们可以交易他"
  },
- "9.7467849": {
-  "en": "A defining moment: How hosting 2032 Olympics, Paralympics will forever change Brisbane",
-  "zh": "决定性时刻：举办 2032 年奥运会和残奥会将如何永远改变布里斯班"
- },
  "9.7477168": {
   "en": "Victoria Mboko back on court for Canada after knee surgery ahead of United Cup",
   "zh": "维多利亚·姆博科在膝关节手术后重返赛场，代表加拿大参加联合杯比赛"
@@ -678,6 +690,10 @@
  "9.7476596": {
   "en": "Wizards trading Anthony Davis to Warriors in blockbuster involving Draymond Green: report",
   "zh": "奇才队将安东尼·戴维斯交易给勇士队，涉及德雷蒙德·格林的重磅炸弹：报告"
+ },
+ "9.7476315": {
+  "en": "Hamilton NBA star Shai Gilgeous-Alexander named CP male athlete of year for 3rd time",
+  "zh": "汉密尔顿 NBA 球星谢伊·吉尔吉斯-亚历山大第三次被评为 CP 年度最佳男运动员"
  },
  "9.7476221": {
   "en": "Shiffrin claims 111th World Cup victory in Austria",
@@ -782,21 +798,5 @@
  "9.7461592": {
   "en": "Ottawa Senators head overseas for 2026 NHL Global Series in Germany",
   "zh": "渥太华参议员队前往海外参加在德国举行的 2026 NHL 全球系列赛"
- },
- "9.7472435": {
-  "en": "Atlético Ottawa to face CF Monterrey in 2027 champions tournament",
-  "zh": "渥太华竞技队将在 2027 年冠军联赛中迎战蒙特雷队"
- },
- "9.7470922": {
-  "en": "Vancouver Whitecaps' championship goal scorer not returning",
-  "zh": "温哥华白帽队的冠军射手没有回归"
- },
- "9.7470857": {
-  "en": "CF Montreal selects midfielder Osato Enabulele first overall in MLS SuperDraft",
-  "zh": "蒙特利尔足球俱乐部在美国职业足球大联盟超级选秀中以第一顺位选中中场球员奥萨托·埃纳布雷莱"
- },
- "9.7469344": {
-  "en": "Whitecaps celebrate historic MLS Cup win with fans in downtown Vancouver",
-  "zh": "白帽队在温哥华市中心与球迷庆祝历史性的美国职业足球大联盟杯胜利"
  }
 }
