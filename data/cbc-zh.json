@@ -1,19 +1,35 @@
 {
+ "9.7478548": {
+  "en": "World welcomes 2027 with fireworks and celebration",
+  "zh": "世界以烟花和庆祝活动迎接 2027 年"
+ },
+ "9.7477572": {
+  "en": "Pacific Link pipeline ramps up hiring ahead of final approval",
+  "zh": "太平洋连接管道在最终批准之前加大招聘力度"
+ },
+ "9.7478018": {
+  "en": "Canadian bishop in U.K. offers Ukrainian refugees taste of home and peace",
+  "zh": "加拿大主教在英国为乌克兰难民提供家园与和平的味道"
+ },
+ "9.7478169": {
+  "en": "Neil Young teases new tour for smaller Canadian towns and cities",
+  "zh": "尼尔·杨 (Neil Young) 预告加拿大小城镇的新巡演"
+ },
+ "9.7478194": {
+  "en": "Anthropic's New Year's resolution: Slow down AI if needed to stop hackers",
+  "zh": "Anthropic 的新年决心：如果需要阻止黑客，请放慢人工智能速度"
+ },
+ "9.7477519": {
+  "en": "What the U.S. Protect College Sports Act means for Canadian athletes",
+  "zh": "美国保护大学体育法案对加拿大运动员意味着什么"
+ },
  "9.7473676": {
   "en": "Hockey star Marie-Philip Poulin among those appointed to Order of Canada's highest level",
   "zh": "冰球明星玛丽-菲利普·普兰（Marie-Philip Poulin）是获颁加拿大勋章最高级别的获奖者之一"
  },
- "9.7477915": {
-  "en": "Man arrested after 9-year-old Roma girl shot and killed in Hungary, shocking nation",
-  "zh": "匈牙利一名9岁罗姆女孩遭枪杀，举国震惊，凶手已被逮捕"
- },
  "9.7454342": {
   "en": "The top 11 TV shows to look forward to in 2027",
   "zh": "2027 年最值得期待的 11 部电视剧"
- },
- "9.7477906": {
-  "en": "Russia and Ukraine enter 2-day New Year's ceasefire, swap hundreds more prisoners",
-  "zh": "俄罗斯和乌克兰进入为期两天的元旦停火，并交换数百名囚犯"
  },
  "9.7477890": {
   "en": "'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes",
@@ -27,41 +43,25 @@
   "en": "At least 65 people killed in avalanche in Indian Kashmir amid worst snowfall in decades",
   "zh": "印度克什米尔遭遇数十年来最严重的降雪，雪崩造成至少65人死亡"
  },
- "9.7462402": {
-  "en": "Fredericton girl shocked to find fossilized rock more than 400 million years old",
-  "zh": "弗雷德里克顿女孩惊讶地发现一块有4亿多年历史的化石岩石"
- },
- "9.7468554": {
-  "en": "Butcher workshops aim to revive a disappearing skill",
-  "zh": "屠宰工坊旨在重振一项濒临失传的技艺"
- },
- "9.7434785": {
-  "en": "Some of our most-read original stories of 2026",
-  "zh": "我们 2026 年最受欢迎的一些原创故事"
+ "9.7477454": {
+  "en": "Canadian stocks are beating Wall Street — until you factor in the weaker loonie",
+  "zh": "加拿大股市表现优于华尔街——直到您将加元走软的因素考虑在内"
  },
  "9.7087467": {
   "en": "My upbringing in Zimbabwe helped me show my daughter she’s not what others label her",
   "zh": "我在津巴布韦的成长经历帮助我向女儿展示，她并不是别人给她贴的标签那样"
  },
+ "9.7477717": {
+  "en": "Canada's Cuba conundrum: Join Havana and call out U.S. aggression — or hold back to avoid 'triggering' Trump?",
+  "zh": "加拿大的古巴困境：是与哈瓦那站在一起并谴责美国的侵略行为，还是保持克制以避免“激怒”特朗普？"
+ },
  "9.7469765": {
   "en": "Content creators are shaping the Canadian political conversation. Are guardrails needed?",
   "zh": "内容创作者正在塑造加拿大的政治话语。是否需要设置防护栏？"
  },
- "9.7477752": {
-  "en": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
-  "zh": "在古巴空袭引发批评之际，特朗普身边尽是赞誉之声"
- },
- "9.7477241": {
-  "en": "Residents in this Quebec town hope to save their beloved ice rink from being dismantled",
-  "zh": "魁北克这个小镇的居民希望拯救他们心爱的冰场，不让它被拆除"
- },
  "9.7457455": {
   "en": "How to watch CBC's New Year's Eve lineup",
   "zh": "如何观看加拿大广播公司（CBC）的跨年节目"
- },
- "9.7478189": {
-  "en": "Canadian stocks are beating Wall Street — until you factor in the weaker loonie",
-  "zh": "加拿大股市表现优于华尔街——直到您将加元走软的因素考虑在内"
  },
  "9.7472110": {
   "en": "Governor General’s 2026 year-end message",
@@ -72,12 +72,16 @@
   "zh": "亲友哀悼在渥太华心理健康中心被刺身亡的护士"
  },
  "9.7475562": {
-  "en": "Canada's Cuba conundrum: Join Havana and call out U.S. aggression — or hold back to avoid 'triggering' Trump?",
-  "zh": "加拿大的古巴困境：是与哈瓦那站在一起并谴责美国的侵略行为，还是保持克制以避免“激怒”特朗普？"
+  "en": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
+  "zh": "在古巴空袭引发批评之际，特朗普身边尽是赞誉之声"
  },
  "9.6934344": {
-  "en": "U.S. auto sector dreads Trump's 'catastrophic' Jan. 1 tariffs — just like Canadians",
-  "zh": "美国汽车行业对特朗普 1 月 1 日的“灾难性”关税感到恐惧——就像加拿大人一样"
+  "en": "White House plans tariff hike on Canadian automobiles, parts to 35%",
+  "zh": "白宫计划将加拿大汽车及零部件关税提高至35%"
+ },
+ "9.7477961": {
+  "en": "Musicians push plane after brake ices up during northern Ontario stopover",
+  "zh": "安大略省北部中途停留期间刹车结冰后音乐家推飞机"
  },
  "9.7474535": {
   "en": "Proposed west-central Alberta data centre would encroach on wetlands",
@@ -86,6 +90,10 @@
  "9.7477516": {
   "en": "Unsafe ice conditions prompt warnings in parts of northern Ontario",
   "zh": "安大略省北部部分地区因不安全的冰面状况而发出警告"
+ },
+ "9.7434785": {
+  "en": "Some of our most-read original stories of 2026",
+  "zh": "我们 2026 年最受欢迎的一些原创故事"
  },
  "9.7477840": {
   "en": "$300K Pokémon card theft in Vancouver showcases skyrocketing demand for collectibles",
@@ -131,10 +139,6 @@
   "en": "Man, 45, charged in connection with fatal stabbing of nurse at Royal Ottawa",
   "zh": "45 岁男子因刺伤皇家渥太华护士而被指控"
  },
- "9.7476974": {
-  "en": "Lisa Zigler, who helped legalize same-sex marriage in N.L., has died",
-  "zh": "帮助荷兰同性婚姻合法化的丽莎·齐格勒去世"
- },
  "9.7477103": {
   "en": "1 person injured after tree falls on chairlift at Vancouver Island ski resort",
   "zh": "温哥华岛滑雪场缆车坠落致1人受伤"
@@ -151,13 +155,25 @@
   "en": "Vancouver Island's Telegraph Cove on the road to recovery 2 years after devastating fire",
   "zh": "温哥华岛的电报湾（Telegraph Cove）在遭遇毁灭性大火2年后走上复苏之路"
  },
- "9.7478078": {
-  "en": "Woman dead in Arnprior fire",
-  "zh": "一名妇女在阿恩普赖尔大火中丧生"
+ "9.7478636": {
+  "en": "Winchester-area petting zoo loses hundreds of birds to avian flu",
+  "zh": "温彻斯特地区宠物动物园数百只鸟因禽流感死亡"
  },
- "9.7478061": {
-  "en": "Alexandra Bridge to be closed to motorists during New Year's Eve fireworks",
-  "zh": "亚历山德拉大桥将在除夕烟花表演期间禁止车辆通行"
+ "9.7478722": {
+  "en": "Man dead after industrial accident at construction site: police",
+  "zh": "建筑工地发生工业事故，男子死亡：警方"
+ },
+ "9.7478612": {
+  "en": "Man dead after being found unresponsive at Hydro One substation",
+  "zh": "一名男子在 Hydro One 变电站被发现失去知觉后死亡"
+ },
+ "9.7478329": {
+  "en": "Some GTA regions will have higher electricity bills in the new year. Here's what you need to know",
+  "zh": "部分大多伦多地区地区新的一年电费将会上涨。这是你需要知道的"
+ },
+ "9.7477488": {
+  "en": "Your stolen health data could help scammers pretend to be your doctor, expert warns",
+  "zh": "专家警告说，您被盗的健康数据可能会帮助诈骗者冒充您的医生"
  },
  "9.7478076": {
   "en": "Here's what's happening in Toronto on New Year's Eve",
@@ -179,10 +195,6 @@
   "en": "CEO of Toronto's largest food bank shares his wish list to combat food insecurity in 2027",
   "zh": "多伦多最大食品银行首席执行官分享了他在 2027 年应对粮食不安全的愿望清单"
  },
- "9.7477287": {
-  "en": "Ontario para hockey veteran Adam Dixon retires after Canadian-record 277 international games",
-  "zh": "安大略省残疾人曲棍球老将亚当·迪克森 (Adam Dixon) 在创下加拿大纪录的 277 场国际比赛后退役"
- },
  "9.7477077": {
   "en": "Woman dead following 2-vehicle collision on Highway 401 in Bowmanville, Ont.",
   "zh": "安大略省鲍曼维尔401号高速公路上发生两车相撞事故，一名女子死亡。"
@@ -191,25 +203,13 @@
   "en": "Canadian man killed in Mexico was Ontario university student, school confirms",
   "zh": "安大略省大学确认，在墨西哥遇害的加拿大男子是该校学生"
  },
- "9.7476990": {
-  "en": "Leafs give new coach Gallant a win in debut, beating Anaheim 5-2",
-  "zh": "枫叶队新任主教练加朗在执教首秀中以5-2击败阿纳海姆队，取得胜利"
- },
  "9.7475681": {
   "en": "Metrolinx piloting cameras to spot fare evasion and co-ordinate enforcement blitzes",
   "zh": "Metrolinx正在试用摄像头来识别逃票行为并协调执法突击行动"
  },
- "9.7461634": {
-  "en": "Here's why these high school students in Brampton, Ont. are repurposing soap bars",
-  "zh": "安大略省布兰普顿市的高中生们正在将香皂进行再利用，原因如下"
- },
  "9.7476471": {
   "en": "Ontario drivers will have to slow down, move over for maintenance vehicles starting in 2027",
   "zh": "从2027年起，安大略省的驾驶员将必须减速，并为维护车辆让路"
- },
- "9.7476929": {
-  "en": "Man taken to hospital after electronic charger burns him on Toronto-bound United flight",
-  "zh": "男子在飞往多伦多的美联航航班上被电子充电器烧伤后被送往医院"
  },
  "9.7467603": {
   "en": "A look back at Toronto's biggest stories in 2026",
@@ -227,6 +227,10 @@
   "en": "Ford's year in review: Spending scandals, private jets and a polling reality check",
   "zh": "福特年度回顾：支出丑闻、私人飞机和民意调查现实检验"
  },
+ "9.7478285": {
+  "en": "Free Hamilton, Niagara buses and GO Transit service for New Year's Eve",
+  "zh": "除夕夜免费汉密尔顿、尼亚加拉巴士和 GO Transit 服务"
+ },
  "9.7477969": {
   "en": "Man, 18, dead in single-vehicle crash in Brantford, Ont., police say",
   "zh": "警方称，安大略省布兰特福德发生单车事故，一名18岁男子死亡"
@@ -235,9 +239,21 @@
   "en": "Rare winter hummingbird sighting a first in Hamilton's Christmas bird count",
   "zh": "在汉密尔顿的圣诞节鸟类计数中首次发现罕见的冬季蜂鸟"
  },
- "9.7477164": {
-  "en": "'I can't imagine the layering of cruelty:' Hamilton residents rally in support of Cubans after U.S. airstrikes",
-  "zh": "“我无法想象残酷的层次：”美国空袭后汉密尔顿居民集会支持古巴人"
+ "CBMilgFBVV95cUxPMmlwaHpySDUtOWZGa2F0UGh0WTZkUld5d3lNYVpXYzd2LXd3WTV0TGxQU1dPVXdSb0ZLRGlsWnBUM3BrblVLVTNuWEhJb0hmamhKRmJ4NG5hMi1oMGZ4Uk10RjI3NmRqVjRHc0hDa1VubjRiV2ZiRGFMd2lLTDV0ZEh6SE5EdEVJd2YycVd1WEZ3LWw2eUE": {
+  "en": "Man, 18, boy, 16, charged for Oakville jewelry store theft",
+  "zh": "18 岁男子和 16 岁男孩因盗窃奥克维尔珠宝店而被指控"
+ },
+ "CBMikAFBVV95cUxPM3pQSVoxOEI0WWx5QXBfQnNSWWtxUDZ3cFhsNmE5bzh0WF9LWG9xMTJmZFZ2bXBNRDJLS094dUZEUGFqU1NaMkVkTEUwamlqb2tfQkNzSDh2MHNtVjNRMFhnSFdiZkp1cF9SZ0R2a3hHOXJBWEdIeDhMTWlfQ1F2S1BkTzh6Y1paQ0cxd1RXYTY": {
+  "en": "What's on this weekend in Burlington",
+  "zh": "伯灵顿 这个周末有什么活动"
+ },
+ "CBMisAFBVV95cUxQalRKeGR5d3IyT2FkamRRMTUxeVY3NUd0R0FoSWpoS2ZXc3paMl9jTVNDRGlfNU16Rlh1bXkyZ2VORFNEYy1aUlZQMFE2Z19XSnBXb2ZHZnBZWkhaV29aQmt2bUhEWWxDS29sVUNnWVdfY0hrZ3kzTHYycFBkX3hCbXBvY2FVVm9RUmRwYnMtNWdJaXdJd1l1cW1RVWJJNEV2bmd5Q1JNNkRnQmU1cXFHaA": {
+  "en": "Burlington Soccer Club to host Embracing Ability open house",
+  "zh": "伯灵顿足球俱乐部将举办“拥抱能力”开放日"
+ },
+ "CBMiuwFBVV95cUxOOUJXcW9DMUFvRnkyeERlT21fR1FhaTFuM2sxSmFBOWl5RmdZVy05SnB2TTA3N2xxR2dVVkpqei00M2FTYVM5cUNWZmZNZWg3d2FPc1VQUjJNcDdKRUVSNUhrOXlaNjBibkRCSlFoWlFDa3lnSy1WS0VTRzZrSU43TWRqa2NSV3U3bktKQm5JSmdnN2VIMjJJNXhBSUcwUXRVUFMyVUljWS1TSDBaQzJtbTRmY2pkZldhTkpR": {
+  "en": "How a simple dare became one of Oakville’s biggest New Year’s traditions",
+  "zh": "简单的挑战如何成为奥克维尔最大的新年传统之一"
  },
  "CBMiugFBVV95cUxPSFBGOG5nQ1JNcmM1TmRtSkVvU3NDbG9fei1jV1l3SEVmZ21zY1V5MlMyYmJpN1l1UDFwNk9qc0EyQjYzWmR1R0lKb2MzV3BjZzg1enBDRFB1M3pmWkFWZG5GR0RGNk9mQW5Pd2dibkVvMm9NV0lYV2xDMjk1dlZXdlVFVDZHT2M3TFZZTGlrSEphaEV1bHItTzRFRkhKa0dIN3JvVDMtRXhNdGRZek1QOVFfckIwdWpiNlE": {
   "en": "Halton Police nab pair in Oakville U-Haul jewellery robbery, Link one suspect to Barrie Robbery",
@@ -267,10 +283,6 @@
   "en": "Good morning, Oakville! Here's today's weather!",
   "zh": "早上好，奥克维尔！这是今天的天气！"
  },
- "CBMinwFBVV95cUxQSzhuaTlNUzNsN3dPN29ET2VpZjRVOUNlX1VEWlVBX1BvNDJjakJRblZoa1ZpMEpRcHgxRzZVcUhWY1FpTUhqOUZ2d2dzMmlIWi1hNEhkTDZlci1felVqcnFQTG9tREluRXlkcTd3TklVX0dJV0kybV92T2FaZERSbXdnWU5jY0RLV2JLWVZHT2hDbHA5bGlpZDJsdHVaZE0": {
-  "en": "Oakville Public Library: Related Content",
-  "zh": "奥克维尔公共图书馆：相关内容"
- },
  "CBMiuwFBVV95cUxPTFR1ZDZtbVpoQkxodS13dUZRQ0tvbmpFWm14eDYybGZtSDdfSkJKbW1GVTFzYUhBZjFjNzN0U18zdXR4VE9hZ0x5Q2xSLUR0ZU90b3JQUjc3WTJ1LUpaamNoSF9NUklBUHBrS19qQ2EzUjFoX0dpLVp1YXIxcEF1eHNDdU1BdFowUWFDUGVObzlKMTdGVFVzMC1FRnB2eFBFUG50Z0dQTWg3WFBWQk5ZSzlZekJVN1F1dlV3": {
   "en": "Cruise Brant Street and Spencer Smith Park in Burlington video game",
   "zh": "伯灵顿电子游戏中的克鲁斯布兰特街和斯宾塞史密斯公园"
@@ -287,17 +299,9 @@
   "en": "What’s open and closed New Year’s Day in Hamilton, Halton, Niagara regions",
   "zh": "新年元旦在汉密尔顿、哈尔顿、尼亚加拉地区哪些地方营业，哪些地方不营业"
  },
- "CBMi1AFBVV95cUxPZDd3NEFkS2V0MXowWXNyRWdlRXB4djhiaXBadEk3ZVVXUmdMbElUTExUaXdxZzhfalNJcHMwWDR3WWNZWnJoQUtiZXBZUl9XaGRyMWZTOXRrVlVMazZjMnNNdGl3V1pMdzZuS3FHVjVWTWw4YjlnYlF2SlFYZWF5X2h5VHFKYVN6eTV0eXRuTFo1VVgtZzNYWmFsS0RvV2I1NUhKa2RBUnlvelZJXzRua0pLUFZLRmRFcFUyTUViRHJGaFZ0NW9GTDdYa1U4WnAwcVBGTA": {
-  "en": "Halton highway closures for planned roadwork on Dec. 30",
-  "zh": "12月30日因计划道路施工而封闭的哈尔顿高速公路"
- },
- "CBMiuwFBVV95cUxQRHZsLXBfaGQ4c3VZRDVjeHlxTXpjbmlrYTNvWjlINGczZnJ1X25zVTl5TXV3NGtaN0dIUnpHcUtaLUlRTHMtZHFleTNtMDdJdnV5ak03SmFVbkwtc3FRMXJ0X0c1Z3VtQ0dfWW1PMUJKODVwZ1djX2lwV0xsOUlkQWc5T093YXI0QjQtd0p3eHFDU1BXX2xnMHFEQjlMcXpqS2VOWGRBSFdMN3FaT195NHJMZk1qUkRoS3dB": {
-  "en": "Scooter-riding suspects steal alpaca coats from Burlington boutique",
-  "zh": "骑摩托车犯罪嫌疑人从伯灵顿精品店偷走羊驼毛大衣"
- },
- "CBMiyAFBVV95cUxOMkFuRFlIZjJEblVNa1BiWTVIZ2ZRVTNxQnJ5UVkxNlBNb0hXMmFSOHgxSEVKMllCdVFrLW9fUDJQbU5uYzg0dkIwalFKYjlKYkpFUWtKbUtoWV9LNXIySGhJMDV5aVRUY3JrYURRRkhHdUx1b3I1OUp2WnF0VGpyUmJsVndoRERESjhoNEtfdm5pQWxXdjhPbE8tU3Blb3NmOTc1QWRueWpKNWRGYXMteWtrUW5nYzE1cjlNRy1KN2k1NGRORnBrWA": {
-  "en": "Burlington resident charged in connection with sexual assault investigation",
-  "zh": "伯灵顿居民因涉嫌性侵犯而被起诉"
+ "9.7477906": {
+  "en": "Russia and Ukraine enter 2-day New Year's ceasefire, swap hundreds more prisoners",
+  "zh": "俄罗斯和乌克兰进入为期两天的元旦停火，并交换数百名囚犯"
  },
  "9.7477855": {
   "en": "Bus crash in eastern Turkey kills 23, state media reports",
@@ -335,10 +339,6 @@
   "en": "A defining moment: How hosting 2032 Olympics, Paralympics will forever change Brisbane",
   "zh": "决定性时刻：举办 2032 年奥运会和残奥会将如何永远改变布里斯班"
  },
- "9.7477021": {
-  "en": "Heads of AI companies to face U.S. Congress in February as Democrats seek regulation",
-  "zh": "人工智能公司负责人将于2月出席美国国会听证会，民主党人寻求监管"
- },
  "9.7476964": {
   "en": "Russia, Ukraine start swap of prisoners after exchanging deadly strikes ahead of 48-hour truce",
   "zh": "俄罗斯和乌克兰在48小时停火前互换致命打击后开始交换囚犯"
@@ -347,21 +347,9 @@
   "en": "Pope Leo says it's 'more urgent than ever' for U.S., Cuba to have serious talks following airstrikes",
   "zh": "教宗利奥表示，在空袭之后，美国和古巴“比以往任何时候都更迫切”需要进行严肃的谈判。"
  },
- "9.7475754": {
-  "en": "Astronauts complete cooling pump repairs on ISS after 3rd spacewalk; see slight delay re-entering station",
-  "zh": "宇航员在第三次太空行走后完成了国际空间站冷却泵的维修；请留意返回空间站的时间略有延迟。"
- },
- "9.7476236": {
-  "en": "U.S. strikes on Cuba recall the failed 1961 Bay of Pigs invasion",
-  "zh": "美国对古巴的袭击让人回想起1961年失败的猪湾入侵"
- },
- "9.7476363": {
-  "en": "South Korea set to end year without any foreign adoptions for 1st time in decades",
-  "zh": "韩国今年年底将不再有任何外国人收养孩子，这是几十年来的第一次"
- },
- "9.7476232": {
-  "en": "U.S. strike on Cuba draws criticism at UN Security Council emergency meeting",
-  "zh": "美国对古巴的打击在联合国安理会紧急会议上受到批评"
+ "9.7477981": {
+  "en": "Trump imposes 15% tariff on refined copper, starting Jan. 1",
+  "zh": "特朗普对精炼铜征收15%的关税，自1月1日起实施"
  },
  "9.7476682": {
   "en": "These Palestinian migrants can come to Canada, but only after a court ordered IRCC to stop delaying a decision",
@@ -378,6 +366,10 @@
  "9.7475785": {
   "en": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
   "zh": "普京就俄罗斯导弹入侵向芬兰总统道歉，归咎于技术故障"
+ },
+ "9.7474854": {
+  "en": "U.S. auto sector dreads Trump's 'catastrophic' Jan. 1 tariffs — just like Canadians",
+  "zh": "美国汽车行业对特朗普 1 月 1 日的“灾难性”关税感到恐惧——就像加拿大人一样"
  },
  "9.7470914": {
   "en": "Canada's new warships face the design dilemma Ottawa sought to avoid",
@@ -411,21 +403,13 @@
   "en": "Federal labour board paves way for hearing on remote work for public servants",
   "zh": "联邦劳工委员会为公务员远程工作听证会铺平道路"
  },
- "9.7474448": {
-  "en": "U.S. and China agree to extend their trade truce for 6 months",
-  "zh": "美国和中国同意将贸易休战期延长6个月"
- },
- "9.7474371": {
-  "en": "SpaceX says satellite speed restrictions in Ukraine tied to drone warfare use",
-  "zh": "SpaceX表示，乌克兰的卫星速度限制与无人机作战用途有关"
+ "9.7476232": {
+  "en": "U.S. strike on Cuba draws criticism at UN Security Council emergency meeting",
+  "zh": "美国对古巴的打击在联合国安理会紧急会议上受到批评"
  },
  "9.7475609": {
   "en": "U.S. strikes on Cuba draw international condemnation as Trump threatens further action",
   "zh": "美国对古巴的袭击引起国际谴责，特朗普威胁采取进一步行动"
- },
- "9.7477981": {
-  "en": "Trump imposes 15% tariff on refined copper, starting Jan. 1",
-  "zh": "特朗普对精炼铜征收15%的关税，自1月1日起实施"
  },
  "9.7477238": {
   "en": "Snap to pay up to $500M US, overhaul platform in U.S. teen safety harm settlement",
@@ -475,25 +459,17 @@
   "en": "Fido admits 'fraudulent' account was opened in Ottawa woman's name",
   "zh": "Fido承认以渥太华一名女性的名义开设了“欺诈性”账户"
  },
- "9.7471845": {
-  "en": "OpenAI is launching a new office in Toronto. Experts are divided over what that means for digital sovereignty",
-  "zh": "OpenAI 将在多伦多设立新办事处。专家们对于这对数字主权意味着什么存在分歧"
- },
- "9.7471671": {
-  "en": "Bombardier no longer on track to deliver Challenger jets following pressure tactics",
-  "zh": "在施压策略之下，庞巴迪已不再按计划交付挑战者系列喷气式飞机"
- },
- "9.7470896": {
-  "en": "Ottawa's AI course for average Canadians is the length of The Great Gatsby",
-  "zh": "渥太华面向普通加拿大人的人工智能课程时长相当于《了不起的盖茨比》"
- },
- "9.7469987": {
-  "en": "Her identity was stolen to open Fido, Canadian Tire accounts. She's still trying to fix her credit years later",
-  "zh": "她的身份被盗用于开设 Fido、Canadian Tire 账户。多年后她仍在努力修复自己的信用"
+ "9.7462402": {
+  "en": "Fredericton girl shocked to find fossilized rock more than 400 million years old",
+  "zh": "弗雷德里克顿女孩惊讶地发现一块有4亿多年历史的化石岩石"
  },
  "9.7466020": {
   "en": "How to put EV fast chargers almost anywhere? Add a battery",
   "zh": "如何将电动汽车快速充电桩安装在几乎任何地方？加装电池即可"
+ },
+ "9.7475754": {
+  "en": "Astronauts complete cooling pump repairs on ISS after 3rd spacewalk; see slight delay re-entering station",
+  "zh": "宇航员在第三次太空行走后完成了国际空间站冷却泵的维修；请留意返回空间站的时间略有延迟。"
  },
  "9.7475895": {
   "en": "A stolen copy of Copernicus's landmark work recovered after nearly 30 years",
@@ -563,6 +539,10 @@
   "en": "Canadian Blood Services ‘flying blind’ after cyber incident, hopes people will donate blood",
   "zh": "加拿大血液服务处在网络事件后“盲目行事”，希望人们能够献血"
  },
+ "9.7476929": {
+  "en": "Man taken to hospital after electronic charger burns him on Toronto-bound United flight",
+  "zh": "男子在飞往多伦多的美联航航班上被电子充电器烧伤后被送往医院"
+ },
  "9.7476586": {
   "en": "Nurse dies following stabbing at Royal Ottawa, police say",
   "zh": "警方称，皇家渥太华护士被刺伤身亡"
@@ -618,10 +598,6 @@
  "9.7470269": {
   "en": "Fake nurse committed crimes under 'cloud of grief,' defence says",
   "zh": "辩护律师称，冒牌护士是在“悲痛情绪”下犯罪的"
- },
- "9.7466308": {
-  "en": "No place for Liam: Teen with autism spending Christmas in hospital as family's options run out",
-  "zh": "利亚姆无处可去：患有自闭症的青少年在医院度过圣诞节，因为家人的选择已经耗尽"
  },
  "9.7476827": {
   "en": "Viruses, loneliness and drinking: doctors say ER visits rise during holidays",
@@ -695,6 +671,10 @@
   "en": "The Debut is totally going to win an Oscar",
   "zh": "首演完全可以赢得奥斯卡奖"
  },
+ "9.7478411": {
+  "en": "'We're so proud': Former coach, family cheer on Sask.'s Cole Reschny at world juniors",
+  "zh": "“我们非常自豪”：前教练和家人为萨斯克的科尔·雷施尼在世界青少年赛上欢呼"
+ },
  "9.7477551": {
   "en": "Lightning suspend Kucherov without pay, tell him to stay away until they can trade him",
   "zh": "闪电队无薪停职库切罗夫，告诉他远离他，直到他们可以交易他"
@@ -703,6 +683,10 @@
   "en": "Canada poised for Czechia showdown on New Year's Eve at world juniors",
   "zh": "加拿大在世界青年冰球锦标赛上准备在除夕夜与捷克队一决高下"
  },
+ "9.7477287": {
+  "en": "Para hockey veteran Adam Dixon retires after Canadian-record 277 international games",
+  "zh": "残疾人曲棍球老将亚当·迪克森 (Adam Dixon) 在创下加拿大纪录的 277 场国际比赛后退役"
+ },
  "9.7477168": {
   "en": "Victoria Mboko back on court for Canada after knee surgery ahead of United Cup",
   "zh": "维多利亚·姆博科在膝关节手术后重返赛场，代表加拿大参加联合杯比赛"
@@ -710,6 +694,10 @@
  "9.7477107": {
   "en": "Canada's men's World Cup squad is Canadian Press' top team for 2026 after historic run",
   "zh": "在创造历史之后，加拿大男子世界杯球队成为加拿大新闻社2026年最佳球队"
+ },
+ "9.7476990": {
+  "en": "Leafs give new coach Gallant a win in debut, beating Anaheim 5-2",
+  "zh": "枫叶队新任主教练加朗在执教首秀中以5-2击败阿纳海姆队，取得胜利"
  },
  "9.7476989": {
   "en": "Hamilton Havoc secure 1st regulation win, hand Montreal Victoire their 4th straight loss",
@@ -735,10 +723,6 @@
   "en": "Shiffrin claims 111th World Cup victory in Austria",
   "zh": "希夫林在奥地利夺得第 111 届世界杯冠军"
  },
- "9.7475660": {
-  "en": "Why Regina went with a stitched 100-yard turf at Mosaic Stadium",
-  "zh": "为什么雷吉娜在马赛克体育场选择了 100 码缝合草坪"
- },
  "9.7474370": {
   "en": "Kenya Lionesses women's hockey team to make international debut at Canadian festival",
   "zh": "肯尼亚狮队女子曲棍球队将在加拿大节日上首次亮相"
@@ -746,10 +730,6 @@
  "9.7475623": {
   "en": "PWHL star Marie-Philip Poulin named The Canadian Press female athlete of the year",
   "zh": "PWHL 明星玛丽-菲利普·普林 (Marie-Philip Poulin) 被加拿大新闻社评为年度最佳女运动员"
- },
- "9.7475560": {
-  "en": "Canada's Cameron Alexander takes World Cup downhill silver in Bormio, Italy",
-  "zh": "加拿大选手卡梅伦·亚历山大在意大利博尔米奥获得速降世界杯银牌"
  },
  "9.7476447": {
   "en": "Montreal Canadiens' Demidov undergoes surgery, could return to skating in a month",
@@ -798,5 +778,25 @@
  "9.7454476": {
   "en": "‘A little reckless': NHLers on the benefits, drawbacks of beer league hockey",
   "zh": "“有点鲁莽”：NHL 球员谈啤酒联盟曲棍球的优点和缺点"
+ },
+ "9.7452737": {
+  "en": "Oilers star Connor McDavid named Canada’s athlete of the year for first time",
+  "zh": "油人队球星康纳·麦克戴维首次被评为加拿大年度运动员"
+ },
+ "9.7450992": {
+  "en": "Hockey Canada names 13 first-round NHL draft picks to world junior roster for Alberta tourney",
+  "zh": "加拿大冰球协会将 13 名 NHL 首轮选秀球员列入阿尔伯塔省锦标赛世界青少年名单"
+ },
+ "9.7476792": {
+  "en": "Habs midseason report: GM Hughes breaks down Montreal's up-and-down season so far",
+  "zh": "哈布斯季中报告：总经理休斯详细分析了蒙特利尔迄今为止的起起伏伏的赛季"
+ },
+ "9.7472403": {
+  "en": "Scotia Place on track for Calgary Flames’ next season: project lead",
+  "zh": "Scotia Place 有望为卡尔加里火焰队下一赛季做好准备：项目负责人"
+ },
+ "9.7470218": {
+  "en": "Can Canada end its world junior gold medal drought on home ice?",
+  "zh": "加拿大能否在主场冰上结束世青赛金牌荒？"
  }
 }
